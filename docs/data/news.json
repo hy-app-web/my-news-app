@@ -1,6 +1,159 @@
 {
-  "updatedAt": "2026-11-28T09:45:30+00:00",
+  "updatedAt": "2026-11-29T03:51:41+00:00",
   "articles": [
+    {
+      "id": "9cf39947ad33809c80eb",
+      "title": "店員「紅茶はストレートですか？ミルク、レモンご希望ですか？」私「ミルクってクリープとかですか？牛乳ですか？」店員「牛乳です」私「じゃあミルクで」",
+      "url": "https://togetter.com/li/2776322",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-29T02:33:10+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "914004459b3f75c048b3",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "source": "zenn.dev",
+      "publishedAt": "2026-11-28T23:03:37+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0e435a045b0b546731f9",
+      "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
+      "url": "https://togetter.com/li/2776191",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-28T18:11:00+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "c57041e301584a3c27aa",
+      "title": "海外「なぜ日本はそんなことを…？」 J-POPが世界的ブームを逃した理由がたった一言で説明され議論に",
+      "url": "https://pandora11.com/blog-entry-5936.html",
+      "source": "pandora11.com",
+      "publishedAt": "2026-11-28T14:13:56+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "b2164f545601065ceb44",
+      "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-11-28T14:00:11+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "d0e72ad016caf42b902f",
+      "title": "中目黒にあるメキシコ料理店で出された「味はブリトーだがトルティーヤの中に崩れた柔らかな肉が入ってる料理」が美味しい話…その店のファンが集まる",
+      "url": "https://togetter.com/li/2776144",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-28T12:59:14+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "8b716eecbb9560f2a0f0",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "malspark.com",
+      "publishedAt": "2026-11-28T12:44:56+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "050def87fcac82c35c5c",
+      "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
+      "url": "https://togetter.com/li/2776106",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-28T12:07:43+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "bc540bcc7a70788b7371",
+      "title": "https://aboutj.jleague.jp/corporate/assets/pdf/club_guide/jclub_guide-2026.pdf",
+      "url": "https://aboutj.jleague.jp/corporate/assets/pdf/club_guide/jclub_guide-2026.pdf",
+      "source": "aboutj.jleague.jp",
+      "publishedAt": "2026-11-28T10:19:15+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "69be00cc5efa67812d86",
+      "title": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ",
+      "url": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
+      "source": "tjo.hatenablog.com",
+      "publishedAt": "2026-11-28T10:03:10+00:00",
+      "topics": [
+        "AI",
+        "経済"
+      ]
+    },
+    {
+      "id": "d1e91415427f86570bf1",
+      "title": "JR新宿駅・秋葉原駅の発車メロディー、「ヨドバシカメラの歌」に 「まあるい緑の山手線〜」でおなじみ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC273VI0X21C26A1000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-28T08:45:41+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "7b38aa5111fee7cc70ff",
+      "title": "CTOからエンジニアへ",
+      "url": "https://speakerdeck.com/mirakui/20261127-yapc-lt",
+      "source": "speakerdeck.com",
+      "publishedAt": "2026-11-28T08:36:55+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "bbadf392619410db75c4",
+      "title": "銚子のサバ加工ピンチ、今年すでに６社倒産「サバイバルゲームの状態」…輸入価格や資材高騰で採算悪化",
+      "url": "https://www.yomiuri.co.jp/economy/20261128-GYT1T00078/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-11-28T08:20:23+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "48f9f05839f29f5a17b4",
+      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+      "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
+      "source": "speakerdeck.com",
+      "publishedAt": "2026-11-28T04:48:16+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
     {
       "id": "a42cad3c8c36eae3bd90",
       "title": "そばチェーン「ゆで太郎」は、なぜ個人情報を「持たない」と決めた？ 8年続いたバースデークラブ終了の理由を社長に聞いた",
@@ -66,6 +219,16 @@
       ]
     },
     {
+      "id": "05e60dfcfa9a48dbeb14",
+      "title": "【動画】マイホームの競売が増加 「払えない…」相次ぐ住宅ローン破綻、離婚や失職で状況一転",
+      "url": "https://www.sankei.com/article/20261128-WJ6OIAVLBNDMBLUP3WWS5B5YC4/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-11-27T21:49:27+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
       "id": "5acc895af0d7d66debe3",
       "title": "｢もう管理職はいらない｣ 震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/",
@@ -87,6 +250,16 @@
         "ビジネス",
         "経済",
         "東京"
+      ]
+    },
+    {
+      "id": "3e718fff1fc140b50fe1",
+      "title": "びわ湖くんが「アンチのせいで」と冬コミ不参加を報告→前回のコミケで何が起きたのか、近隣サークルから続々と証言→改めて「コミケにお客様はいない」と再認識する",
+      "url": "https://togetter.com/li/2775867",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-27T19:49:34+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -212,6 +385,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "24105c39f6af6980ba11",
+      "title": "SAPが1万人削減検討、技術者や営業など全従業員の9% AI浸透が背景 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGR277FQ0X21C26A1000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-27T11:21:47+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -869,6 +1052,16 @@
       ]
     },
     {
+      "id": "5eb49d8b369fff86e368",
+      "title": "ホンダ、「アキュラ インテグラ Type S」を250台限定で日本導入 価格は899万8000円",
+      "url": "https://car.watch.impress.co.jp/docs/news/2158900.html",
+      "source": "car.watch.impress.co.jp",
+      "publishedAt": "2026-11-26T02:28:00+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "c84de85b053c869acc2c",
       "title": "AnthropicがClaudeを使って自社APIをPythonからRustに移植しCPU使用量を約70％削減した方法を公開",
       "url": "https://gigazine.net/news/20261126-anthropic-claude-api-rust/",
@@ -990,6 +1183,16 @@
       "publishedAt": "2026-11-25T22:47:51+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "1b3fbaf1eafea67e0f99",
+      "title": "中国人、気ずく 「東京の人の攻撃性が強いのは、人が多すぎるからだ」「関東は東京以外に都市がない」",
+      "url": "https://anond.hatelabo.jp/20261126074309",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-11-25T22:47:11+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -1939,6 +2142,16 @@
       "publishedAt": "2026-11-24T06:16:08+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "731f5a34b162a0fe0599",
+      "title": "What does it mean to understand what we built? - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2026/11/16/understanding.html",
+      "source": "brooker.co.za",
+      "publishedAt": "2026-11-24T05:38:23+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -11122,6 +11335,7 @@
     "45936666994",
     "45978118015",
     "46104672837",
-    "46131945523"
+    "46131945523",
+    "46222234483"
   ]
 }
