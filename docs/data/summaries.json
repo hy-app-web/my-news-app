@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-11-30-18",
+      "generatedAt": "2026-11-30T09:05:49.173Z",
+      "scheduledFor": "2026-11-30T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 17,
+      "items": [
+        {
+          "id": "1f9d6afe70d33396f7c0",
+          "summary": "Qiitaの投稿は、公開Webシステムへの不正アクセスによる情報漏えいと、委託先を狙うサプライチェーン攻撃に注目して統計を整理した。認証やアクセス制御、設定などの基本的な不備が侵害につながると指摘している。",
+          "basis": "本文",
+          "sourceUrl": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090"
+        },
+        {
+          "id": "ebd86677b21f267a2ab6",
+          "summary": "GIGAZINEは、外部の分析をもとにOpenAIのモデルで推論量やコストが減ったと伝えた。分析者はコストを抑える調整が行われた可能性を挙げているが、記事はその理由を確定した事実としては示していない。",
+          "basis": "本文",
+          "sourceUrl": "https://gigazine.net/news/20261130-openai-cost-control-mode/"
+        },
+        {
+          "id": "199e39e01fcf9f4e2040",
+          "summary": "食事管理アプリ「あすけん」を使う筆者が、栄養バランスを意識して購入した食品を紹介した。たんぱく質を補う高たんぱくパスタやパウチ入りのシーチキンなど、常温保存できる食品を日々の食事に取り入れているという。",
+          "basis": "本文",
+          "sourceUrl": "https://note.com/oboyu/n/n544826c60a0e"
+        }
+      ]
+    },
+    {
       "editionId": "2026-11-29-18",
       "generatedAt": "2026-11-29T09:05:28.245Z",
       "scheduledFor": "2026-11-29T18:00:00+09:00",
