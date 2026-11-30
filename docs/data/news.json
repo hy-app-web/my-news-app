@@ -1,6 +1,87 @@
 {
-  "updatedAt": "2026-11-30T03:59:22+00:00",
+  "updatedAt": "2026-11-30T10:13:02+00:00",
   "articles": [
+    {
+      "id": "e357670353a35ae75087",
+      "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
+      "url": "https://gigazine.net/news/20261130-heretic-end/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-11-30T07:49:35+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "50b6876a5348ee5f2fca",
+      "title": "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160294.html",
+      "source": "forest.watch.impress.co.jp",
+      "publishedAt": "2026-11-30T05:41:26+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "5111dc25448166e10c42",
+      "title": "AIエージェントのためのオントロジーとFDEの現在地",
+      "url": "https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899",
+      "source": "speakerdeck.com",
+      "publishedAt": "2026-11-30T03:59:15+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1d55e8da7d4fb4c2a5fb",
+      "title": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮 ドイツの研究チームが実演、57分で解除",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-11-30T03:40:30+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "959d9fc167e6c6c78ee5",
+      "title": "Hugging Faceで配布されている「無検閲モデル」にマルウェアが仕込まれていたという報告、パスワードやキー入力を外部に送信しマイニングも実行",
+      "url": "https://gigazine.net/news/20261130-hugging-face-gguf-malware/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-11-30T03:32:27+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "45a0dee299eba2630696",
+      "title": "https://internet.watch.impress.co.jp/docs/yajiuma/2160355.html",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2160355.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-11-30T03:30:54+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d4d2eba061891eb8a318",
+      "title": "パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か 米大ら調査",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003482/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-11-30T03:24:13+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "d5bba1f5970bbe1c6776",
+      "title": "郵便ポスト空っぽでも巡回、人件費は年1兆円 縮められないサービス網 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA073BU0X01C26A0000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-30T03:16:34+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
     {
       "id": "20c9528866a2500b2985",
       "title": "RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請",
@@ -24,11 +105,33 @@
       ]
     },
     {
+      "id": "4a621fd8319f7005d47a",
+      "title": "「何が起きた？」駅や雑踏で迷惑なぶつかり族、警察への相談は４％どまり…海外メディアが報じるまでに（読売新聞オンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/6d43993865d4361d220d00a57d42929908cfa59d",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-11-29T23:43:06+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
       "id": "6cd0e92da4ffa16d16ee",
       "title": "​「水が無くなる！」と反対してサントリーを追い出した町の末路――野辺地町と老朽役場が突きつけた現実｜しらうめ",
       "url": "https://note.com/norea_break/n/nba8e2fa1f6d1",
       "source": "note.com",
       "publishedAt": "2026-11-29T23:39:42+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "2c86f5664409536058ec",
+      "title": "Google Play、個人開発者の住所・電話番号を全世界に公開へ 日本も対象に",
+      "url": "https://japan.cnet.com/article/35255565/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-11-29T23:19:03+00:00",
       "topics": [
         "ビジネス",
         "バズ"
@@ -43,6 +146,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "d359b198b8f18664814b",
+      "title": "現代水準でマルクスの十の命題を採点する――研究者は何を撤回し、何を書き直したか｜Reading Monkey",
+      "url": "https://note.com/reading_monkey/n/n4ceeb562d9dd",
+      "source": "note.com",
+      "publishedAt": "2026-11-29T22:15:34+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -103,6 +216,36 @@
       ]
     },
     {
+      "id": "b31c9837010819f27ad0",
+      "title": "在宅勤務に変えた、介護休業使った 「それでも離職した」6割 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUD256YZ0V20C26A9000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-29T19:33:13+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "a3338a1e38d0b44eecb7",
+      "title": "ブラックフライデーって、商品が安くなることは知ってるけど、なんで安くなるかよくわかってない。そもそもブラックフライデーってなんなんだ。黒い金曜日なのか？",
+      "url": "https://togetter.com/li/2776596",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-29T19:18:45+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "41a3081254269a59048e",
+      "title": "リアルタイム演出と同期技術で圧巻のステージ！ VRChat音楽フェス「ESPERA」3日間を振り返る",
+      "url": "https://www.moguravr.com/espera-adhoc-live-festival-2026-report/",
+      "source": "www.moguravr.com",
+      "publishedAt": "2026-11-29T14:19:20+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
       "id": "b1af8b5a36d866d7567c",
       "title": "学校法人同志社の八田英二理事長が遺族に謝罪 辺野古転覆事故、保護者向け説明会に初出席",
       "url": "https://www.sankei.com/article/20261129-FCPLO5CRTNLBZEOCXKUGTDFGBQ/",
@@ -111,6 +254,17 @@
       "topics": [
         "バズ",
         "沖縄"
+      ]
+    },
+    {
+      "id": "d1ed7b28225f8f75a043",
+      "title": "なぜ男性VTUBERはにじさんじ以外ろくに成功しなかったのか？ 「女性向けコンテンツは社会的価値がすでに承認されている属性をキャラに付与しないとなかなか売れない」",
+      "url": "https://posfie.com/@golden_haniwa/p/Hy7ZzNd",
+      "source": "posfie.com",
+      "publishedAt": "2026-11-29T12:24:41+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
       ]
     },
     {
@@ -144,6 +298,36 @@
       "publishedAt": "2026-11-29T11:17:55+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "b1fb819d7c71b42ac33d",
+      "title": "高市内閣支持41％ 不支持は45％で逆転 毎日新聞世論調査 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261129/k00/00m/010/136000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-11-29T11:08:12+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "708dd39e81f01af6ca67",
+      "title": "あなたをスキーに連れていけない 温暖化で4度上昇すれば日本のスキー場は7カ所だけ、ニセコは入らず - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA194LI0Z11C26A0000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-29T11:00:38+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "f9b209fc2e2f0f10dd0a",
+      "title": "@kaimei1898 のポスト on X（2026-11-29 16:00） / X",
+      "url": "https://x.com/kaimei1898/status/2126934214495060206",
+      "source": "x.com",
+      "publishedAt": "2026-11-29T10:51:43+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -226,6 +410,16 @@
       "topics": [
         "テクノロジー",
         "バズ"
+      ]
+    },
+    {
+      "id": "8a6ee73346100a4cb0ce",
+      "title": "会計事務所勤務の私が感じる富裕層との格差｜たけ",
+      "url": "https://note.com/take1029tomar/n/necbf91c49751",
+      "source": "note.com",
+      "publishedAt": "2026-11-29T03:25:59+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -952,6 +1146,16 @@
       "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
       "source": "lia.mg",
       "publishedAt": "2026-11-27T04:27:18+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "e9a26e1564b0cc2f276e",
+      "title": "DNAで『マインクラフト』のように立体構造を構築する技術が登場、合計400個のDNAブロックでナノサイズの複雑な構造の形成に成功",
+      "url": "https://gigazine.net/news/20261127-dna-polycube-like-minecraft/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-11-27T03:48:31+00:00",
       "topics": [
         "テクノロジー"
       ]
@@ -11759,6 +11963,7 @@
     "46131945523",
     "46222234483",
     "46249032295",
-    "46350386391"
+    "46350386391",
+    "46397878528"
   ]
 }
