@@ -1,6 +1,181 @@
 {
-  "updatedAt": "2026-11-29T09:46:26+00:00",
+  "updatedAt": "2026-11-30T03:59:22+00:00",
   "articles": [
+    {
+      "id": "20c9528866a2500b2985",
+      "title": "RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請",
+      "url": "https://japan.cnet.com/article/35255575/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-11-30T01:56:48+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "4c8901c2ec2ba2b11b80",
+      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
+      "url": "https://togetter.com/li/2776710",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-30T01:36:54+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "6cd0e92da4ffa16d16ee",
+      "title": "​「水が無くなる！」と反対してサントリーを追い出した町の末路――野辺地町と老朽役場が突きつけた現実｜しらうめ",
+      "url": "https://note.com/norea_break/n/nba8e2fa1f6d1",
+      "source": "note.com",
+      "publishedAt": "2026-11-29T23:39:42+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1f9d6afe70d33396f7c0",
+      "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita",
+      "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+      "source": "qiita.com",
+      "publishedAt": "2026-11-29T22:16:02+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "721569608d3b3e7be598",
+      "title": "AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった 日本と世界で調査",
+      "url": "https://japan.cnet.com/article/35255561/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-11-29T21:59:28+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "ebd86677b21f267a2ab6",
+      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+      "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-11-29T21:56:53+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "5bbdfb0a3c235e4dc7fd",
+      "title": "スペースX、実態は宇宙より「設備貸し」 衛星通信でAI投資の資金捻出 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-29T21:34:12+00:00",
+      "topics": [
+        "AI",
+        "経済"
+      ]
+    },
+    {
+      "id": "6ce2eaaccfcca9f0999a",
+      "title": "空自輸送機に長射程ミサイル導入へ…戦闘機より大量投下可能",
+      "url": "https://www.yomiuri.co.jp/politics/20261129-GYT1T00185/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-11-29T20:33:08+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "5d364d0ff948485feb31",
+      "title": "店で会計時に支払い方法を「タッチで」とお願いしたら「何のタッチですか？」と聞かれるが「クレカ以外に何かあるのか」という疑問…これに感じる接客の難しさ",
+      "url": "https://togetter.com/li/2776627",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-29T19:36:17+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "b1af8b5a36d866d7567c",
+      "title": "学校法人同志社の八田英二理事長が遺族に謝罪 辺野古転覆事故、保護者向け説明会に初出席",
+      "url": "https://www.sankei.com/article/20261129-FCPLO5CRTNLBZEOCXKUGTDFGBQ/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-11-29T14:11:53+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "199e39e01fcf9f4e2040",
+      "title": "あすけんで100点しか取れなくなった私の今年買ってよかった食べもの11選｜おぼゆ｜移動は徒歩",
+      "url": "https://note.com/oboyu/n/n544826c60a0e",
+      "source": "note.com",
+      "publishedAt": "2026-11-29T12:14:12+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "f4e876d606f15d8d49e8",
+      "title": "駅ナカの四角いクレープ『コロット』、全店閉店へ。値上げで「最近は手が出せない」の声も…チョコバナナは120円→340円に",
+      "url": "https://www.huffingtonpost.jp/entry/story_jp_6b0bd4ebe4b084fa2e18679f",
+      "source": "www.huffingtonpost.jp",
+      "publishedAt": "2026-11-29T12:12:02+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "a49a6b9d966d1e116ab1",
+      "title": "「こんなことして許されるんやろか」人間に例えたら頭蓋骨を剥がして皿にしてそこで臓物を溶かし、それに皮膚を剥がした手足をつけて食べる大罪料理がおいしそう",
+      "url": "https://togetter.com/li/2776488",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-29T11:17:55+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "c83677b75fcdfb1e027d",
+      "title": "本当の田舎では「ユニクロの出張販売」が一大イベントになるらしい→「もはや社会インフラ」「これができる企業は強い」と企業の姿勢に注目が集まる",
+      "url": "https://togetter.com/li/2776456",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-29T10:40:45+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "fa1295ebcee687c68fe1",
+      "title": "「小さい頃に水族館に一泊できるイベントがあり、父親と参加した」今でも夢に見る父親との思い出の話「親が楽しんでたってことも重要で…」と共感",
+      "url": "https://togetter.com/li/2776429",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-29T08:08:33+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "bdcf57caf3acc8758b25",
+      "title": "魚くに@妙蓮寺 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35362323/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-11-29T07:49:28+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
     {
       "id": "dd78b2dc4d65180f65cf",
       "title": "「岐阜県から京都まで35分で行けることを未だに信じてもらえない」岐阜在住の女子高生が岐阜の鉄道に関する悲しい訴えを投稿したら、その他の悲しい訴えも集まる",
@@ -19,6 +194,16 @@
       "publishedAt": "2026-11-29T07:22:31+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "834aa840b1ad076cfb55",
+      "title": "小清水 道の駅の「キハ40広場」でかにめしなど駅弁2種発売 「ポリ茶瓶」付きで旅気分を：北海道新聞デジタル",
+      "url": "https://www.hokkaido-np.co.jp/article/1417163/",
+      "source": "www.hokkaido-np.co.jp",
+      "publishedAt": "2026-11-29T07:02:05+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -76,6 +261,16 @@
       ]
     },
     {
+      "id": "03c5832ace0956641a2e",
+      "title": "自家製麺 SHIN(新)@反町 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35362122/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-11-29T02:13:48+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "55d6b8932e62dd3bcb4c",
       "title": "リニア新幹線のトンネル、掘削完了は25%のみ 開業は40年代か：朝日新聞",
       "url": "https://www.asahi.com/articles/ASVCW263DVCWULLI002M.html",
@@ -84,6 +279,16 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "2f147f6be185622488c6",
+      "title": "「核心部分は聞いても返ってこない」 同志社国際高、転覆事故被害生徒の保護者向け説明会",
+      "url": "https://www.sankei.com/article/20261129-RUFIYLVRVRKEBF7CZDCWUY4W7Y/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-11-28T23:23:00+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -582,6 +787,16 @@
       "publishedAt": "2026-11-27T09:36:35+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "f8bafc9f72294464aa87",
+      "title": "AI時代は「技術を隠す」戦略が通用しない？ 営業秘密の限界と知財戦略の転換",
+      "url": "https://www.itmedia.co.jp/business/articles/2611/27/news043.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-11-27T08:45:00+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -11543,6 +11758,7 @@
     "46104672837",
     "46131945523",
     "46222234483",
-    "46249032295"
+    "46249032295",
+    "46350386391"
   ]
 }
