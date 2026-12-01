@@ -1,6 +1,184 @@
 {
-  "updatedAt": "2026-11-30T10:13:02+00:00",
+  "updatedAt": "2026-12-01T04:51:56+00:00",
   "articles": [
+    {
+      "id": "d4c8d7e7ea6b5b397268",
+      "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
+      "url": "https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-01T03:27:11+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "77cb424df0d87bc5ec2c",
+      "title": "たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto",
+      "url": "https://note.com/kitaniwine/n/ne4885124453c",
+      "source": "note.com",
+      "publishedAt": "2026-12-01T03:11:46+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "5e4d0406d4deb51682d1",
+      "title": "馬喰町駅で死亡の女性は19歳大学生 容疑者「誰でもよかった」（毎日新聞） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/24a72f9aa51284db7bfb9d60c98e2585a9266660",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-01T02:59:08+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "5b681bcf48088ed5e8c7",
+      "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る - Qiita",
+      "url": "https://qiita.com/songchong/items/60ed7d9056db1c433556",
+      "source": "qiita.com",
+      "publishedAt": "2026-12-01T02:54:44+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b1241db56ebbc8d42158",
+      "title": "SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-01T02:16:16+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "e8d253eba036462415cd",
+      "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
+      "url": "https://japan.cnet.com/article/35255636/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-01T02:12:33+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "8a41c52942a4d05a14f7",
+      "title": "労働集約ビジネスの理想と現実 | 社長ブログ | 才流",
+      "url": "https://sairu.co.jp/blog/111423/",
+      "source": "sairu.co.jp",
+      "publishedAt": "2026-12-01T00:53:49+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "6358847600dbfcba12a6",
+      "title": "しかし、あれだけいろんなもんを日常的な食文化に取り入れている日本人も、七面鳥だけはまず食わないのは何でなんだろうな",
+      "url": "https://togetter.com/li/2777098",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-01T00:53:43+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "15988198e7f15e5c5eeb",
+      "title": "高市首相に“転売ヤー”と非難殺到。日本のLNG戦略がオーストラリアで大問題になっている",
+      "url": "https://www.huffingtonpost.jp/entry/australia-lng_jp_6adc1e1ae4b027da9ae6c626",
+      "source": "www.huffingtonpost.jp",
+      "publishedAt": "2026-11-30T23:28:19+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "8153478ecd5d8162456c",
+      "title": "[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？ VoLTEからVoNRへの進化",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html",
+      "source": "k-tai.watch.impress.co.jp",
+      "publishedAt": "2026-11-30T17:25:02+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "bcc9e04bcb1f03155b2b",
+      "title": "馬喰町駅の女性死亡、逮捕は中国籍の20代留学生 「電車に当てるつもりで押した」と供述",
+      "url": "https://www.sankei.com/article/20261130-Z263SXNBDRPLXGBQDOWZ2SJFE4/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-11-30T13:50:44+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "601921d9157927ae1f28",
+      "title": "スズキ、「ロボットの足」を事業化 電動台車を27年2月から出荷 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC177SF0X11C26A1000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-30T13:41:19+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "c5814b1dbb4064e57da5",
+      "title": "大宮マルイ、27年3月に閉店 44年の歴史に幕 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC308KR0Q6A131C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-11-30T13:15:13+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "b5be3139a12fcbc90fb0",
+      "title": "【速報】ハウス食品、壱番屋を710億円で売却",
+      "url": "https://www.47news.jp/15310025.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-11-30T12:48:03+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "783c1fe683f858ca7a43",
+      "title": "JR馬喰町駅で突き落とされたか 女性死亡 中国籍留学生逮捕 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83969",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-11-30T12:19:00+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "93c1e48f5666e5768d91",
+      "title": "「裁量労働制」見直しに向けた議論が本格化 現場の声は | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83448",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-11-30T10:57:21+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "9457e77cf9d4603a2391",
+      "title": "2500円払ってテンション激萎え飯…刺身が全部死んでる「こんな死んでる刺身初めて見た、いや元から死んでるけど」「なんかきたねぇな」",
+      "url": "https://togetter.com/li/2776891",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-30T10:53:41+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
     {
       "id": "e357670353a35ae75087",
       "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
@@ -9,6 +187,16 @@
       "publishedAt": "2026-11-30T07:49:35+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "6ca87259691371ba6c0c",
+      "title": "オーケーのお弁当（唐揚げと野菜の黒酢餡）@自宅 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35363043/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-11-30T06:52:24+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -80,6 +268,26 @@
       "publishedAt": "2026-11-30T03:16:34+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "ab664abfbb00c198725a",
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "source": "zenn.dev",
+      "publishedAt": "2026-11-30T02:54:44+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "f87bf76ac18029a882fa",
+      "title": "原宿ではクレープが復権していた",
+      "url": "https://dailyportalz.jp/kiji/harajuku-crepe-comeback",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-11-30T02:02:49+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -11964,6 +12172,7 @@
     "46222234483",
     "46249032295",
     "46350386391",
-    "46397878528"
+    "46397878528",
+    "46578793697"
   ]
 }
