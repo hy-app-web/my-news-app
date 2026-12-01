@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-01-18",
+      "generatedAt": "2026-12-01T09:02:20.404Z",
+      "scheduledFor": "2026-12-01T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 16,
+      "items": [
+        {
+          "id": "5b681bcf48088ed5e8c7",
+          "summary": "Qiitaの記事は、AIがサイバー攻撃と防御の双方に使われる現状を、開発元や各国機関の報告をもとに整理した。AIの振る舞いを考える際には、誰がどの規則の下で何をさせるかを見る必要があると述べている。",
+          "basis": "本文",
+          "sourceUrl": "https://qiita.com/songchong/items/60ed7d9056db1c433556"
+        },
+        {
+          "id": "8153478ecd5d8162456c",
+          "summary": "ケータイ Watchは、5G対応スマホでも音声通話には主に4GのVoLTEが使われてきた理由を解説した。5GのVoNRでは4Gへの切り替えが不要になり、通話中も5Gのデータ通信を使える一方、音質は大きく変わらないという。",
+          "basis": "本文",
+          "sourceUrl": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html"
+        },
+        {
+          "id": "e357670353a35ae75087",
+          "summary": "AIモデルの応答制限を取り除くツール「Heretic」について、開発者が開発の停止を発表し、リポジトリをアーカイブした。GIGAZINEによると、開発者は後継者を指定せず、関心のある貢献者に今後を委ねている。",
+          "basis": "本文",
+          "sourceUrl": "https://gigazine.net/news/20261130-heretic-end/"
+        },
+        {
+          "id": "50b6876a5348ee5f2fca",
+          "summary": "ノートアプリ「Obsidian」の公式コネクターを使うと、ChatGPTやClaudeなどのAIエージェントからノートの検索や編集が可能になる。アプリ本体にAIは組み込まれず、連携は利用者が選べる。",
+          "basis": "本文",
+          "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2160294.html"
+        }
+      ]
+    },
+    {
       "editionId": "2026-11-30-18",
       "generatedAt": "2026-11-30T09:05:49.173Z",
       "scheduledFor": "2026-11-30T18:00:00+09:00",
