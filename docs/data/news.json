@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-01T04:51:56+00:00",
+  "updatedAt": "2026-12-01T11:14:16+00:00",
   "articles": [
+    {
+      "id": "fb72916b12e800d30262",
+      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+      "source": "www.publickey1.jp",
+      "publishedAt": "2026-12-01T07:53:01+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "7ad174a9a0c85bc4d211",
+      "title": "ITエンジニアだが会社が倒産して人生詰んだ",
+      "url": "https://anond.hatelabo.jp/20261201160110",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-01T07:13:12+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "15cdd89c339bb94f9770",
+      "title": "Steam Nextフェス、なんと次回は開催中止に。“新作ゲーム増えすぎ”問題を受け、抜本的対策へ - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261201-481806/",
+      "source": "automaton-media.com",
+      "publishedAt": "2026-12-01T07:06:55+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "31d3027567f1f812e99e",
+      "title": "夜な夜な手作りしたものをひっそり売って扶養内パートくらい稼いでいるが父がそれを知って死ぬほど嫌な顔をした話…「このスキルは素晴らしいので自信を持ってほしい」の声",
+      "url": "https://togetter.com/li/2777169",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-01T04:22:50+00:00",
+      "topics": [
+        "バズ",
+        "ハンドメイド"
+      ]
+    },
     {
       "id": "d4c8d7e7ea6b5b397268",
       "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
@@ -33,11 +75,43 @@
       ]
     },
     {
+      "id": "65f9b5e9b54a03b0db73",
+      "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84134",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-01T02:57:14+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
       "id": "5b681bcf48088ed5e8c7",
       "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る - Qiita",
       "url": "https://qiita.com/songchong/items/60ed7d9056db1c433556",
       "source": "qiita.com",
       "publishedAt": "2026-12-01T02:54:44+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "799d6cf0d0e4dc96c41b",
+      "title": "長崎県対馬市内の郵便局留とするチルドゆうパックの引受停止について - 日本郵便",
+      "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/9674830481.html",
+      "source": "www.post.japanpost.jp",
+      "publishedAt": "2026-12-01T02:49:06+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "52c2989ea23e79491878",
+      "title": "AI時代に人間が担う「何を実現したいか」という問い - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry",
+      "source": "engineers.ntt.com",
+      "publishedAt": "2026-12-01T02:27:13+00:00",
       "topics": [
         "AI"
       ]
@@ -53,6 +127,17 @@
       ]
     },
     {
+      "id": "e70c38f93fffa00d2bee",
+      "title": "閉店のお知らせを読んでしみじみする そこにお店のこれまでの歴史がぎゅっと詰まっている",
+      "url": "https://dailyportalz.jp/kiji/heiten-oshirase-shimijimi",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-01T02:15:08+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
       "id": "e8d253eba036462415cd",
       "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
       "url": "https://japan.cnet.com/article/35255636/",
@@ -60,6 +145,17 @@
       "publishedAt": "2026-12-01T02:12:33+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "a7605d8473ddeaefdd91",
+      "title": "テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』 - Mirrativ Tech Blog",
+      "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
+      "source": "tech.mirrativ.stream",
+      "publishedAt": "2026-12-01T02:07:26+00:00",
+      "topics": [
+        "AI",
+        "バズ"
       ]
     },
     {
@@ -93,6 +189,27 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "00842fba32d524666fc9",
+      "title": "「自社、破産した」月末で給料日なのに給料が支払われず、約500人いる会社が破産したとのこと「明日からニートのボランティアで仕事すんの？」→様々なアドバイスが集まる",
+      "url": "https://togetter.com/li/2777074",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-30T23:26:27+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "87665e54276a5f87a38d",
+      "title": "若者はなぜ東京へ転職？口コミ1千件を分析、給料を上回った要因とは：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVCW3FS6VCWPITB002M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-11-30T22:44:23+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -170,6 +287,16 @@
       ]
     },
     {
+      "id": "ad8ae3605fd8f697847b",
+      "title": "株式会社エンジニアのミカタ｜倒産速報｜株式会社 帝国データバンク[TDB]",
+      "url": "https://www.tdb.co.jp/report/bankruptcy/flash/5278/",
+      "source": "www.tdb.co.jp",
+      "publishedAt": "2026-11-30T10:56:46+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "9457e77cf9d4603a2391",
       "title": "2500円払ってテンション激萎え飯…刺身が全部死んでる「こんな死んでる刺身初めて見た、いや元から死んでるけど」「なんかきたねぇな」",
       "url": "https://togetter.com/li/2776891",
@@ -177,6 +304,36 @@
       "publishedAt": "2026-11-30T10:53:41+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "60bc795144af6d09beab",
+      "title": "マイナアプリに脆弱性 不正リンクからフィッシングサイトに誘導される恐れ 最新版に更新を",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003554/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-11-30T10:02:14+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "201fd984f16a9a4b91dc",
+      "title": "マイナポータルの偽サイトに誘導する詐欺メールに要注意--「電子証明書がまもなく失効」などと記載",
+      "url": "https://japan.cnet.com/article/35255610/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-11-30T09:32:33+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "40c694e25124dfe57e08",
+      "title": "北陸新幹線大阪延伸後も経営分離せず 湖西線と小浜線、JR西日本社長が見解示す",
+      "url": "https://www.sankei.com/article/20261130-OPLLQGL6RVICNE4ORWO4HAJBC4/?outputType=asynd",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-11-30T07:56:46+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -226,6 +383,16 @@
       "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
       "source": "www.itmedia.co.jp",
       "publishedAt": "2026-11-30T03:40:30+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "ce6d3279418e46cd72c2",
+      "title": "破産した米AIチャットサービス、未成年者を含むユーザーの会話ログを競売にかける計画が波紋【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2160353.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-11-30T03:34:16+00:00",
       "topics": [
         "テクノロジー"
       ]
@@ -332,6 +499,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "6dfd876743bcb807069b",
+      "title": "チェコ、電子身分証を一時停止 サイバー攻撃の試みを検知で",
+      "url": "https://japan.cnet.com/article/35255563/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-11-29T23:19:19+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -628,6 +805,16 @@
       "publishedAt": "2026-11-29T03:25:59+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "628626b6021165b08d76",
+      "title": "【新井薬師前】ほっともっと 新井薬師店｜「やよい軒」と「ほっともっと」は同じ味なのか？",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5094.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-11-29T03:00:34+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -1161,6 +1348,16 @@
       ]
     },
     {
+      "id": "3178e6960e8d8ca555dd",
+      "title": "【ひばりヶ丘】ラーメン二郎 ひばりヶ丘駅前店｜やっぱりヒバジはサイコーだった♪",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5112.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-11-27T11:09:49+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "4acc266afe90c59d7f9b",
       "title": "内定式の帰りに100人位いる時に陽キャが「飲み放題付き3500円行く人！」と声をかけていたとき…「あれ蹴って1000円くらいのケーキ食べに行こ」と誘った6人と今も仲良しな話",
       "url": "https://togetter.com/li/2775649",
@@ -1555,6 +1752,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "61e4332698657b07812f",
+      "title": "【創業年順】東京近郊の古典酒場・老舗大衆酒場135選②",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5105.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-11-26T20:55:48+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -12173,6 +12380,7 @@
     "46249032295",
     "46350386391",
     "46397878528",
-    "46578793697"
+    "46578793697",
+    "46634446375"
   ]
 }
