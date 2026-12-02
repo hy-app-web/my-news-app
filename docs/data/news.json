@@ -1,12 +1,146 @@
 {
-  "updatedAt": "2026-12-02T04:59:04+00:00",
+  "updatedAt": "2026-12-02T11:09:36+00:00",
   "articles": [
+    {
+      "id": "a7bf1f66672c27f7ecd9",
+      "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
+      "source": "forest.watch.impress.co.jp",
+      "publishedAt": "2026-12-02T08:29:15+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "071d5e86550bdb82a52d",
+      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-02T08:05:55+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "c5f06480ab4a738c1258",
+      "title": "馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた - 電脳塵芥",
+      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
+      "source": "nou-yunyun.hatenablog.com",
+      "publishedAt": "2026-12-02T08:02:26+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0cf2045459d0724e1fbd",
+      "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
+      "url": "https://wirelesswire.jp/2026/12/95023/",
+      "source": "wirelesswire.jp",
+      "publishedAt": "2026-12-02T07:37:22+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "2c5d7b529c24c049e387",
+      "title": "「何かシートがゴワゴワする」と点検依頼が来た車を診断したら「エアバック系統に異常な電流値」→シートを切ると、恐ろしい光景が広がった",
+      "url": "https://togetter.com/li/2777584",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-02T06:36:47+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "d41a47bf92e9c68d7430",
+      "title": "非エンジニアでも簡単にAI知識を共有できる仕組み「AIスコープフォルダ」をつくった - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/2026/12/ai-scope-folder",
+      "source": "engineering.nature.global",
+      "publishedAt": "2026-12-02T05:56:32+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7cef7fbf61c718d0beec",
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-02T05:13:24+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f08b4932bfde54d3b077",
+      "title": "ウォーレン・バフェットさん(96)死去、ついに毎日飲むコーラに負ける : 市況かぶ全力２階建",
+      "url": "https://kabumatome.doorblog.jp/archives/66033919.html",
+      "source": "kabumatome.doorblog.jp",
+      "publishedAt": "2026-12-02T05:01:47+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "7e2779e7deefadc8b050",
+      "title": "バフェット氏死去、「投資の国」築いた賢人 日本に響く繁栄の哲学 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCD020RI0S6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-02T03:37:22+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "9f3f99cebf6f60da9599",
+      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-02T03:20:44+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
     {
       "id": "eb1ec5916084f8651ecc",
       "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
       "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
       "source": "www.itmedia.co.jp",
       "publishedAt": "2026-12-02T03:15:23+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "4a85f97a863668323530",
+      "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-02T03:03:03+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "643fc2c4f417e9af2aa5",
+      "title": "「世界で最も偉大な投資家」バフェット氏が死去 財産寄付を誓った米富豪 - BBCニュース",
+      "url": "https://www.bbc.com/japanese/articles/ckedqx2j34qjo",
+      "source": "www.bbc.com",
+      "publishedAt": "2026-12-02T02:53:07+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "0d50a3157597ad0de590",
+      "title": "電磁的記録提供命令めぐる令状請求で違法の初判断 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84810",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-02T02:44:21+00:00",
       "topics": [
         "テクノロジー"
       ]
@@ -29,6 +163,27 @@
       "publishedAt": "2026-12-02T02:17:28+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "b76a6f0ce3ffbe6e6808",
+      "title": "なぜ日本の「オープンイノベーション」は下請けいじめに変質するのか？──ピッチで絶賛された元社長が解剖する「日・米・中アクセラレーター」の残酷な構造差【ゆっくりB級地政学・特別解説】｜そうきゅう",
+      "url": "https://note.com/ura_handagote/n/ne15726641c76",
+      "source": "note.com",
+      "publishedAt": "2026-12-02T01:39:24+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "9c12f6d871f519fc6070",
+      "title": "「消費する趣味より、クリエイトする趣味のほうが偉い論」を見て思ったが、「作りたい人ばかり多くて、消費する人が全然いなくて困ってる界隈」って多いのでは。演劇とか",
+      "url": "https://togetter.com/li/2777503",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-02T01:21:57+00:00",
+      "topics": [
+        "経済",
+        "バズ"
       ]
     },
     {
@@ -104,6 +259,16 @@
       ]
     },
     {
+      "id": "18e03092e17eded3d885",
+      "title": "EUが日本製エコカー締め出し HVなど対象、緊急輸入制限を暫定発動 競争力低下の恐れ",
+      "url": "https://www.sankei.com/article/20261202-5RTBSJEJWBKBXENQ6PUINJ53AQ/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-01T21:23:43+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "c82b7a3554fc3d2dffce",
       "title": "[スタパ齋藤のApple野郎] AIがきっかけでATOKに戻った話",
       "url": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2161039.html",
@@ -133,6 +298,16 @@
         "ビジネス",
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "5f12ea5260256a55d310",
+      "title": "時給1600円のはずが… ノジマ学生バイト“下位3分の1は降給” 研修1か月でエアコン販売も任され「最低賃金まで下がりうる」 組合が改善要求（弁護士JPニュース） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b9a621bcf30ea4519ebcd313ad85e8f5307f8b95",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-01T12:40:06+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -213,6 +388,16 @@
       "url": "https://www.afpbb.com/articles/-/3665110",
       "source": "www.afpbb.com",
       "publishedAt": "2026-12-01T06:32:20+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "1532b2585fef4fd6685f",
+      "title": "【速報】原潜導入は憲法に違反せずと防衛相",
+      "url": "https://www.47news.jp/15313051.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-01T05:22:09+00:00",
       "topics": [
         "ビジネス"
       ]
@@ -683,6 +868,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "f62cb59acbb12eab9314",
+      "title": "ベトナム料理人の1人家鍋「フォー・ガー風 スパイス鶏鍋」。フォーのスープで鍋を作ったらシメまで最高だった - メシ通 | ホットペッパーグルメ",
+      "url": "https://www.hotpepper.jp/mesitsu/entry/kiyamamoto/2026-01370",
+      "source": "www.hotpepper.jp",
+      "publishedAt": "2026-11-30T00:51:25+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -4381,6 +4576,16 @@
       "topics": [
         "テクノロジー",
         "バズ"
+      ]
+    },
+    {
+      "id": "fccb8c37f8633a8602d3",
+      "title": "はしご HASHIGO｜東京のミニシアター・名画座の上映スケジュールと時間割",
+      "url": "https://hashigo.tokyo/",
+      "source": "hashigo.tokyo",
+      "publishedAt": "2026-11-22T12:37:23+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -12588,6 +12793,7 @@
     "46397878528",
     "46578793697",
     "46634446375",
-    "46813746715"
+    "46813746715",
+    "46868383863"
   ]
 }
