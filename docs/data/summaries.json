@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-02-18",
+      "generatedAt": "2026-12-02T09:06:51.761Z",
+      "scheduledFor": "2026-12-02T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 17,
+      "items": [
+        {
+          "id": "bc12a59a650cbbba867f",
+          "summary": "GMOインターネットの映像担当者が、動画の仕上がりのばらつきを抑える制作方法を紹介した。Figmaで色や書体などを管理し、Notionに判断の記録を残し、Claudeを使って構成からレビューまで進める。",
+          "basis": "本文",
+          "sourceUrl": "https://developers.gmo.jp/technology/87369/"
+        },
+        {
+          "id": "fb72916b12e800d30262",
+          "summary": "AWSは、AIエージェントと数学的な検証を組み合わせてバグを探す「Project C2」を発表した。仕様と実際のコードの挙動を比較し、見つかった問題をテストで確認して修正案を作る仕組みで、現在は特定の顧客に提供している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html"
+        },
+        {
+          "id": "15cdd89c339bb94f9770",
+          "summary": "Valveは、2027年2月に予定していたSteam Nextフェスの開催中止を発表した。ゲームや体験版の増加で審査に遅れが生じており、提出手順や作品の見つけやすさを改善する時間を確保するためだという。",
+          "basis": "本文",
+          "sourceUrl": "https://automaton-media.com/articles/newsjp/20261201-481806/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-01-18",
       "generatedAt": "2026-12-01T09:02:20.404Z",
       "scheduledFor": "2026-12-01T18:00:00+09:00",
