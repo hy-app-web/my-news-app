@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-12-01T11:14:16+00:00",
+  "updatedAt": "2026-12-02T04:59:04+00:00",
   "articles": [
+    {
+      "id": "eb1ec5916084f8651ecc",
+      "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-02T03:15:23+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "f1289c6c51a8a9858c49",
+      "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
+      "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
+      "source": "speakerdeck.com",
+      "publishedAt": "2026-12-02T02:36:30+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "3736dfd7388b19f48240",
+      "title": "オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、 AI生成の政治的誤情報",
+      "url": "https://www.cnn.co.jp/fringe/35255698.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-02T02:17:28+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "baff8eb4276d425cf753",
+      "title": "SET から PdE に転向して 2 か月。AI 時代の開発で、何に頭を使うか - Nealle Developer's Blog",
+      "url": "https://nealle-dev.hatenablog.com/entry/2026/12/02/654789",
+      "source": "nealle-dev.hatenablog.com",
+      "publishedAt": "2026-12-02T00:11:30+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e696c0059bcf2e82e538",
+      "title": "「投資の神様」ウォーレン・バフェット氏が死去、96歳（ロイター） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/a8be73600d7dff508fa7a16b46f6789f197cdc54",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-01T23:37:55+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "42f3ed6fd3a2cf1b0e15",
+      "title": "“投資の神様”ウォーレン・バフェット氏が死去 96歳 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-01T23:29:07+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1df3b57d2b665149fa87",
+      "title": "ウォーレン・バフェット氏死去 96歳、「投資の神様」 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN184E70Y2A910C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-01T23:15:53+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "bc12a59a650cbbba867f",
+      "title": "誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方 / 開発者向けブログ・イベント | GMO Developers",
+      "url": "https://developers.gmo.jp/technology/87369/",
+      "source": "developers.gmo.jp",
+      "publishedAt": "2026-12-01T22:27:06+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "921dafc70f5828f31186",
+      "title": "情報漏洩の楽天証券、顧客が億円単位の他社移管 新事業延期で成長に影 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-01T22:16:27+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "972feb78b1e2a91403a9",
+      "title": "【中野】魚せん 中野｜海鮮とホルモン鍋を楽しむ3時間飲み放題",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5107.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-12-01T21:26:32+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "c82b7a3554fc3d2dffce",
+      "title": "[スタパ齋藤のApple野郎] AIがきっかけでATOKに戻った話",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2161039.html",
+      "source": "k-tai.watch.impress.co.jp",
+      "publishedAt": "2026-12-01T21:21:43+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "86cf8efa95b858743066",
+      "title": "丸源 羽曳野店 肉そば（2026年）",
+      "url": "https://fairysbible.com/blog-entry-6719.html",
+      "source": "fairysbible.com",
+      "publishedAt": "2026-12-01T16:06:12+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "16e1e635ceba082189d7",
+      "title": "クールジャパン機構廃止へ 経産省検討会が方針、累損540億円 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA188DP0Y6A111C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-01T13:47:13+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "3fbc1d229a9a982f05e8",
+      "title": "Amazon、「ライフ」「成城石井」など食品スーパー8社と提携解消 生鮮品配達を自前に一本化 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC016PG0R01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-01T12:19:03+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "05d6e6a663a66837d3cb",
+      "title": "ロシア人「アルバイトのおかげで、毎日、外国人観光客が日本でどんなクソみたいなものを買ってるか見てる。ソーセージ型のしおり、どう思う？」",
+      "url": "https://togetter.com/li/2777259",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-01T11:53:17+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "cdeafde2e15ab942abad",
+      "title": "ライブハウスのドリンク代は700円時代へ、工夫する店舗やサブスク構想も - 音楽ナタリー",
+      "url": "https://natalie.mu/music/column/700533",
+      "source": "natalie.mu",
+      "publishedAt": "2026-12-01T08:49:00+00:00",
+      "topics": [
+        "ビジネス",
+        "東京"
+      ]
+    },
     {
       "id": "fb72916b12e800d30262",
       "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
@@ -10,6 +175,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "31503aec60bc828e5f4a",
+      "title": "自分の実家の『水炊き』の作り方で夫に作ってあげたら、「出汁に味がない、鶏肉のほかにエビも入れてほしかった」と言い「それは寄せ鍋や！」で大げんかが勃発した",
+      "url": "https://togetter.com/li/2777202",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-01T07:20:31+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -30,6 +205,16 @@
       "publishedAt": "2026-12-01T07:06:55+00:00",
       "topics": [
         "イベント"
+      ]
+    },
+    {
+      "id": "311636203dc6e3feef03",
+      "title": "米、中国での事業環境「著しい悪化」と警告 外国企業に対する当局の権限拡大で",
+      "url": "https://www.afpbb.com/articles/-/3665110",
+      "source": "www.afpbb.com",
+      "publishedAt": "2026-12-01T06:32:20+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -159,6 +344,16 @@
       ]
     },
     {
+      "id": "966fe39bd5ed2772a10a",
+      "title": "「基地抗議の市民」想定し対処訓練 米軍と陸自、10月の共同演習で 沖縄",
+      "url": "https://ryukyushimpo.jp/newspaper/entry-5621895.html",
+      "source": "ryukyushimpo.jp",
+      "publishedAt": "2026-12-01T01:03:50+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
       "id": "8a41c52942a4d05a14f7",
       "title": "労働集約ビジネスの理想と現実 | 社長ブログ | 才流",
       "url": "https://sairu.co.jp/blog/111423/",
@@ -200,6 +395,17 @@
       "topics": [
         "ビジネス",
         "経済"
+      ]
+    },
+    {
+      "id": "e43c64f3c5008cfc120b",
+      "title": "「プロの数学者でも戸惑うのか…」AIの進化をめぐる東大教授の独白に、「自分で考える喜びは変わらない」と言いたいが、若い世代にはそう簡単な話ではない",
+      "url": "https://togetter.com/li/2777046",
+      "source": "togetter.com",
+      "publishedAt": "2026-11-30T23:21:37+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
       ]
     },
     {
@@ -12381,6 +12587,7 @@
     "46350386391",
     "46397878528",
     "46578793697",
-    "46634446375"
+    "46634446375",
+    "46813746715"
   ]
 }
