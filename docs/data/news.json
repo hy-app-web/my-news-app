@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-03T05:02:13+00:00",
+  "updatedAt": "2026-12-03T11:16:33+00:00",
   "articles": [
+    {
+      "id": "6cf587f19515a07c444e",
+      "title": "政府投資案件の建設「AI活用」要件、4.8万人分を省力化 成長戦略計画 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-03T08:40:43+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "540f96945ab0876c1492",
+      "title": "タコ、マグロ、うなぎに続いて牛タンも海外にバレそう…逆に「日本人が全然食べないけど実はめっちゃうまい輸出品」を先に探そうぜ",
+      "url": "https://togetter.com/li/2778096",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-03T07:03:18+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "d40b562b53b8b2510386",
+      "title": "中国による沖縄･尖閣の先制攻撃は99･99％ないのに…元防衛研究所所員が語る日本だけ｢台湾有事｣が過熱するワケ",
+      "url": "https://president.jp/articles/-/123513",
+      "source": "president.jp",
+      "publishedAt": "2026-12-03T03:36:09+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "f89813dac1f6eac3a2a3",
+      "title": "東京電力が外部資本を過半受け入れ 原発除く事業新会社に、国は黄金株 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC241090U6A121C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-03T03:16:30+00:00",
+      "topics": [
+        "AI",
+        "経済"
+      ]
+    },
     {
       "id": "ead6507135e610cd1533",
       "title": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘 NATOへの波及に懸念高まる",
@@ -9,6 +52,27 @@
       "publishedAt": "2026-12-03T03:11:53+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "8e90aa88282303fc4e53",
+      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-03T03:05:52+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "9e4426ff2452df81efc7",
+      "title": "データはどこに置く？ 印刷にかすれがあっても大丈夫？――JRグループの「QRきっぷ」化 気になる点をJR東日本に聞いた",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/02/news092.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-03T03:01:10+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -29,6 +93,16 @@
       "publishedAt": "2026-12-03T01:59:16+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "20ef3fc26c7c25ff6057",
+      "title": "モノレールがつなぐ多摩の南北 11路線またぐ広域ネットワーク誕生へ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCC184UO0Y6A111C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-03T01:31:29+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -64,6 +138,17 @@
       ]
     },
     {
+      "id": "fbdde90cfb243b842034",
+      "title": "イベントに外国人が来ても日本語で接客するけど、その理由が「日本人は外国人はみんなアメリカ人だと思って英語で話しかけてきて不快」と言ってるのを何度も見たから",
+      "url": "https://togetter.com/li/2777980",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-03T00:19:50+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
       "id": "ad6fa3dfebc77f80b34c",
       "title": "プリッと甘い生ほたてが絶品！阪急三番街で豪華海鮮重を実食 - うきさんぽの海鮮旅行記",
       "url": "https://ukisanpo.hatenablog.com/entry/2026/12/03/083624",
@@ -95,6 +180,26 @@
       ]
     },
     {
+      "id": "2cdd1c2cc77aac62e938",
+      "title": "ヤンマー、1000億円でサーモン養殖設備大手を買収 北欧の技術展開へ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUF307TD0Q6A131C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-02T21:17:07+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "aa0bbedb10e94069bd74",
+      "title": "年末年始に食べたい駅弁はどれ？ グランスタ東京の売上No.1弁当が集結「TOKYO BENTO EXPO（駅すぽ）」12月21日～1月末開催",
+      "url": "https://travel.watch.impress.co.jp/docs/news/2161397.html",
+      "source": "travel.watch.impress.co.jp",
+      "publishedAt": "2026-12-02T21:06:02+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
       "id": "6b42f237fcd6af741054",
       "title": "ラピダス、主力AI半導体量産を先送り 先行顧客向けは27年度計画維持 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/",
@@ -104,6 +209,16 @@
         "AI",
         "ビジネス",
         "経済"
+      ]
+    },
+    {
+      "id": "c7d66ee7722b08e4c9ec",
+      "title": "法人の新築マンション1年内転売、譲渡益に10%追加課税 政府・与党 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA021ET0S6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-02T19:33:20+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -125,6 +240,17 @@
       "publishedAt": "2026-12-02T14:56:46+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "2e8ec0b3a7a547c0f6cd",
+      "title": "【ホラー】VRChatをやってもいないのにBOOTHにVRChat対応AI商品を出したら…｜せちろー",
+      "url": "https://note.com/sechiro_vrc/n/nd2d0aef07cfc",
+      "source": "note.com",
+      "publishedAt": "2026-12-02T13:32:36+00:00",
+      "topics": [
+        "AI",
+        "経済"
       ]
     },
     {
@@ -150,6 +276,16 @@
       ]
     },
     {
+      "id": "31c75969a2a7b3a451ba",
+      "title": "《ビジュアル代に政治資金1300万》高市首相が頼るミス慶應SFC社長の「正体」 | 週刊文春",
+      "url": "https://bunshun.jp/denshiban/articles/b15391",
+      "source": "bunshun.jp",
+      "publishedAt": "2026-12-02T09:28:11+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "410d7f632421f336dec6",
       "title": "スマホのデータ提供命令、捜査機関が抽出は「違法」 最高裁初判断 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOUD015M40R01C26A2000000/",
@@ -165,6 +301,16 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
       "source": "www.itmedia.co.jp",
       "publishedAt": "2026-12-02T09:17:31+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "cb5dfdd4fb67b5ec15fa",
+      "title": "通信の秘密を侵害/警職法改定案可決 仁比氏が批判 | しんぶん赤旗｜日本共産党",
+      "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-02/2026120202_03_0.php",
+      "source": "www.jcp.or.jp",
+      "publishedAt": "2026-12-02T09:17:04+00:00",
       "topics": [
         "テクノロジー"
       ]
@@ -240,6 +386,16 @@
       "publishedAt": "2026-12-02T06:36:47+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "88a62071f8d336bddb6b",
+      "title": "“最貧国”から抜け出す険しい道のり | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84872",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-02T06:14:33+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -334,6 +490,16 @@
       ]
     },
     {
+      "id": "4a0fd1ab16939d32e0e4",
+      "title": "OpenMono · The open source mono font",
+      "url": "https://openmono.com/",
+      "source": "openmono.com",
+      "publishedAt": "2026-12-02T02:36:56+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "f1289c6c51a8a9858c49",
       "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
       "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
@@ -351,6 +517,18 @@
       "publishedAt": "2026-12-02T02:17:28+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "a5721e9e8b33ec7d2152",
+      "title": "「給与増でも3.6万人の流出超過、他産業へ人材が奪われ続ける建設業」2025年建設業の転職動向",
+      "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news011.html",
+      "source": "built.itmedia.co.jp",
+      "publishedAt": "2026-12-02T01:42:27+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
       ]
     },
     {
@@ -812,6 +990,16 @@
       ]
     },
     {
+      "id": "99452c5be7d9dc8a05dc",
+      "title": "【保存版】ラーメン二郎・インスパイア系＆G系グルメ63選！実食レポを一挙公開",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5119.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-11-30T21:24:47+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "8153478ecd5d8162456c",
       "title": "[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？ VoLTEからVoNRへの進化",
       "url": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html",
@@ -873,6 +1061,26 @@
       "publishedAt": "2026-11-30T12:19:00+00:00",
       "topics": [
         "東京"
+      ]
+    },
+    {
+      "id": "8539b72ec79907232dc2",
+      "title": "糖尿病の入院食が「角砂糖18個分」…血糖値478で緊急入院した作家に、病院が“大盛り白米”を出した根深い矛盾 | 文春オンライン",
+      "url": "https://bunshun.jp/articles/-/94020",
+      "source": "bunshun.jp",
+      "publishedAt": "2026-11-30T12:12:25+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "46adcce7f57b08cf72a5",
+      "title": "能動的サイバー防御 国内通信の監視拡大を検討 「秘密侵害」懸念も：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVCZ2Q03VCZUTFK013M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-11-30T11:31:09+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -13003,6 +13211,7 @@
     "46634446375",
     "46813746715",
     "46868383863",
-    "47039604798"
+    "47039604798",
+    "47094306587"
   ]
 }
