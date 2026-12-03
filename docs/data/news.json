@@ -1,6 +1,184 @@
 {
-  "updatedAt": "2026-12-02T11:09:36+00:00",
+  "updatedAt": "2026-12-03T05:02:13+00:00",
   "articles": [
+    {
+      "id": "ead6507135e610cd1533",
+      "title": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘 NATOへの波及に懸念高まる",
+      "url": "https://www.cnn.co.jp/world/35255762.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-03T03:11:53+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "309069073049dfb11b04",
+      "title": "牛丼チェーンのどんぶりをじっくり見たことがなかった",
+      "url": "https://dailyportalz.jp/kiji/gyudon-bowl-designs",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-03T02:34:53+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "c00c6c58501bf6b54e73",
+      "title": "アメリカ人「日本の寿司は最悪だ、というのも、これのせいで日本以外の場所で食べる寿司がすべて台無しになってしまったからだ」",
+      "url": "https://togetter.com/li/2777996",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-03T01:59:16+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "3a7325ef78d801d53856",
+      "title": "なぜヒューマノイドブームは収束に向かうのか。ロボット研究者に聞く、頭で考えて動く機械の限界 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_982/",
+      "source": "levtech.jp",
+      "publishedAt": "2026-12-03T01:30:39+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "48d811fa254fa6f623c9",
+      "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告 AIによる暗号研究の進展受け",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-03T01:08:40+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "21efbc27bb75fb0ebc25",
+      "title": "開栓で訪問したお客さんのビルトインコンロが点火せず、20年以上前のコンロで修理不可…取替の見積りの話になりお客さんがAIで調べた結果、ウチのコンロはボッタクリ扱いに",
+      "url": "https://togetter.com/li/2777975",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-03T00:52:28+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "ad6fa3dfebc77f80b34c",
+      "title": "プリッと甘い生ほたてが絶品！阪急三番街で豪華海鮮重を実食 - うきさんぽの海鮮旅行記",
+      "url": "https://ukisanpo.hatenablog.com/entry/2026/12/03/083624",
+      "source": "ukisanpo.hatenablog.com",
+      "publishedAt": "2026-12-02T23:42:01+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "cf558ed4155e70f44df7",
+      "title": "出来レースの業者選定コンペを成立させるには誠意が必要だよ。 - Everything you've ever Dreamed",
+      "url": "https://delete-all.hatenablog.com/entry/2026/12/03/063000",
+      "source": "delete-all.hatenablog.com",
+      "publishedAt": "2026-12-02T22:54:42+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "94217e0f022a4bb1feff",
+      "title": "賃貸入居者向け「朝食100円食堂」 おひとり様のゆるい居場所にも - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUD283JV0Y6A920C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-02T21:43:57+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "6b42f237fcd6af741054",
+      "title": "ラピダス、主力AI半導体量産を先送り 先行顧客向けは27年度計画維持 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-02T20:34:31+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "fdb0611d21e7f1ca0f09",
+      "title": "AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で",
+      "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000",
+      "source": "ymrl-dev.hateblo.jp",
+      "publishedAt": "2026-12-02T15:24:39+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "4fe434ebd2ab94dcb652",
+      "title": "2026年12月2日(水) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98010762.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-02T14:56:46+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "a2f26c3142af808d531a",
+      "title": "昔店で出してた料理は業務スーパーの激安フライドポテト、業務用冷凍ローストビーフをカットして型押ししたコメの上に乗せた肉寿司だったけど、これで大成功だった",
+      "url": "https://togetter.com/li/2777679",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-02T12:28:28+00:00",
+      "topics": [
+        "ビジネス",
+        "イベント"
+      ]
+    },
+    {
+      "id": "34a3b4a9f7ad66906e5e",
+      "title": "playground/2026-12-01-software-factory-hackathon-recap/article.md at main · mizchi/playground",
+      "url": "https://github.com/mizchi/playground/blob/main/2026-12-01-software-factory-hackathon-recap/article.md",
+      "source": "github.com",
+      "publishedAt": "2026-12-02T12:22:05+00:00",
+      "topics": [
+        "AI",
+        "イベント"
+      ]
+    },
+    {
+      "id": "410d7f632421f336dec6",
+      "title": "スマホのデータ提供命令、捜査機関が抽出は「違法」 最高裁初判断 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUD015M40R01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-02T09:17:41+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "23aa9ee36f9dc2b8abc3",
+      "title": "スマホのロック解除だけ求めデータ抽出は「違法」 電磁的記録提供命令巡り最高裁が初判断",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-02T09:17:31+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "a83c47e3b04d7443d586",
+      "title": "【分析】死去した投資家ウォーレン・バフェット氏、ジェンスン・フアン氏とは対極",
+      "url": "https://www.cnn.co.jp/business/35255729.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-02T09:15:45+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
     {
       "id": "a7bf1f66672c27f7ecd9",
       "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
@@ -42,6 +220,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "deb3ebecf3e544439c5c",
+      "title": "薬価改定引き下げへ 市場価格が公定価格を平均4.4％下回る | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85017",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-02T06:56:31+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -187,6 +375,16 @@
       ]
     },
     {
+      "id": "75439729e3d611063201",
+      "title": "イノシン酸とグルタミン酸が合わさると旨味が増幅されて最強になるという理論が料理漫画の世界で必殺技のごとく使われているのを見て育ち、この法則が自分が自炊料理をするときの最優先事項となりました。 トマト・昆布・チーズが関与していない肉魚料理にはだいたいグルタミン酸が必要不可欠という認識があり、化学調味料をパッパしていたのですが、冷静に世間のレシピを見るとイノ×グルはそこまで支配的な法則ではない気がしてきています。 最高のステーキや焼き鳥は塩だけでいただくし、刺身も醤油だけでいただきます。熟成した肉や醤油にグル",
+      "url": "https://mond.how/topics/i3klr60e6tvaoq1/o29c1bexl0u1t98",
+      "source": "mond.how",
+      "publishedAt": "2026-12-02T00:15:59+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "baff8eb4276d425cf753",
       "title": "SET から PdE に転向して 2 か月。AI 時代の開発で、何に頭を使うか - Nealle Developer's Blog",
       "url": "https://nealle-dev.hatenablog.com/entry/2026/12/02/654789",
@@ -246,6 +444,16 @@
       "publishedAt": "2026-12-01T22:16:27+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "9bf3d94911586e3f963e",
+      "title": "羽田空港めざす鉄道新線「羽田空港アクセス線」 都が渋谷・新宿に向かう「西山手ルート」を推す理由 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCC2417P0U6A121C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-01T22:16:24+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -12794,6 +13002,7 @@
     "46578793697",
     "46634446375",
     "46813746715",
-    "46868383863"
+    "46868383863",
+    "47039604798"
   ]
 }
