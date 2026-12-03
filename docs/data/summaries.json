@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-03-18",
+      "generatedAt": "2026-12-03T08:59:49.638Z",
+      "scheduledFor": "2026-12-03T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 17,
+      "items": [
+        {
+          "id": "cf558ed4155e70f44df7",
+          "summary": "給食会社の営業担当者が、業者選定の入札やコンペについて自身の経験をつづった。公正な審査を目指して会社名を伏せた提案と発表を求める事例を紹介し、発注者の対応や選考のあり方について考えている。",
+          "basis": "本文",
+          "sourceUrl": "https://delete-all.hatenablog.com/entry/2026/12/03/063000"
+        },
+        {
+          "id": "23aa9ee36f9dc2b8abc3",
+          "summary": "最高裁は、電磁的記録提供命令でスマートフォンのロック解除だけを求め、データ抽出を捜査機関が行うことを前提とした運用を違法と判断した。制度の規定自体は憲法違反ではないとした上で、今回の令状を取り消した。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/"
+        },
+        {
+          "id": "071d5e86550bdb82a52d",
+          "summary": "NVIDIAは、医療・生物学向けの「CodonFM 5B」や、AIエージェント向けの「Nemotron 4 Super」など複数のオープンモデルを発表した。意思決定向けのモデルや、金融・小売業向けのモデルも含まれる。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-02-18",
       "generatedAt": "2026-12-02T09:06:51.761Z",
       "scheduledFor": "2026-12-02T18:00:00+09:00",
