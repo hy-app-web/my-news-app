@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-04-18",
+      "generatedAt": "2026-12-04T08:58:45.590Z",
+      "scheduledFor": "2026-12-04T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 16,
+      "items": [
+        {
+          "id": "a97d401893813ec74b72",
+          "summary": "熊本日日新聞は、陸上自衛隊による個人情報収集を巡り、同じ「BSD報告書」という用語が米軍の公開資料にも記載されていたと報じた。政府はこれまで、自衛隊の報告書の存否について明らかにしていない。",
+          "basis": "本文",
+          "sourceUrl": "https://kumanichi.com/articles/2064654"
+        },
+        {
+          "id": "1a244b7bb7540ab41070",
+          "summary": "端末アプリ「Rex」は、複数の端末やコンピューターにまたがる作業やAIエージェントの実行を管理できると案内している。接続を切ってもセッションを維持し、別の端末から続きを開ける仕組みだという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.superlogical.com/rex"
+        },
+        {
+          "id": "352b8d60e955682e1ed5",
+          "summary": "「unkernel」はLinuxカーネルをWebAssemblyに変換し、ブラウザー上でLinux環境を動かす仕組みだ。GIGAZINEは実際にデスクトップを起動し、ターミナルの操作やアプリの追加を試した様子を紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/"
+        },
+        {
+          "id": "0aa0fb8ae024b9e609b3",
+          "summary": "米IT大手8社は、耐量子暗号への移行を急ぐよう求めた米政府機関の勧告を支持する共同声明を発表した。政府側はAIの進歩が直ちに広範な脅威になるわけではないとしつつ、官民での対策強化を促している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-03-18",
       "generatedAt": "2026-12-03T08:59:49.638Z",
       "scheduledFor": "2026-12-03T18:00:00+09:00",
