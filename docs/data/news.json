@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-04T04:10:30+00:00",
+  "updatedAt": "2026-12-04T10:00:52+00:00",
   "articles": [
+    {
+      "id": "23ed2867e63f8827cb0f",
+      "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
+      "url": "https://togetter.com/li/2778513",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-04T06:57:40+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "87105fff2b2986925c79",
+      "title": "あの、住宅ローンってわざわざ繰り上げ返済する必要あるんですか？ 団信もついてるし、インフレで借金の実質的な価値も下がる。 だったら35年かけてゆっくり返した方が得じゃないですか？？→「繰上げ返済で完済しました 負債なしです」",
+      "url": "https://posfie.com/@petaritape/p/fsgmXIL",
+      "source": "posfie.com",
+      "publishedAt": "2026-12-04T06:39:15+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "c7fde287e3e7c5407f04",
+      "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
+      "url": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-04T03:55:37+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e207bad194f96339ed83",
+      "title": "今年11月にSteamで発売されたゲーム、80％以上が「同接10人未満」であると調査報告される。供給過多 - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261204-482680/",
+      "source": "automaton-media.com",
+      "publishedAt": "2026-12-04T03:53:17+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1ff7549ea174c1597d42",
+      "title": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2161928.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-04T03:11:04+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "eb2f4dd38e33abb76927",
+      "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
+      "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-04T03:04:41+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
     {
       "id": "3bd300f99e637b86bcd1",
       "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
@@ -88,6 +151,16 @@
       ]
     },
     {
+      "id": "e72a3828698e60d02474",
+      "title": "おこめ券採用、わずか35市区町村 食料品高騰対策で 朝日新聞調査：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD23WHNVD2ULFA01CM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-03T21:38:26+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "0b17d1f6e5c19a73b58a",
       "title": "【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
       "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
@@ -118,6 +191,17 @@
       "topics": [
         "AI",
         "経済"
+      ]
+    },
+    {
+      "id": "742a92f6de55ab69b5c2",
+      "title": "睡眠時間を伸ばせばGDPが上がるけど睡眠時間伸ばすの無理では？",
+      "url": "https://anond.hatelabo.jp/20261203225346",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-03T13:54:02+00:00",
+      "topics": [
+        "経済",
+        "バズ"
       ]
     },
     {
@@ -163,6 +247,16 @@
       ]
     },
     {
+      "id": "3d38fb7e74a2c8c5fd25",
+      "title": "高市首相「財務省なぎ倒すのを手伝って」介護報酬巡る自民党の提言に：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD32TMZVD3UTFK00QM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-03T09:23:27+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "bf89e6e5e3fec4a74cba",
       "title": "ゼッテリア、完熟トマト＆ひき肉の濃厚ミートソースをサクサクのパイで包んだ「ミートパイ」を限定発売！",
       "url": "https://gourmet.watch.impress.co.jp/docs/news/2161651.html",
@@ -194,6 +288,17 @@
       ]
     },
     {
+      "id": "f42bd2bcfa25c4532324",
+      "title": "アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-03T08:27:45+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "48e4af21d45628b9afe6",
       "title": "丿貫 福富町本店@関内 | MusicArena",
       "url": "https://musicarena.exblog.jp/35365330/",
@@ -212,6 +317,37 @@
       "topics": [
         "バズ",
         "グルメ"
+      ]
+    },
+    {
+      "id": "4845346a29ccafcd9547",
+      "title": "京都銀行、1万人超の個人情報が漏えい 免許証やマイナンバーカードの画像も",
+      "url": "https://japan.cnet.com/article/35255776/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-03T06:10:19+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "eae4398f254163a266e9",
+      "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
+      "url": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-03T03:49:45+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "3ddd6f429c0313e9df6e",
+      "title": "TikTokの投稿数が前年比37％増、しかし閲覧数は半減に──2026年の各SNS動向を分析したレポートが公開",
+      "url": "https://kai-you.net/article/97322",
+      "source": "kai-you.net",
+      "publishedAt": "2026-12-03T03:48:17+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -295,6 +431,17 @@
       "publishedAt": "2026-12-03T01:59:16+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "0a1a1f3029e82005c420",
+      "title": "20代既婚女性だけど十分狂ってるよ",
+      "url": "https://anond.hatelabo.jp/20261203104442",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-03T01:54:06+00:00",
+      "topics": [
+        "経済",
+        "バズ"
       ]
     },
     {
@@ -392,6 +539,16 @@
       ]
     },
     {
+      "id": "2db05024144f6e6f42de",
+      "title": "入場料990円の書店、大垣書店が京都で開業 本離れ受け滞在型に活路 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUF300860Q6A131C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-02T21:42:07+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "2cdd1c2cc77aac62e938",
       "title": "ヤンマー、1000億円でサーモン養殖設備大手を買収 北欧の技術展開へ - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOUF307TD0Q6A131C2000000/",
@@ -431,6 +588,16 @@
       "publishedAt": "2026-12-02T19:33:20+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "4cbe9adac77fc9565530",
+      "title": "鮭ときのこのマヨチーズ焼き＆鶏だんごの和風スープ - うちごはんはマーシャもいっしょ♪",
+      "url": "https://marsyatoissyo-yo.com/entry/2026/12/03/010408",
+      "source": "marsyatoissyo-yo.com",
+      "publishedAt": "2026-12-02T19:14:29+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -538,6 +705,16 @@
       ]
     },
     {
+      "id": "e58a0d2c5f65ba190415",
+      "title": "ローソン、店内調理ロボで出来たてラーメン 399円から",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161265.html",
+      "source": "www.watch.impress.co.jp",
+      "publishedAt": "2026-12-02T08:33:32+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "a7bf1f66672c27f7ecd9",
       "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
       "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
@@ -611,6 +788,16 @@
       ]
     },
     {
+      "id": "28d9fecd125245018020",
+      "title": "ソニー、写真がAIではなく実写だと証明できるサービス 個人にも開放",
+      "url": "https://japan.cnet.com/article/35255709/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-02T05:59:32+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "d41a47bf92e9c68d7430",
       "title": "非エンジニアでも簡単にAI知識を共有できる仕組み「AIスコープフォルダ」をつくった - Nature Engineering Blog",
       "url": "https://engineering.nature.global/entry/2026/12/ai-scope-folder",
@@ -628,6 +815,16 @@
       "publishedAt": "2026-12-02T05:13:24+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "5d3e74c19937b3f2fe9b",
+      "title": "mercari0",
+      "url": "https://zero.ai.mercari.com/ja",
+      "source": "zero.ai.mercari.com",
+      "publishedAt": "2026-12-02T05:03:48+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -884,6 +1081,16 @@
       "publishedAt": "2026-12-01T16:06:12+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "48f404b222f40a9b5cd9",
+      "title": "[第2話]少女奴隷商のおっさん - 大和ケイスケ | 少年ジャンプ＋",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207427",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-01T15:00:20+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -13425,6 +13632,7 @@
     "46868383863",
     "47039604798",
     "47094306587",
-    "47264573296"
+    "47264573296",
+    "47311861460"
   ]
 }
