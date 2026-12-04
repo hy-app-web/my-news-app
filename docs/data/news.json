@@ -1,6 +1,177 @@
 {
-  "updatedAt": "2026-12-03T11:16:33+00:00",
+  "updatedAt": "2026-12-04T04:10:30+00:00",
   "articles": [
+    {
+      "id": "3bd300f99e637b86bcd1",
+      "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
+      "source": "tech.speee.jp",
+      "publishedAt": "2026-12-04T02:31:56+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "7ff7ddcc7c2ff2d9dea6",
+      "title": "『ドラクエ』堀井雄二氏が語る、AI時代にも変わらない創作の原点「最初の発想は人間にしかできない」【The Beyond Series: The Next Canvas】",
+      "url": "https://game.watch.impress.co.jp/docs/kikaku/2161852.html",
+      "source": "game.watch.impress.co.jp",
+      "publishedAt": "2026-12-04T02:21:49+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "195661384de9a1112293",
+      "title": "「バスの墓場」270キロ先に 万博EV、消えぬ「負の遺産」 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261201/k00/00m/040/129000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-04T00:59:19+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "7de29705940ba32bf741",
+      "title": "yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202611-advent-calendar-2026-day4/entry",
+      "source": "engineers.ntt.com",
+      "publishedAt": "2026-12-04T00:13:41+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4e1adcf80750719025b0",
+      "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-03T23:46:13+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "a97d401893813ec74b72",
+      "title": "【独自第13弾】米軍資料にもBSD報告書 「あらゆる接触相手の人物情報を集めるため、あらゆる部隊で使われる」 陸自〝思想調査〟問題 ｜熊本日日新聞社",
+      "url": "https://kumanichi.com/articles/2064654",
+      "source": "kumanichi.com",
+      "publishedAt": "2026-12-03T23:46:05+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "3d9e1765675e3174f397",
+      "title": "「世の中の一番バカな風習は相見積もりだと思う」→発注側と受注側の双方から意見が集まり、相見積もりそのものよりも根深い問題が見えてくる",
+      "url": "https://togetter.com/li/2778349",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-03T23:23:17+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1a244b7bb7540ab41070",
+      "title": "Rex. The magical, modern terminal.",
+      "url": "https://www.superlogical.com/rex",
+      "source": "www.superlogical.com",
+      "publishedAt": "2026-12-03T22:14:49+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0b17d1f6e5c19a73b58a",
+      "title": "【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-03T21:36:18+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0d0a24c4656d740d2b82",
+      "title": "【速報】オスプレイ事故率低く公表、計算ミスと米軍",
+      "url": "https://www.47news.jp/15325887.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-03T15:17:21+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "473a8f319df1253f6486",
+      "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
+      "url": "https://togetter.com/li/2778225",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-03T14:53:45+00:00",
+      "topics": [
+        "AI",
+        "経済"
+      ]
+    },
+    {
+      "id": "f3030b3303e7ded673e7",
+      "title": "「GINZA SIX」銀行ロビーでスプレー噴射…ケガさせたとして逮捕の中国籍男性を不起訴処分 東京地検（2026年12月3日掲載）｜日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/society/f104182d7988452b9c6131d7231eb91f",
+      "source": "news.ntv.co.jp",
+      "publishedAt": "2026-12-03T11:14:40+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "352b8d60e955682e1ed5",
+      "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル",
+      "url": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-03T10:03:12+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "502b0a75657631e296f7",
+      "title": "企業の備品経費基準30年ぶり引き上げ、13万円未満に 政府・与党 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA0320K0T01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-03T09:35:14+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "9931071bf4a5bac0e06e",
+      "title": "アイドルグループの画像をSNSに無断投稿か 会社員を書類送検 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85787",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-03T09:29:07+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "bf89e6e5e3fec4a74cba",
+      "title": "ゼッテリア、完熟トマト＆ひき肉の濃厚ミートソースをサクサクのパイで包んだ「ミートパイ」を限定発売！",
+      "url": "https://gourmet.watch.impress.co.jp/docs/news/2161651.html",
+      "source": "gourmet.watch.impress.co.jp",
+      "publishedAt": "2026-12-03T08:55:10+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
     {
       "id": "6cf587f19515a07c444e",
       "title": "政府投資案件の建設「AI活用」要件、4.8万人分を省力化 成長戦略計画 - 日本経済新聞",
@@ -9,6 +180,27 @@
       "publishedAt": "2026-12-03T08:40:43+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "0aa0fb8ae024b9e609b3",
+      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-03T08:37:10+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "48e4af21d45628b9afe6",
+      "title": "丿貫 福富町本店@関内 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35365330/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-03T07:54:54+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -30,6 +222,16 @@
       "publishedAt": "2026-12-03T03:36:09+00:00",
       "topics": [
         "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "d7df432ef409f14f3519",
+      "title": "首里城正殿の復興で沖縄の盛り上がりがすごい",
+      "url": "https://dailyportalz.jp/kiji/syurijou-seiden-fukkou",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-03T03:28:34+00:00",
+      "topics": [
         "沖縄"
       ]
     },
@@ -167,6 +369,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "10916d1474d433aeb041",
+      "title": "彩り華やか！クリスマスに相性バツグンな野菜たち",
+      "url": "https://happypetlife-eternalvalue.com/good-season-foods/introduction-seasonal-food-in-winter/introduction-party-vegitables/",
+      "source": "happypetlife-eternalvalue.com",
+      "publishedAt": "2026-12-02T21:50:26+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -13212,6 +13424,7 @@
     "46813746715",
     "46868383863",
     "47039604798",
-    "47094306587"
+    "47094306587",
+    "47264573296"
   ]
 }
