@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-05T03:54:44+00:00",
+  "updatedAt": "2026-12-05T09:46:25+00:00",
   "articles": [
+    {
+      "id": "1760a38bf387c5363c5c",
+      "title": "企業のサイバー対応業務、労基法の例外に 残業の上限超え容認へ指針 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-05T07:34:02+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "cf54703f689ee88a9067",
+      "title": "蟹目当てでしゃぶ葉の食べ放題を注文、開始30分も経たないうちに蟹がなくなり、「在庫がないので頼めないです」と言われて料金は変わらない→数量限定だから？論点を整理",
+      "url": "https://togetter.com/li/2778911",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-05T06:07:14+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
     {
       "id": "7b652f0d430e92254e3c",
       "title": "キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？",
@@ -34,6 +55,29 @@
       ]
     },
     {
+      "id": "31a5d4a34c0336ace536",
+      "title": "GitHub - openai/mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "github.com",
+      "publishedAt": "2026-12-05T00:31:39+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5c886ca4e35a54aa0ee1",
+      "title": "戦後日本の最大の失敗は、地方都市をきちんと作らなかったことじゃないだろうか。東京に一極集中させすぎず、50万〜70万人くらいの地方都市をもっと分散させて作っておけば、ここまで地方の疲弊は生まなかった。日本海側なんてひどいものですよ。→「戦後復興のシンボルとしての『東京』五輪が、実は超長期的なビジョンの欠落による成功だったのかも知れない」",
+      "url": "https://posfie.com/@petaritape/p/P9ilhkr",
+      "source": "posfie.com",
+      "publishedAt": "2026-12-05T00:27:07+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ",
+        "東京"
+      ]
+    },
+    {
       "id": "ddd9364a364e8df5febc",
       "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
@@ -42,6 +86,17 @@
       "topics": [
         "AI",
         "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "ce742b81891b093f90c3",
+      "title": "内見で良い家を見つけたので口頭で契約をお願い、今週の土曜日に手付金を払って書面で本契約の予定だったのに「現金一括払いのお客様が現れたので契約は進められません」",
+      "url": "https://togetter.com/li/2778814",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-04T22:59:48+00:00",
+      "topics": [
+        "経済",
         "バズ"
       ]
     },
@@ -114,11 +169,51 @@
       ]
     },
     {
+      "id": "3b90f6d37f2485cd9969",
+      "title": "Laravel Rustの登場は、フレームワークにとって何を意味しているのか？｜hayatosc",
+      "url": "https://sizu.me/hayatosc/posts/962dm0awrdbs",
+      "source": "sizu.me",
+      "publishedAt": "2026-12-04T11:44:27+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
       "id": "c09e1967f0cb054064db",
       "title": "ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」",
       "url": "https://togetter.com/li/2778630",
       "source": "togetter.com",
       "publishedAt": "2026-12-04T11:39:27+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bdf028c9e96c369a5f22",
+      "title": "Yahoo!メール、メールの件名など外部送信 9アプリで設定不備、最長7年間",
+      "url": "https://japan.cnet.com/article/35255867/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-04T11:17:05+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "43bbb65766aee2be17f3",
+      "title": "後藤真希、音声合成ソフト「OИE」の声担当だと公表 11年前の開発秘話が明らかに",
+      "url": "https://kai-you.net/article/97341",
+      "source": "kai-you.net",
+      "publishedAt": "2026-12-04T11:14:32+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c0ce4436d6b77cc52267",
+      "title": "メタの規約改定に不安、AI模倣アートの横行 アーティストのインスタ・FB離れが加速する理由",
+      "url": "https://www.cnn.co.jp/tech/35255835.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-04T09:48:14+00:00",
       "topics": [
         "AI"
       ]
@@ -155,11 +250,43 @@
       ]
     },
     {
+      "id": "4562fd234edb351fd01a",
+      "title": "公文書をＡＩで改変/浜岡耐震ねつ造巡り/原子力規制庁 辰巳氏指摘に陳謝 | しんぶん赤旗｜日本共産党",
+      "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-04/2026120411_01_0.php",
+      "source": "www.jcp.or.jp",
+      "publishedAt": "2026-12-04T08:58:05+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
       "id": "2d7afde9375e2b6b2395",
       "title": "ウォーレン・バフェットが96歳で死去…子どものような食生活で長生きできた理由を専門家に聞いた | Business Insider Japan",
       "url": "https://www.businessinsider.jp/article/2612-warren-buffett-diet-longevity/",
       "source": "www.businessinsider.jp",
       "publishedAt": "2026-12-04T08:37:19+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "cc30c3c0acd2751c5618",
+      "title": "接待する側の会食に連れ出されて最下座で2万5000円くらいのコースを食べたらメインのステーキが切れ端でほぼ脂身でびっくりした話",
+      "url": "https://togetter.com/li/2778576",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-04T08:33:38+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "bf9a37921259ab6f8eff",
+      "title": "紬@六角橋 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35366131/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-04T08:13:06+00:00",
       "topics": [
         "グルメ"
       ]
@@ -187,6 +314,17 @@
       ]
     },
     {
+      "id": "bfe6832e3ca9d0dd079f",
+      "title": "日本のアート界のヤバさを事実ベースで見てみよう｜kugui",
+      "url": "https://note.com/kugui_art/n/na8890641acfb",
+      "source": "note.com",
+      "publishedAt": "2026-12-04T06:13:01+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
       "id": "c7fde287e3e7c5407f04",
       "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
       "url": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
@@ -205,6 +343,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "ab348199cad9e7d65abf",
+      "title": "実写初動記録更新確実の『VIVANT』 映画ファンとしてその大義を問う",
+      "url": "https://realsound.jp/movie/2026/12/post-2602556.html",
+      "source": "realsound.jp",
+      "publishedAt": "2026-12-04T03:26:36+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -267,6 +415,17 @@
       "topics": [
         "バズ",
         "イベント"
+      ]
+    },
+    {
+      "id": "94174858d23ce4b8c196",
+      "title": "ライトノベル市場に減速の兆し 出版社が作家に求めていることは - 内外タイムス",
+      "url": "https://naigaitimes.com/society/613747/",
+      "source": "naigaitimes.com",
+      "publishedAt": "2026-12-04T00:34:23+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
       ]
     },
     {
@@ -376,6 +535,16 @@
       ]
     },
     {
+      "id": "9c56352510eb0f891b90",
+      "title": "実家が太い人の自己責任論、聞いていて本当に面白い",
+      "url": "https://anond.hatelabo.jp/20261204014504",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-03T16:54:00+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "0d0a24c4656d740d2b82",
       "title": "【速報】オスプレイ事故率低く公表、計算ミスと米軍",
       "url": "https://www.47news.jp/15325887.html",
@@ -398,6 +567,16 @@
       ]
     },
     {
+      "id": "21c74ea9a174a0e90427",
+      "title": "空気が重かったチームを、愚者のふりをして立て直した話 - Qiita",
+      "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
+      "source": "qiita.com",
+      "publishedAt": "2026-12-03T14:17:06+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "742a92f6de55ab69b5c2",
       "title": "睡眠時間を伸ばせばGDPが上がるけど睡眠時間伸ばすの無理では？",
       "url": "https://anond.hatelabo.jp/20261203225346",
@@ -406,6 +585,16 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "17b80ef543dc073f58e1",
+      "title": "アルツハイマー病の発症、熱中症歴と関連か 京都大学など分析 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUF034KP0T01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-03T12:55:57+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -541,6 +730,16 @@
       "publishedAt": "2026-12-03T06:10:19+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "24b5db3284ce3ddf2c0c",
+      "title": "コラム：歓喜なき2％物価目標達成、日本の競争力に警鐘＝門間一夫氏 | Reuters",
+      "url": "https://www.reuters.com/jp/opinion/forex-forum/7JSVJOMEANMDLNGVVAHEWCOFWA-2026-12-03/",
+      "source": "www.reuters.com",
+      "publishedAt": "2026-12-03T04:51:56+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -2427,6 +2626,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "cecffc618f78a43cfb60",
+      "title": "「日本は東京しかないと思っとるんか？」『めざましテレビ』はなぜ地方の視聴者に批判されたのか…それでも朝の情報番組が東京の話題を重視する理由（集英社オンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/106b2fed1542faa625c436f522dbe68525473cb7",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-11-28T11:45:28+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -13848,6 +14057,7 @@
     "47094306587",
     "47264573296",
     "47311861460",
-    "47475788840"
+    "47475788840",
+    "47505949106"
   ]
 }
