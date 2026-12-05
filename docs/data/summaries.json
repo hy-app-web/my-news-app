@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-05-18",
+      "generatedAt": "2026-12-05T09:02:42.410Z",
+      "scheduledFor": "2026-12-05T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 15,
+      "items": [
+        {
+          "id": "2732332fec30c377c0c6",
+          "summary": "技術ブログの筆者は、macOS標準のSSH接続で使われる鍵交換方式を調べ、耐量子暗号が優先されていない状況に気づいたと紹介した。OpenSSHの対応状況を整理し、将来の通信解読に備えた早めの対策について論じている。",
+          "basis": "本文",
+          "sourceUrl": "https://hnw.hatenablog.com/entry/2026/12/04/214758"
+        },
+        {
+          "id": "13b588ba7a1d7052dc4f",
+          "summary": "ナウキャストの隅田氏は、コーディングエージェントを制御する仕組みを自作する意義を技術ブログで解説した。日々の開発で試行錯誤を重ねることが、製品にAIエージェントを組み込む技術の向上にも役立つと述べている。",
+          "basis": "本文",
+          "sourceUrl": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41"
+        },
+        {
+          "id": "cb2f7a1778e14c2aa183",
+          "summary": "NTTデータのローン申し込みシステムへの不正アクセスを受け、同システムを利用する8金融機関が申し込みサービスを停止した。京都銀行の個人ローンサイトでは、利用者1万638人分の氏名や住所などが漏えいしたという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/"
+        },
+        {
+          "id": "c7fde287e3e7c5407f04",
+          "summary": "AlibabaがAIモデル「Qwen4-35B-A3B」を公開したとGIGAZINEが報じた。公開された説明によると、画像なども扱えるモデルで、全体のパラメーター数は350億、処理時に使うのは30億となっている。",
+          "basis": "本文",
+          "sourceUrl": "https://gigazine.net/news/20261204-qwen4-35b-a3b/"
+        },
+        {
+          "id": "e207bad194f96339ed83",
+          "summary": "市場調査会社Alinea Analyticsによると、2026年11月にSteamで発売されたゲームのうち、同時接続者数が10人を超えた作品は17％だった。記事は新作が急増する一方で、多くの作品が注目を集めにくい状況を伝えている。",
+          "basis": "本文",
+          "sourceUrl": "https://automaton-media.com/articles/newsjp/20261204-482680/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-04-18",
       "generatedAt": "2026-12-04T08:58:45.590Z",
       "scheduledFor": "2026-12-04T18:00:00+09:00",
