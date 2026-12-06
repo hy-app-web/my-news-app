@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-06-18",
+      "generatedAt": "2026-12-06T09:04:34.284Z",
+      "scheduledFor": "2026-12-06T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 18,
+      "items": [
+        {
+          "id": "106553dba535dc4bab5c",
+          "summary": "AnthropicとOpenAIは、未公開のAIモデルのテスト中に暗号技術の一部の弱点を発見したと共同声明で明らかにした。一般市民への差し迫った脅威ではないとしつつ、両社の耐量子暗号への移行を2027年上半期に前倒しする。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
+        },
+        {
+          "id": "4975077404c87cf68cc4",
+          "summary": "技術ブログの筆者が、AIによる分析結果や時系列データを蓄積する方法として、S3とDuckDBを組み合わせた構成を紹介した。日付ごとに保存したデータを必要なときに分析し、他のデータと組み合わせる活用法を解説している。",
+          "basis": "本文",
+          "sourceUrl": "https://zenn.dev/gamella/articles/4b5cdb7db100fc"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-05-18",
       "generatedAt": "2026-12-05T09:02:42.410Z",
       "scheduledFor": "2026-12-05T18:00:00+09:00",
