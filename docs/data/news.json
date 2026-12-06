@@ -1,6 +1,87 @@
 {
-  "updatedAt": "2026-12-06T03:51:34+00:00",
+  "updatedAt": "2026-12-06T09:46:36+00:00",
   "articles": [
+    {
+      "id": "5486a80f94c3ada2bc1d",
+      "title": "【速報】滝川クリステルさん運転の乗用車が6歳長男と警備員の男性はねる事故 警備員の男性は骨盤骨折などの重傷、長男は軽傷 警視庁が過失運転傷害の疑いで捜査 | TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3137640",
+      "source": "newsdig.tbs.co.jp",
+      "publishedAt": "2026-12-06T08:17:14+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "825ddf950153490757cf",
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-06T06:57:52+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e516c40ce6f0a1ba11b0",
+      "title": "厳冬期に近づく戦場、創意工夫とテクノロジーがウクライナに稀有な勝利をもたらす",
+      "url": "https://www.cnn.co.jp/world/35255903.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-06T06:56:13+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "92b76f1ad8a03f417070",
+      "title": "LLMを利用したクリプトbotに関する考察・注意点｜あいかわ ひびき(Hibiki Aikawa)",
+      "url": "https://note.com/brave_acacia668/n/nfa0a46d09e0b",
+      "source": "note.com",
+      "publishedAt": "2026-12-06T04:51:32+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "fa54febaef3d79b8a7cd",
+      "title": "「マジで頭悪いやつは英語と数学は点数低くて国語だけは点数高い。ソースは俺」という投稿に「俺だ」「私だ」と共感の声が続々…本当に頭が悪いやつは全教科悪いという声も",
+      "url": "https://togetter.com/li/2779281",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T04:44:05+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "d0ffcd0dda84b056010c",
+      "title": "ウクライナ侵攻でのロシア軍死者、60万人超と推計 英MI6長官",
+      "url": "https://www.cnn.co.jp/world/35255902.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-06T03:47:31+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "1b6ab82b384042466341",
+      "title": "ペットボトルに小分けされた殺虫剤誤飲、８７歳死亡・３歳児一時意識不明…宮城・石巻市が配布中止",
+      "url": "https://www.yomiuri.co.jp/national/incident/20261204-GYT1T00372/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-06T03:32:07+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "70b5be9a42930d591290",
+      "title": "業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/solve-once-never-again",
+      "source": "tech.speee.jp",
+      "publishedAt": "2026-12-06T02:31:23+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
     {
       "id": "1c089d50a9c55d501c74",
       "title": "米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も（共同通信） - Yahoo!ニュース",
@@ -12,11 +93,55 @@
       ]
     },
     {
+      "id": "b41d92ab78d3605bf3fd",
+      "title": "ネットでは“チー牛”なんて悪口に使われているチーズ牛丼を人生で初めて食べてきたけど、ドリアみたいで美味しいじゃん！こんな美味しいものを悪口に使うなんて失礼では…？",
+      "url": "https://togetter.com/li/2779181",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T02:19:09+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1708415dd994ac568a4f",
+      "title": "AI時代の新しいOSのあり方がなんとなく見えてきた",
+      "url": "https://wirelesswire.jp/2026/12/95040/",
+      "source": "wirelesswire.jp",
+      "publishedAt": "2026-12-06T01:48:55+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b9565fa27c35769aa970",
+      "title": "中国市場を失った日本車。日本と中国の自動車メーカーが根本的に異なっていること - 中華IT最新事情",
+      "url": "https://tamakino.hatenablog.com/entry/2026/12/06/080000",
+      "source": "tamakino.hatenablog.com",
+      "publishedAt": "2026-12-06T01:13:16+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
       "id": "106553dba535dc4bab5c",
       "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
       "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
       "source": "www.itmedia.co.jp",
       "publishedAt": "2026-12-05T22:47:47+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "23fd1431aa47d09e8c05",
+      "title": "富士通の新技術「PHOTON」を論文から自力で再現したら、LLMが6.4倍速くなった件！！！｜Kiyoyuki Shingu",
+      "url": "https://note.com/kiyo_shin/n/n65182286adea",
+      "source": "note.com",
+      "publishedAt": "2026-12-05T22:35:12+00:00",
       "topics": [
         "AI",
         "バズ"
@@ -56,6 +181,16 @@
       ]
     },
     {
+      "id": "a87b77c492d7eed8bf54",
+      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+      "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-05T20:29:06+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
       "id": "1aa04fbd761a2c0915e7",
       "title": "2026年12月5日(土) 夕飯🎵 : Cook Channel 841",
       "url": "https://yk841.livedoor.blog/archives/98013223.html",
@@ -63,6 +198,27 @@
       "publishedAt": "2026-12-05T18:34:42+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "4dc1b7a8c0508de0bbda",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "www.anthropic.com",
+      "publishedAt": "2026-12-05T17:58:29+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9d2566929eeea582b45a",
+      "title": "タイ、自国の製造業が育たないまま少子高齢社会に突入してしまい詰んでしまった 出生率は日本より悪い タイは他国の工場がたくさんやってきて工業化できたが、すべて外国企業 韓国や台湾は、人口ボーナス期を使って自国の製造業を育てたけどタイはそうはならなかった わりと予後が悪い気がする→「財閥がセブンイレブンとかショッピングモールやってるのがだいぶキツい セブンイレブン増やしても国は豊かにならない」",
+      "url": "https://posfie.com/@kalofollow/p/49m0lOk",
+      "source": "posfie.com",
+      "publishedAt": "2026-12-05T17:56:14+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
       ]
     },
     {
@@ -74,6 +230,27 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "38b63d6fda09300bfc53",
+      "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+      "url": "https://www.47news.jp/15335759.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-05T15:04:19+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "f07c4e118e878cb9b162",
+      "title": "AIで失敗しがちなHTMLコーディング",
+      "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+      "source": "speakerdeck.com",
+      "publishedAt": "2026-12-05T13:17:34+00:00",
+      "topics": [
+        "AI"
       ]
     },
     {
@@ -119,6 +296,26 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "e3cbfa9bff5cc76d3d36",
+      "title": "#28 Rex",
+      "url": "https://blog.lai.so/2026-12-05/",
+      "source": "blog.lai.so",
+      "publishedAt": "2026-12-05T12:26:15+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4511ddf7ad702aacde60",
+      "title": "The spectrum between coding and vibe coding [Dmitry Frank]",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "source": "dmitryfrank.com",
+      "publishedAt": "2026-12-05T11:38:14+00:00",
+      "topics": [
+        "AI"
       ]
     },
     {
@@ -899,6 +1096,16 @@
       "topics": [
         "AI",
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "17335272223a4ad4ac03",
+      "title": "メタが赤字覚悟で「Muse」を広める理由 アマゾンも警戒、AIショッピングで“勝ち組”狙う？",
+      "url": "https://ascii.jp/elem/000/004/457/4457580/",
+      "source": "ascii.jp",
+      "publishedAt": "2026-12-03T08:02:52+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -14269,6 +14476,7 @@
     "47311861460",
     "47475788840",
     "47505949106",
-    "47605335951"
+    "47605335951",
+    "47634893766"
   ]
 }
