@@ -1,6 +1,136 @@
 {
-  "updatedAt": "2026-12-05T09:46:25+00:00",
+  "updatedAt": "2026-12-06T03:51:34+00:00",
   "articles": [
+    {
+      "id": "1c089d50a9c55d501c74",
+      "title": "米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-06T02:19:20+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "106553dba535dc4bab5c",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-05T22:47:47+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "69da7821d687bcf3c113",
+      "title": "AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD342CDVD3UEFT00BM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-05T22:13:09+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "2aee5e55ee129aa943a7",
+      "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86900",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-05T21:44:17+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "935a0e16e94878352cc0",
+      "title": "建設や医療分野にＡＩ重点導入、人手不足克服と生産性向上狙う…政府行動計画案の概要判明",
+      "url": "https://www.yomiuri.co.jp/politics/20261205-GYT1T00375/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-05T20:36:12+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1aa04fbd761a2c0915e7",
+      "title": "2026年12月5日(土) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98013223.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-05T18:34:42+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "79b1a75976a1d3a47843",
+      "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ",
+      "url": "https://alfalfalfa.com/articles/11138062.html",
+      "source": "alfalfalfa.com",
+      "publishedAt": "2026-12-05T15:15:59+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "4975077404c87cf68cc4",
+      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-05T13:14:41+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "a329acd431ffebe7fa7b",
+      "title": "ランチで入ったお店でレギュラーサイズのパスタを頼んだら「うちのレギュラーサイズ多いですよ」「大丈夫です」というやり取りの後、5人前くらいのパスタが出てきた",
+      "url": "https://togetter.com/li/2778997",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-05T12:55:52+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "34088a3e2677ac1c7472",
+      "title": "個人経営の小料理屋で7名の忘年会、会計で持ってきた伝票が何度計算してみても金額が合わない…店主は「じゃあもういいよ、あっちの言う金額で」と怒鳴る…納得がいかない",
+      "url": "https://togetter.com/li/2779026",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-05T12:48:03+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "f6dba06824e9e3b28b87",
+      "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-05T12:47:44+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "7af86bf2586c8a8f3b11",
+      "title": "単身赴任中、中2の長男から「救急車よんだ」「おかあさんがやばい」とLINEが…→急いで東京へ向かう父親の一連の投稿に、読んでるこちらもドキドキする",
+      "url": "https://togetter.com/li/2778984",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-05T11:08:59+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
     {
       "id": "1760a38bf387c5363c5c",
       "title": "企業のサイバー対応業務、労基法の例外に 残業の上限超え容認へ指針 - 日本経済新聞",
@@ -12,6 +142,16 @@
       ]
     },
     {
+      "id": "457efb73433c67d5cef1",
+      "title": "tic,tac@大口 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35366804/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-05T07:24:47+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "cf54703f689ee88a9067",
       "title": "蟹目当てでしゃぶ葉の食べ放題を注文、開始30分も経たないうちに蟹がなくなり、「在庫がないので頼めないです」と言われて料金は変わらない→数量限定だから？論点を整理",
       "url": "https://togetter.com/li/2778911",
@@ -20,6 +160,46 @@
       "topics": [
         "バズ",
         "グルメ"
+      ]
+    },
+    {
+      "id": "0c2d43caad2421b2159e",
+      "title": "岩屋毅氏、日本人の対中反発に「優越感の喪失」 国民意識巡り新聞各社に「お力添えを」",
+      "url": "https://www.sankei.com/article/20261205-GN67YBGB6JGNLOAJ5V46TA67BA/?outputType=asynd",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-05T06:00:34+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "acba8374835f8fadd0e5",
+      "title": "米製薬の7割「日本で発売見直し」 業界団体調査、米薬価政策が影響 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC133TT0T11C26A0000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-05T05:57:44+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "ec0255c505ac3c812c9c",
+      "title": "玉川高島屋SC、最上階にサウナ 27年に漫画専門店など｢大人の遊び場｣ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC041010U6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-05T05:34:23+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "12bd2989f147397ba748",
+      "title": "技術イベントを続けていくために - Magnolia Tech",
+      "url": "https://blog.magnolia.tech/entry/2026/12/05/122031",
+      "source": "blog.magnolia.tech",
+      "publishedAt": "2026-12-05T04:14:20+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -303,6 +483,16 @@
       ]
     },
     {
+      "id": "4dabb797184cfd6ad48c",
+      "title": "神戸市の「空室税」条例成立 マンションでは全国初、投資目的を抑制 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUF034UW0T01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-04T06:51:24+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "87105fff2b2986925c79",
       "title": "あの、住宅ローンってわざわざ繰り上げ返済する必要あるんですか？ 団信もついてるし、インフレで借金の実質的な価値も下がる。 だったら35年かけてゆっくり返した方が得じゃないですか？？→「繰上げ返済で完済しました 負債なしです」",
       "url": "https://posfie.com/@petaritape/p/fsgmXIL",
@@ -404,6 +594,16 @@
       "publishedAt": "2026-12-04T02:21:49+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "13ab7d28f611870f308e",
+      "title": "【具】イオンPBカップ麺の元祖「ジェーカップ」の「しょうゆ味」「とんこつ味」「しお味」食べ比べ",
+      "url": "https://cupmen.org/blog-entry-8533.html",
+      "source": "cupmen.org",
+      "publishedAt": "2026-12-04T01:32:45+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -6433,6 +6633,16 @@
       "publishedAt": "2026-11-21T11:35:06+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "6f8ef11fdb07d929c3e7",
+      "title": "MyGO!!!!! 1st LIVE「僕たちはここで叫ぶ」（10th LIVE開催記念 MyGO!!!!!ライブ映像一挙無料公開「いまをたたえて」 ）【期間限定】",
+      "url": "https://www.youtube.com/watch?v=03EkuyWOJ9g",
+      "source": "www.youtube.com",
+      "publishedAt": "2026-11-21T11:05:32+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -14058,6 +14268,7 @@
     "47264573296",
     "47311861460",
     "47475788840",
-    "47505949106"
+    "47505949106",
+    "47605335951"
   ]
 }
