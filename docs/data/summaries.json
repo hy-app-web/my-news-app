@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-07-18",
+      "generatedAt": "2026-12-07T09:00:36.363Z",
+      "scheduledFor": "2026-12-07T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 16,
+      "items": [
+        {
+          "id": "505314882db5f16f788f",
+          "summary": "NTTデータの技術記事は、攻撃者もAIを利用して攻撃を速める時代のセキュリティ設計を考察した。脆弱性を作らないだけでなく、攻撃が始まった後もシステムを維持できるよう備える必要があると述べている。",
+          "basis": "本文",
+          "sourceUrl": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64"
+        },
+        {
+          "id": "11b82eafea7acb827c1e",
+          "summary": "ブログ「うきさんぽ」の筆者が、東京都立川市の「立川 石ゃ森」でミックスワンタン麺を食べた感想を紹介した。あっさりした醤油スープにエビと肉のワンタンを合わせ、週末の訪問では入店まで約1時間待ったという。",
+          "basis": "本文",
+          "sourceUrl": "https://ukisanpo.hatenablog.com/entry/2026/12/06/203837"
+        },
+        {
+          "id": "825ddf950153490757cf",
+          "summary": "英国の対外情報機関MI6のメトレウェリ長官は、国際会議でAIによる複雑なサイバー混乱の可能性を警告した。AIが能力向上を繰り返す「再帰的自己改善」が目前に迫っていると述べ、開発企業に安全対策の強化を求めた。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/"
+        },
+        {
+          "id": "e516c40ce6f0a1ba11b0",
+          "summary": "CNNは、冬を迎えるウクライナ戦争の戦況と、同国軍による北東部での作戦を伝えた。ロシアの攻撃が続き、ウクライナ軍が各地で圧力にさらされる中、無人機などの技術と工夫を組み合わせた戦いを紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.cnn.co.jp/world/35255903.html"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-06-18",
       "generatedAt": "2026-12-06T09:04:34.284Z",
       "scheduledFor": "2026-12-06T18:00:00+09:00",
