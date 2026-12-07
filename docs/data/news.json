@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-07T03:59:38+00:00",
+  "updatedAt": "2026-12-07T10:09:00+00:00",
   "articles": [
+    {
+      "id": "7c9e31fa1c621210c7f5",
+      "title": "「Copilot Code」がプレビュー開始。自然言語でアプリ作成",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2162576.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-07T09:22:20+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c98a6bedc94a21119f47",
+      "title": "フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように",
+      "url": "https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html",
+      "source": "forest.watch.impress.co.jp",
+      "publishedAt": "2026-12-07T08:32:06+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "7ce665b5448404f3b3af",
+      "title": "AIがコードを書くなら、もう勉強しなくていい？AI時代に基礎を学ぶ理由 | ドクセル",
+      "url": "https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day",
+      "source": "www.docswell.com",
+      "publishedAt": "2026-12-07T05:16:49+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "d7e41a10c827c81263ae",
+      "title": "旧ワークスアプリのWHI、「26年最大級」上場を延期 不正アクセスで - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC072V10X01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-07T04:57:27+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "7e81f1657fd2f314a46a",
+      "title": "AI動画「おっさんしかいないちいかわ」が思った以上にちいかわで、なんかかわいく見えてくる「登場人物をおっさんに入れ替えても魅力が変わらないな」",
+      "url": "https://togetter.com/li/2779718",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-07T04:08:15+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c2206fe350d9bcc66b04",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-07T03:20:06+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "9e21e8937933732bc242",
+      "title": "外国人「“ZARAルール”をご存知ですか？旅行に行く際、宿泊場所に迷ったらその街にあるZARAの店舗を探し、その近くにあるホテルを予約すればハズレなしです」",
+      "url": "https://togetter.com/li/2779725",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-07T03:17:23+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
     {
       "id": "d5de3d143e40608be1ce",
       "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
@@ -20,6 +93,26 @@
       "topics": [
         "バズ",
         "東京"
+      ]
+    },
+    {
+      "id": "2ac8251dfced82103ff0",
+      "title": "紅茶インフルエンサー・ちあきさんがカフェを開くまで。「発信力」を店づくりに生かすコツ - おなじみ丨近くの店から、なじみの店へ。",
+      "url": "https://onaji.me/entry/2026/12/07",
+      "source": "onaji.me",
+      "publishedAt": "2026-12-07T02:00:09+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "cd3cf8dc86d78c002c2d",
+      "title": "強まるタクシーエフェクト、トラック運転手から転職倍増 物流維持険しく - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC18AQL0Y6A910C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-07T01:40:37+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -64,6 +157,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "5fa59c5a63193d91388e",
+      "title": "ヤニねこ - 430mg | ヤンマガWeb",
+      "url": "https://yanmaga.jp/viewer/comics/%E3%83%A4%E3%83%8B%E3%81%AD%E3%81%93/6489c3987296b0e7f1ddd98a42b180c6?cid=06A0000000001065606T",
+      "source": "yanmaga.jp",
+      "publishedAt": "2026-12-06T23:34:07+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -150,6 +253,17 @@
       ]
     },
     {
+      "id": "3f106deeadfcf5174c7f",
+      "title": "これからのAI導入に必須！アクセンチュアのジャーニーを活用してビジネス成長を加速｜0xpanda alpha lab",
+      "url": "https://note.com/panda_lab/n/n930d405526ee",
+      "source": "note.com",
+      "publishedAt": "2026-12-06T09:44:00+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
       "id": "607a231ce36031c29b3e",
       "title": "牛タンが牛1頭から1本しか取れないのに食べやすいのは、日本人しか消費しないから？→このままゲテモノ扱いされていたいという声が続出",
       "url": "https://togetter.com/li/2779393",
@@ -170,6 +284,16 @@
       ]
     },
     {
+      "id": "2760dd17d9f026c2fdfa",
+      "title": "福臨門@六角橋 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35367561/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-06T07:57:50+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "b0154cf3ca7e988cd409",
       "title": "【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回（共同通信） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/640ae7344be97916ec989ca1eedce3e0573cd4a5",
@@ -178,6 +302,16 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "ac96df10c6e7917ef7fc",
+      "title": "【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回 | NEWSjp",
+      "url": "https://news.jp/i/1502196747423825934",
+      "source": "news.jp",
+      "publishedAt": "2026-12-06T07:01:24+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -198,6 +332,26 @@
       "publishedAt": "2026-12-06T06:56:13+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "156faca7e1d48f1e36d9",
+      "title": "息子の幼稚園で描いた絵がルーヴル美術館に展示されるという通知が来て、グッズ販売を発言したことが炎上→投稿主の妻が弁明する展開に「謝ることなんてひとつもない」",
+      "url": "https://togetter.com/li/2779319",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T06:16:55+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "d91b7554303be4b9b735",
+      "title": "訪日外国人（インバウンド）、寿司・ラーメンより食べたいのはアイス？ 輸出額は過去最高 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC03AEN0T01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-06T05:30:41+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -305,6 +459,26 @@
       ]
     },
     {
+      "id": "3516c75c24a3c477e4b6",
+      "title": "台湾の料理は「確かに美味いんだけど全部味が薄く感じるんだよな」と感じて日本人の塩分摂りすぎを指摘→台湾人からすると日本での食事は台湾より塩気が強いと感じるらしい",
+      "url": "https://togetter.com/li/2779178",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T00:27:09+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "89a6241c4e87a8d89dcd",
+      "title": "ヘグセス米国防長官「日本は防衛費増額を」 安保3文書改定前に要求 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN0601A0W6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-06T00:21:08+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "106553dba535dc4bab5c",
       "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
       "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
@@ -401,6 +575,16 @@
       ]
     },
     {
+      "id": "11712271596b5e222809",
+      "title": "失笑の漏れる映画館 『VIVANT』 - Blog of SAKATE",
+      "url": "https://sakate2025.hatenablog.com/entry/2026/12/05/002055",
+      "source": "sakate2025.hatenablog.com",
+      "publishedAt": "2026-12-05T17:49:22+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "11cc0204caae5b0740c6",
       "title": "ようこそ、未来の私！Prizmmy☆復活、驚きのコラボに沸いたプリティーシリーズライブ（イベントレポート / 写真56枚） - コミックナタリー",
       "url": "https://natalie.mu/comic/news/701336",
@@ -452,6 +636,27 @@
         "AI",
         "テクノロジー",
         "バズ"
+      ]
+    },
+    {
+      "id": "c167d47f8179054fd8d4",
+      "title": "演劇にはなぜ公的助成金が支払われるのか？「赤字だから」ではない、そもそもの理由｜けんちゃん/福井健吾",
+      "url": "https://note.com/liveart/n/n557ffc0dfdaf",
+      "source": "note.com",
+      "publishedAt": "2026-12-05T13:13:03+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "2aa7282a526ce95614e0",
+      "title": "年末ジャンボ宝くじを買わない人は馬鹿｜✹✹☆",
+      "url": "https://note.com/mul73/n/nb11ce7dee249",
+      "source": "note.com",
+      "publishedAt": "2026-12-05T13:12:47+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -14687,6 +14892,7 @@
     "47505949106",
     "47605335951",
     "47634893766",
-    "47746072343"
+    "47746072343",
+    "47797168334"
   ]
 }
