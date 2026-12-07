@@ -1,6 +1,164 @@
 {
-  "updatedAt": "2026-12-06T09:46:36+00:00",
+  "updatedAt": "2026-12-07T03:59:38+00:00",
   "articles": [
+    {
+      "id": "d5de3d143e40608be1ce",
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-07T03:05:20+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "5e1bd1bddd28bb182e03",
+      "title": "逆ブラタモリ・答え合わせ編～2010年の渋谷と2026年の渋谷を比べる",
+      "url": "https://dailyportalz.jp/kiji/gyaku-buratamori-02",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-07T02:07:11+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "f8be83219af833789616",
+      "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_976/",
+      "source": "levtech.jp",
+      "publishedAt": "2026-12-07T01:35:28+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "875c8e1626745b0c57c1",
+      "title": "レストランで大山鶏を「だいせんどり」と読んだら「鳥取出身だからそんな風に読んじゃうんだね」と田舎者扱いされ、泣きながら読み方を調べた結果…納得がいかない",
+      "url": "https://togetter.com/li/2779688",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-07T01:35:23+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "a009dcb5e160e2081b1e",
+      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+      "source": "tech.findy.co.jp",
+      "publishedAt": "2026-12-07T01:09:48+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "505314882db5f16f788f",
+      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-07T00:23:35+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "a3468859a1a5650ac192",
+      "title": "縁切りで有名な安井金比羅宮、社会人になって特定の誰かとの縁切りではなく祈りのようなことをお伝えに参拝…年内に苦手な上司が異動、苦手だった先輩が転職することに",
+      "url": "https://togetter.com/li/2779655",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T23:21:29+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "ec4eb0b63765af4069b4",
+      "title": "【笠原一輝のユビキタス情報局】 AWSのGPUキラー新製品「Trainium3SR」と「Trainium4」の正体",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ubiq/2162222.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-06T23:08:10+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5a33d2d6a840b83fe05b",
+      "title": "演劇人「もっと補助金をよこせ！」「客が来ないのは政治腐敗のせいだ！」",
+      "url": "https://posfie.com/@ComKhacom/p/Pp7RwmD",
+      "source": "posfie.com",
+      "publishedAt": "2026-12-06T20:49:58+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "04c547eb2724f5ae111a",
+      "title": "台湾、ベトナム人労働者の最大受け入れ先に 日本上回る 失踪は台越が対策で減少傾向 - フォーカス台湾",
+      "url": "https://japan.focustaiwan.tw/society/202612060003",
+      "source": "japan.focustaiwan.tw",
+      "publishedAt": "2026-12-06T17:36:34+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "291f48fd3cdd33c6481b",
+      "title": "「えっ赤福ってこんな時間からやってるんですか」朝6時に営業していて驚き…だが実は伊勢神宮に合わせているので早朝5時から営業している事実に歴史を感じる",
+      "url": "https://togetter.com/li/2779553",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T15:51:12+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "a7c8214bc58d69aeb223",
+      "title": "「17年勤めた会社を辞めた」という人の労働環境の悲惨さに注目→同じ境遇の体験談が多数寄せられ、そんな会社がたくさんある現実があらわに",
+      "url": "https://togetter.com/li/2779522",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T14:53:33+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "11b82eafea7acb827c1e",
+      "title": "エビワンタンが特に絶品！立川の新店「石ゃ森」でワンタン麺を味わう - うきさんぽの海鮮旅行記",
+      "url": "https://ukisanpo.hatenablog.com/entry/2026/12/06/203837",
+      "source": "ukisanpo.hatenablog.com",
+      "publishedAt": "2026-12-06T11:43:58+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "7749887bd843da1f05c9",
+      "title": "韓国軍、沖縄の米軍キャンプ・ハンセンで訓練 「日米安保条約を逸脱」と批判 | 沖縄タイムス＋プラス",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1981994",
+      "source": "www.okinawatimes.co.jp",
+      "publishedAt": "2026-12-06T10:07:25+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
+      "id": "607a231ce36031c29b3e",
+      "title": "牛タンが牛1頭から1本しか取れないのに食べやすいのは、日本人しか消費しないから？→このままゲテモノ扱いされていたいという声が続出",
+      "url": "https://togetter.com/li/2779393",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T09:34:10+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
     {
       "id": "5486a80f94c3ada2bc1d",
       "title": "【速報】滝川クリステルさん運転の乗用車が6歳長男と警備員の男性はねる事故 警備員の男性は骨盤骨折などの重傷、長男は軽傷 警視庁が過失運転傷害の疑いで捜査 | TBS NEWS DIG",
@@ -8,6 +166,17 @@
       "source": "newsdig.tbs.co.jp",
       "publishedAt": "2026-12-06T08:17:14+00:00",
       "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "b0154cf3ca7e988cd409",
+      "title": "【独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/640ae7344be97916ec989ca1eedce3e0573cd4a5",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-06T07:54:39+00:00",
+      "topics": [
+        "経済",
         "バズ"
       ]
     },
@@ -49,6 +218,16 @@
       "publishedAt": "2026-12-06T04:44:05+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "bf63d49551508821d484",
+      "title": "中年に差しかかると、ラブストーリーよりも入院の方が突然にやってくる「何科を受ければいいのか分からないまま時が流れて」",
+      "url": "https://togetter.com/li/2779278",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-06T04:43:57+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -222,6 +401,16 @@
       ]
     },
     {
+      "id": "11cc0204caae5b0740c6",
+      "title": "ようこそ、未来の私！Prizmmy☆復活、驚きのコラボに沸いたプリティーシリーズライブ（イベントレポート / 写真56枚） - コミックナタリー",
+      "url": "https://natalie.mu/comic/news/701336",
+      "source": "natalie.mu",
+      "publishedAt": "2026-12-05T15:25:24+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
       "id": "79b1a75976a1d3a47843",
       "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ",
       "url": "https://alfalfalfa.com/articles/11138062.html",
@@ -306,6 +495,16 @@
       "publishedAt": "2026-12-05T12:26:15+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "75ad1e28fc406503caec",
+      "title": "MyGO!!!!! 3rd LIVE「声を抱えて生きる」（10th LIVE開催記念 MyGO!!!!!ライブ映像一挙無料公開「いまをたたえて」 ）【期間限定】",
+      "url": "https://www.youtube.com/watch?v=7uhnyNSCvfQ",
+      "source": "www.youtube.com",
+      "publishedAt": "2026-12-05T12:06:45+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -543,6 +742,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "76a1eece9af1f8e486bf",
+      "title": "アムロの心情に触れて思わず涙も……富野由悠季と細田 守が小田原で語った、創作の原点と現在。「富野由悠季の原点－小田原から宇宙へ－」スペシャルトークイベントレポート | GUNDAM Official Website",
+      "url": "https://gundam-official.com/news/j0tyapnhgrkj41pr6rra70fn",
+      "source": "gundam-official.com",
+      "publishedAt": "2026-12-04T12:32:11+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -14477,6 +14686,7 @@
     "47475788840",
     "47505949106",
     "47605335951",
-    "47634893766"
+    "47634893766",
+    "47746072343"
   ]
 }
