@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-12-08T03:55:52+00:00",
+  "updatedAt": "2026-12-08T10:02:04+00:00",
   "articles": [
+    {
+      "id": "935566c7e6ed29f79a71",
+      "title": "写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88330",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-08T07:50:09+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "099a4905f79ebceeed21",
+      "title": "GitHub Pages で性的な Web サイトを公開する手順まとめ",
+      "url": "https://newnet.jp/blog/github-pages-adult-site/",
+      "source": "newnet.jp",
+      "publishedAt": "2026-12-08T07:18:46+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "b8f3e1e862c42f87ec64",
+      "title": "DDR4をDDR5サーバーで利用できるCXL 2.0メモリ拡張カードがPenguin Solutionsから - エルミタージュ秋葉原",
+      "url": "https://www.gdm.or.jp/pressrelease/2026/1208/663787",
+      "source": "www.gdm.or.jp",
+      "publishedAt": "2026-12-08T05:02:14+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7541fb58d53559cd6a2f",
+      "title": "はてなとKADOKAWAが共同開発する次世代小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始 - プレスリリース - 株式会社はてな",
+      "url": "https://hatena.co.jp/press/release/entry/2026/12/08/120000",
+      "source": "hatena.co.jp",
+      "publishedAt": "2026-12-08T04:52:17+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "c165496e078fad5e97a2",
+      "title": "アーノルド・シュワルツェネッガー、約7年ぶり18回目の来日！「日本は特別な場所」サンタ姿で北陸新幹線に登場｜シネマトゥデイ",
+      "url": "https://www.cinematoday.jp/news/N0158416",
+      "source": "www.cinematoday.jp",
+      "publishedAt": "2026-12-08T04:45:22+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "81391a4d8ced8a8a4b80",
+      "title": "「妻が浮気してるかも」と言う先輩にその根拠を聞いたら「あー…(察し)」ってなった話「まぁ浮気といえば浮気か」",
+      "url": "https://togetter.com/li/2780186",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-08T04:30:21+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "1831d9bcfd0caa42a18e",
+      "title": "Claude Code で動画編集、何を言えばいいかわかるまでの10か月 - ブログ - 株式会社JADE",
+      "url": "https://blog.ja.dev/entry/blog/2026/12/08/claude-code-video-editing",
+      "source": "blog.ja.dev",
+      "publishedAt": "2026-12-08T04:16:59+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "2b70dd1e77ff121e6915",
+      "title": "【ライブレポート】細野晴臣、東京・両国国技館にて単独公演開催。『Yours Sincerely』を携えて迎えた温かなツアーファイナル",
+      "url": "https://barks.jp/news/1109009/",
+      "source": "barks.jp",
+      "publishedAt": "2026-12-08T03:44:39+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "cf69a6af01f6dcadea80",
+      "title": "明治ミルクチョコレート、101年目の刷新 アルミ包装廃止で環境規制に先手 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC045OX0U6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-08T03:10:20+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "43546453313589382f91",
+      "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-08T03:03:05+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "d1d6d75a6586b757fa53",
+      "title": "ぼったくり側の気持ちを知るべく、知人をぼったくる",
+      "url": "https://dailyportalz.jp/kiji/bottakuru",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-08T02:48:18+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "9485aca598cc9c5fc03f",
+      "title": "高市、国会答弁で「エンゲルス係数」と口走る - kojitakenの日記",
+      "url": "https://kojitaken.hatenablog.com/entry/2026/12/08/090941",
+      "source": "kojitaken.hatenablog.com",
+      "publishedAt": "2026-12-08T02:14:34+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
     {
       "id": "0382b3417e33ebfaa187",
       "title": "「全点対最短経路問題」の新アルゴリズム、60年来の“n³の壁”を初めて破ったと発表 AIが別分野の研究中に発見【研究紹介】 - レバテックLAB",
@@ -9,6 +134,17 @@
       "publishedAt": "2026-12-08T01:18:23+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "0b96d1012a5f33fae112",
+      "title": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけど半端ない量で食べきれない…義父母、義妹家族へも行き渡り、全員が連日パン過多",
+      "url": "https://togetter.com/li/2780107",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-08T01:01:11+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
       ]
     },
     {
@@ -45,6 +181,17 @@
       ]
     },
     {
+      "id": "1be1d7af9b60a8f1a696",
+      "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ新番組に不快感あらわ | 女性自身",
+      "url": "https://jisin.jp/entertainment/entertainment-news/2613736/",
+      "source": "jisin.jp",
+      "publishedAt": "2026-12-07T22:27:42+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
       "id": "55ed14c4b695246a3757",
       "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
       "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
@@ -76,6 +223,16 @@
       "topics": [
         "AI",
         "ビジネス"
+      ]
+    },
+    {
+      "id": "a6fb7a73e3f98e94a094",
+      "title": "JR馬喰町駅で人身事故、女性死亡 第三者が関わった形跡はなし：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD75RNQVD7OXIE04JM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-07T18:12:01+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -152,6 +309,26 @@
       ]
     },
     {
+      "id": "69da417e947b9a7e1e13",
+      "title": "麺屋富蔵 塩野菜ラーメン - g13longkillの飯（ラーメン･居酒屋）",
+      "url": "https://g13longkill.hatenablog.com/entry/2026/12/07/183000",
+      "source": "g13longkill.hatenablog.com",
+      "publishedAt": "2026-12-07T11:13:09+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "258ab7f11b008c8ae590",
+      "title": "選挙も軍事も… 未来を売買する「予測市場」 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87508",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-07T10:53:12+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "7c9e31fa1c621210c7f5",
       "title": "「Copilot Code」がプレビュー開始。自然言語でアプリ作成",
       "url": "https://pc.watch.impress.co.jp/docs/news/2162576.html",
@@ -222,6 +399,18 @@
       ]
     },
     {
+      "id": "d204a9c85078463fe050",
+      "title": "「築地銀だこ」たこ焼き8個が580円→734円、運営会社は12億円の赤字へ 19か月連続で客数前年割れ",
+      "url": "https://www.j-cast.com/2026/12/07519625.html?p=all",
+      "source": "www.j-cast.com",
+      "publishedAt": "2026-12-07T06:00:46+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "グルメ"
+      ]
+    },
+    {
       "id": "7ce665b5448404f3b3af",
       "title": "AIがコードを書くなら、もう勉強しなくていい？AI時代に基礎を学ぶ理由 | ドクセル",
       "url": "https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day",
@@ -240,6 +429,16 @@
       "publishedAt": "2026-12-07T04:57:27+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "dc3883c5205c1c78d1cd",
+      "title": "万博海外パビリオン建設費未払い問題 被害者の会「何一つ改善されない」と救済法案の成立訴え | TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3138766",
+      "source": "newsdig.tbs.co.jp",
+      "publishedAt": "2026-12-07T04:12:11+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -397,6 +596,16 @@
       "publishedAt": "2026-12-06T23:08:10+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "a1e07b4044fb5a338233",
+      "title": "【全店舗】キッチン南海27軒を制覇！カツカレー＆チキンカツしょうが焼き",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5126.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-12-06T21:27:05+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -15104,6 +15313,7 @@
     "47634893766",
     "47746072343",
     "47797168334",
-    "47982595662"
+    "47982595662",
+    "48035458060"
   ]
 }
