@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-08-18",
+      "generatedAt": "2026-12-08T08:59:15.044Z",
+      "scheduledFor": "2026-12-08T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 16,
+      "items": [
+        {
+          "id": "55ed14c4b695246a3757",
+          "summary": "ITmediaは、台湾の元デジタル担当大臣オードリー・タン氏への2025年のインタビューを再掲載した。タン氏は組織の指標に睡眠時間を挙げ、意見の違いを生かす多元性や、技術との協働による可能性を語っている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html"
+        },
+        {
+          "id": "8be8f9813157c54217bc",
+          "summary": "GoogleとMozillaは、楕円曲線暗号「P-256」で署名された認証局の証明書について、信頼を段階的に停止する方針を示した。GIGAZINEによると、Googleは2027年3月15日から対象のCA証明書を信頼しない予定だ。",
+          "basis": "本文",
+          "sourceUrl": "https://gigazine.net/news/20261207-google-mozilla-p-256/"
+        },
+        {
+          "id": "facda01884a27435aded",
+          "summary": "ロシアの神経技術企業が、脳に装置を埋め込んだハトを遠隔操作し、航空写真を撮影できると主張している。CNNによると、主張は独立機関による検証を受けておらず、専門家から科学的な信頼性や動物福祉への疑問が出ている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.cnn.co.jp/world/35255940.html"
+        },
+        {
+          "id": "41f1c96b688231285ab4",
+          "summary": "矢野経済研究所は、15～69歳の1万人を対象にした調査から、国内の「オタク」人口を約1966万人と推計した。自認する人と他人からそう呼ばれたことのある人を含み、分野別ではアニメが約608万人で最多だった。",
+          "basis": "本文",
+          "sourceUrl": "https://www.yano.co.jp/press-release/show/press_id/4265"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-07-18",
       "generatedAt": "2026-12-07T09:00:36.363Z",
       "scheduledFor": "2026-12-07T18:00:00+09:00",
