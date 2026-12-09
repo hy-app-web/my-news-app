@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-12-08T10:02:04+00:00",
+  "updatedAt": "2026-12-09T04:19:20+00:00",
   "articles": [
+    {
+      "id": "956dc49c1965fd7ec6c3",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-09T03:21:07+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "b7f53412081292a652f7",
+      "title": "AI時代もUnit Testは必要なのか？ E2E Testとの使い分けと新しいテスト設計 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_980/",
+      "source": "levtech.jp",
+      "publishedAt": "2026-12-09T01:29:04+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "7e1295a62fcb25a2c4b0",
+      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-09T01:17:10+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "3ff92604b2130b7483c1",
+      "title": "ナンジャタウンにおけるアスベスト含有建材の除去に伴う 安全性の確認状況、及び休園延長のお知らせ 株式会社バンダイナムコエクスペリエンス",
+      "url": "https://xp.bandainamco-am.co.jp/important_20261209/index.html",
+      "source": "xp.bandainamco-am.co.jp",
+      "publishedAt": "2026-12-09T01:07:00+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "f63d6fced3674b7465ba",
+      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた",
+      "url": "https://togetter.com/li/2780519",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T00:44:30+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "3ca8800d587f5a166cda",
+      "title": "ミュージックビデオ配信サービス「Vevo」 2027年3月末に事業終了、すべての公式MVはアーティストのYouTubeチャンネルに残る予定 - amass",
+      "url": "https://amass.jp/193461/",
+      "source": "amass.jp",
+      "publishedAt": "2026-12-09T00:08:03+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "2f42365e3840a513ab2e",
+      "title": "Software Factory で実装量は爆増した。で、顧客の何が良くなった？ - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/advent20261209-software-factory/entry",
+      "source": "engineers.ntt.com",
+      "publishedAt": "2026-12-08T23:03:43+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6dbe3dd20c1f5b873ee7",
+      "title": "幼い頃の僕「日本って資源がないんだろ？ だったらゴムとか資源を輸入して工場とかで加工して売ったりして金を稼げばいいんじゃね？」 大人「そうだね」 僕「なんでやらないの？」 大人「もうやってるよ」 僕「え？」→「そして現在 工場を海外に出したことにより衰退の一途をたどる国の姿が、そこにはあった」",
+      "url": "https://posfie.com/@kalofollow/p/NoGWMTN",
+      "source": "posfie.com",
+      "publishedAt": "2026-12-08T17:33:03+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "634c2a3ff92cf235fa09",
+      "title": "2026年12月8日(火) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98015800.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-08T15:10:26+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "a5a06f29686bc1163179",
+      "title": "「普通にクレーム案件」1万円のカニ食べ放題が30分で“強制終了”、返金されず…しゃぶ葉が謝罪（ENCOUNT） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/f9f55d5f93057441bf6cf86d5564a791cddb3267",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-08T14:59:17+00:00",
+      "topics": [
+        "ビジネス",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "679f9e4dd7f3d0bcff72",
+      "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
+      "url": "https://note.com/ochyai/n/n6dbd84e7de99",
+      "source": "note.com",
+      "publishedAt": "2026-12-08T14:22:25+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "8f54e3da805cedf56a35",
+      "title": "小池百合子知事「かの国では」発言の撤回応じず 都議会で質問されても答弁回避 「差別的言動」批判高まる：東京新聞デジタル",
+      "url": "https://www.tokyo-np.co.jp/article/533677",
+      "source": "www.tokyo-np.co.jp",
+      "publishedAt": "2026-12-08T14:07:57+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "a7d9ed30be496fc8a0cf",
+      "title": "おしゃれ系カフェにありがちな「不定期で開店（休業）します！開いてる日はインスタか店の前のカレンダー見てね」ってやつ絶対にやめたほうがいい。だいたいすぐ潰れる",
+      "url": "https://togetter.com/li/2780340",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-08T13:24:54+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "668ab5f6bc4dfd1fc220",
+      "title": "『VIVANT』劇場は本当に大入りだったのか？行って確かめた。｜みじんコ",
+      "url": "https://note.com/kind_camel103/n/nca61ac8c1c95",
+      "source": "note.com",
+      "publishedAt": "2026-12-08T13:11:24+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "141c0399e1cf744ee32a",
+      "title": "チョコの「銀紙」不要に 明治などが新包装材、100年の歴史に転機：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD82326VD8ULFA00BM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-08T11:23:21+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "e5f76d381b3ce5e5a101",
+      "title": "新宿・大久保公園のクリスマス食イベントがガラガラ過ぎてヤバい！ 出店者は悲鳴「ずっとこんな感じです……」",
+      "url": "https://rocketnews24.com/2026/12/08/2876044/",
+      "source": "rocketnews24.com",
+      "publishedAt": "2026-12-08T09:31:55+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
     {
       "id": "935566c7e6ed29f79a71",
       "title": "写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース",
@@ -20,6 +193,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "d215e4012ddc38dcb9f6",
+      "title": "オーケーのお弁当（うなぎ飯）@自宅 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35369087/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-08T06:29:18+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -105,6 +288,16 @@
       ]
     },
     {
+      "id": "464abc60d68612bc891f",
+      "title": "富士そばでコロッケそばが進化か。生卵ではなく卵とじる店舗限定「コロ玉そば」に感じたミロのヴィーナス / 立ち食いそば放浪記418",
+      "url": "https://rocketnews24.com/2026/12/08/2875267/",
+      "source": "rocketnews24.com",
+      "publishedAt": "2026-12-08T02:53:14+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
       "id": "d1d6d75a6586b757fa53",
       "title": "ぼったくり側の気持ちを知るべく、知人をぼったくる",
       "url": "https://dailyportalz.jp/kiji/bottakuru",
@@ -113,6 +306,16 @@
       "topics": [
         "バズ",
         "グルメ"
+      ]
+    },
+    {
+      "id": "ef1db51ffec8afce3884",
+      "title": "路上に推定10億円相当の何かが捨てられているのを発見「もったいねえええ」「燃やせ燃やせ」これ何？",
+      "url": "https://togetter.com/li/2780143",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-08T02:21:09+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -659,6 +862,16 @@
       "publishedAt": "2026-12-06T11:43:58+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "87b0db56b1aa748b2265",
+      "title": "https://www.animatetimes.com/news/details.php?id=1796541382",
+      "url": "https://www.animatetimes.com/news/details.php?id=1796541382",
+      "source": "www.animatetimes.com",
+      "publishedAt": "2026-12-06T10:41:48+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -15314,6 +15527,7 @@
     "47746072343",
     "47797168334",
     "47982595662",
-    "48035458060"
+    "48035458060",
+    "48227552162"
   ]
 }
