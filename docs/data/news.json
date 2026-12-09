@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-09T04:19:20+00:00",
+  "updatedAt": "2026-12-09T10:38:49+00:00",
   "articles": [
+    {
+      "id": "ccaa89f973da1ef189d5",
+      "title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+      "source": "forest.watch.impress.co.jp",
+      "publishedAt": "2026-12-09T09:48:00+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "921655d61dff559b87ec",
+      "title": "『台湾が好きが薄っぺらい』と何気なくTwitterに書き込んだらルイズコピペの台湾バージョンをこの世に誕生させてしまった「これを読まされる台湾人の気持ちを考えろよ」",
+      "url": "https://togetter.com/li/2780636",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T08:06:18+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "970e406267fceac52a34",
+      "title": "pastak観察日記 ― ブリーラム遠征と、バンコク食べ歩きマラソンの3日間 - ぱすたけ日記",
+      "url": "https://blog.pastak.net/entry/2026/12/09/160512",
+      "source": "blog.pastak.net",
+      "publishedAt": "2026-12-09T07:27:20+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "8a7566b7731f18b70796",
+      "title": "https://www.mizuhobank.co.jp/corporate/industry/sangyou/pdf/1081.pdf",
+      "url": "https://www.mizuhobank.co.jp/corporate/industry/sangyou/pdf/1081.pdf",
+      "source": "www.mizuhobank.co.jp",
+      "publishedAt": "2026-12-09T06:56:18+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "7349ef79adce16245ac5",
+      "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでもうどんが食べられる造船所に人材が流出している模様「うどんの切れ目は縁の切れ目」",
+      "url": "https://togetter.com/li/2780588",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T05:32:45+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "b2adb63b7651ea4fd667",
+      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "url": "https://forbesjapan.com/articles/detail/109541",
+      "source": "forbesjapan.com",
+      "publishedAt": "2026-12-09T04:54:09+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "8aa2fe6d8b917febb1d5",
+      "title": "デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
+      "source": "developers.freee.co.jp",
+      "publishedAt": "2026-12-09T03:37:47+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "411c7cd4e395258830b5",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-09T03:21:17+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
     {
       "id": "956dc49c1965fd7ec6c3",
       "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
@@ -9,6 +94,27 @@
       "publishedAt": "2026-12-09T03:21:07+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "70fba7b8045b5244c090",
+      "title": "マイクロソフト社長、AIは「人間の制御を逃れつつある」と警告 法による制限を要請",
+      "url": "https://japan.cnet.com/article/35256058/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-09T02:50:34+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "dae3baf24302c199a2fe",
+      "title": "陸上養殖シリーズ番外編 補助金で建てた養殖場は、誰が後始末するのか",
+      "url": "https://katukawa.com/?p=6716",
+      "source": "katukawa.com",
+      "publishedAt": "2026-12-09T02:14:52+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -23,6 +129,16 @@
       ]
     },
     {
+      "id": "8464e5a14e92c0c6359d",
+      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた (2ページ目)",
+      "url": "https://togetter.com/li/2780519?page=2",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T01:24:49+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "7e1295a62fcb25a2c4b0",
       "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
@@ -30,6 +146,17 @@
       "publishedAt": "2026-12-09T01:17:10+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "eab66ad81f36b9a00723",
+      "title": "Netflix Japanのコンテンツってなんであんなエログロだったり人間の汚い欲求を集めた作品ばかりなの？「グロいだけで芸術性もない」",
+      "url": "https://togetter.com/li/2780513",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T01:14:44+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
       ]
     },
     {
@@ -155,6 +282,17 @@
       ]
     },
     {
+      "id": "fe506653bbbb91619cde",
+      "title": "純文学新人賞における「金原ひとみ問題」を問う｜中埜綾子 なかのあやこ",
+      "url": "https://note.com/ayako_nakano/n/n9df5f5a272b3",
+      "source": "note.com",
+      "publishedAt": "2026-12-08T11:23:54+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
       "id": "141c0399e1cf744ee32a",
       "title": "チョコの「銀紙」不要に 明治などが新包装材、100年の歴史に転機：朝日新聞",
       "url": "https://www.asahi.com/articles/ASVD82326VD8ULFA00BM.html",
@@ -172,6 +310,16 @@
       "publishedAt": "2026-12-08T09:31:55+00:00",
       "topics": [
         "イベント"
+      ]
+    },
+    {
+      "id": "5aa8b0724ad1d86bdc06",
+      "title": "京都市営バス「二重価格」決定 オーバーツーリズム対策、市議会可決：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD82QR5VD8PLZB005M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-08T08:54:23+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -319,6 +467,17 @@
       ]
     },
     {
+      "id": "95ab1e1604532bc77a2a",
+      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤、タイヤと…一般企業の広告を延々と見せられることに不満の声「値上げよりはいい」",
+      "url": "https://togetter.com/li/2780144",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-08T02:20:51+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
       "id": "9485aca598cc9c5fc03f",
       "title": "高市、国会答弁で「エンゲルス係数」と口走る - kojitakenの日記",
       "url": "https://kojitaken.hatenablog.com/entry/2026/12/08/090941",
@@ -370,6 +529,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "266ed4f8910ac3c04c90",
+      "title": "実質GDP年率0.8%減に下方修正 7〜9月改定値、住宅や輸出が下振れ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA0777U0X01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-08T00:30:52+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -812,6 +981,16 @@
       ]
     },
     {
+      "id": "dff641eda0da0e3fd782",
+      "title": "2026年12月6日(日) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98013918.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-06T21:11:22+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "5a33d2d6a840b83fe05b",
       "title": "演劇人「もっと補助金をよこせ！」「客が来ないのは政治腐敗のせいだ！」",
       "url": "https://posfie.com/@ComKhacom/p/Pp7RwmD",
@@ -823,6 +1002,16 @@
       ]
     },
     {
+      "id": "278e9f42064ed72bd063",
+      "title": "宵宮凪がマネに夜食を作る理由 第10話",
+      "url": "https://manga-one.com/manga/28498/chapter/362506",
+      "source": "manga-one.com",
+      "publishedAt": "2026-12-06T18:00:49+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "04c547eb2724f5ae111a",
       "title": "台湾、ベトナム人労働者の最大受け入れ先に 日本上回る 失踪は台越が対策で減少傾向 - フォーカス台湾",
       "url": "https://japan.focustaiwan.tw/society/202612060003",
@@ -831,6 +1020,16 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "7b84142a0101f92cacb8",
+      "title": "一人暮らしの自炊って本当にめんどいけど、それでもリピできた大感謝レシピ2026｜ひらりさ",
+      "url": "https://note.com/hirarisa_lv0/n/n1176dd1a04a6",
+      "source": "note.com",
+      "publishedAt": "2026-12-06T16:11:22+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -1487,6 +1686,16 @@
         "ビジネス",
         "経済",
         "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "70692cf59a87c537b80a",
+      "title": "晴海の巨大タワマンに“投げ売り”の予兆、落ち始めた中古マンション相場、焦点は「どの水準まで落ちるか」へ 売り手の希望より平均2400万円も低い成約価格、1～2年で新相場醸成の見通し | JBpress (ジェイビープレス)",
+      "url": "https://jbpress.ismedia.jp/articles/-/98389",
+      "source": "jbpress.ismedia.jp",
+      "publishedAt": "2026-12-05T00:19:22+00:00",
+      "topics": [
         "東京"
       ]
     },
@@ -15528,6 +15737,7 @@
     "47797168334",
     "47982595662",
     "48035458060",
-    "48227552162"
+    "48227552162",
+    "48283245823"
   ]
 }
