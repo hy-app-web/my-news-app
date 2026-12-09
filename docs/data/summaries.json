@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-09-18",
+      "generatedAt": "2026-12-09T08:57:51.323Z",
+      "scheduledFor": "2026-12-09T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 17,
+      "items": [
+        {
+          "id": "679f9e4dd7f3d0bcff72",
+          "summary": "落合陽一氏は、自分の予定や仕事に合わせてAIエージェントを作り、育てることを勧めている。自身が使うエージェントの報告や音声でのやり取りを紹介し、画面や使用するモデルを自分で調整できる利点を述べた。",
+          "basis": "本文",
+          "sourceUrl": "https://note.com/ochyai/n/n6dbd84e7de99"
+        },
+        {
+          "id": "e5f76d381b3ce5e5a101",
+          "summary": "ロケットニュース24は、東京・新宿の大久保公園で開かれている食イベント「ガーリックリスマス」を訪問した。取材時は来場者が少なく、出店者も集客に苦戦していると話したという。イベントは12月25日まで開催される。",
+          "basis": "本文",
+          "sourceUrl": "https://rocketnews24.com/2026/12/08/2876044/"
+        },
+        {
+          "id": "b8f3e1e862c42f87ec64",
+          "summary": "Penguin Solutionsは、DDR4メモリをDDR5対応サーバーで活用できるCXL 2.0の拡張カードを発表した。最大8枚のDDR4メモリを搭載でき、合計容量は最大1TBで、AI推論などの用途を想定している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.gdm.or.jp/pressrelease/2026/1208/663787"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-08-18",
       "generatedAt": "2026-12-08T08:59:15.044Z",
       "scheduledFor": "2026-12-08T18:00:00+09:00",
