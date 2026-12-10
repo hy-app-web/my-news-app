@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-10T04:40:04+00:00",
+  "updatedAt": "2026-12-10T10:41:29+00:00",
   "articles": [
+    {
+      "id": "4bc59a1661b9c110cae0",
+      "title": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎていて「次の世代に何でもいいからお酒を飲んでもらうにはどうしたらいいか？」",
+      "url": "https://togetter.com/li/2781084",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-10T07:01:28+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "c7731e910801c0341c1f",
+      "title": "生成AIを使ってちゃんとテックブログを書く",
+      "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-10T05:33:13+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "22e0e6225c97797a8c74",
+      "title": "辺野古遺族「安全より基地反対活動への信頼が上に」 クロ現で放送されなかった発言公開",
+      "url": "https://www.sankei.com/article/20261210-QI7AKNXVUNGZFJS6CGVFUPPOCY/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-10T05:01:19+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
+      "id": "a25b376f5029f3ec14a7",
+      "title": "ヘボコン創始者としてマレーシアに呼ばれたので行ってきた 冗談で始めたイベントが海外で教育に使われているのを見てきた",
+      "url": "https://dailyportalz.jp/kiji/hebocon-sarawak",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-10T03:58:49+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "8ec0bd6797a90c5e679e",
+      "title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "publishedAt": "2026-12-10T03:43:25+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "98d0c051953d8cf1df3f",
+      "title": "のぞいて！ラーメン屋",
+      "url": "https://suisuisuiyoubi.sakura.ne.jp/game/ramen/",
+      "source": "suisuisuiyoubi.sakura.ne.jp",
+      "publishedAt": "2026-12-10T03:40:03+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "1e4cc38720d315bbc1f0",
+      "title": "EU、鶏のケージ飼いと雄ひよこの殺処分禁止へ",
+      "url": "https://www.afpbb.com/articles/-/3666687",
+      "source": "www.afpbb.com",
+      "publishedAt": "2026-12-10T03:23:39+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
     {
       "id": "37f706179d0a708d86a1",
       "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
@@ -9,6 +82,47 @@
       "publishedAt": "2026-12-10T03:20:41+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "da0cf5548d2d4cba0637",
+      "title": "ついにGeminiがHermes AgentやOpenClawのAIモデルとして使用可能に、これまでは規約の問題でBANの危険があったが公式サポートされる",
+      "url": "https://gigazine.net/news/20261210-gemini-third-party-coding-agents/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-10T03:15:39+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f3af27184a9d6f6ed310",
+      "title": "横浜・馬車道「きじま」で海鮮ランチ！中とろと天然海老を実食 - うきさんぽの海鮮旅行記",
+      "url": "https://ukisanpo.hatenablog.com/entry/2026/12/10/120030",
+      "source": "ukisanpo.hatenablog.com",
+      "publishedAt": "2026-12-10T03:15:20+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "5d3a99e95dcdabfba79c",
+      "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
+      "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
+      "source": "teleport.jp",
+      "publishedAt": "2026-12-10T03:03:20+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "e11f74be611152a94160",
+      "title": "「習近平」国家主席に退任要求文書が連発 「中国経済は深刻な窮地に…」 おびえる習氏の異様すぎる「党幹部粛清」（デイリー新潮） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b12f42cc66fc15b2fe7a6f84db8e75c7273ade26",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-10T02:50:56+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -103,6 +217,38 @@
       ]
     },
     {
+      "id": "e2f27917a68adb5756c4",
+      "title": "面接で課長さんから「電車での傘の忘れ物が多いので改善したい場合、傘の忘れ物をなくす又は最小限にするにはどうしたらいい？」と質問、根本的な解決策を答えたら合格した",
+      "url": "https://togetter.com/li/2780914",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-10T00:26:19+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "42bdec9035f3fee60852",
+      "title": "メモリ価格はピークへ Apple製品の値下げの可能性も - こぼねみ",
+      "url": "https://www.kobonemi.com/entry/2026/12/10/Memory-Pricing-Peak",
+      "source": "www.kobonemi.com",
+      "publishedAt": "2026-12-09T23:59:34+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "80af34333394c38aa460",
+      "title": "米NotionでAIチャット流出 国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-09T22:26:00+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
       "id": "ad0a129b8b39dcd969ac",
       "title": "「流石に百人待ちクラスはスープ追いつきません」奈良県に山岡家がオープン 2時間半待った末「まずかった」という投稿に対して様々な意見相次ぐ",
       "url": "https://togetter.com/li/2780783",
@@ -122,6 +268,17 @@
       "publishedAt": "2026-12-09T18:46:27+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "d4d86b504a5a91544bfd",
+      "title": "ストッキングのしわや透け具合，伸縮，破れ方まで再現。生地の質感表現にこだわったシミュレータ「Hosiery Simulator」，Steamストアページを公開",
+      "url": "https://www.4gamer.net/games/065/G106561/20261209045/",
+      "source": "www.4gamer.net",
+      "publishedAt": "2026-12-09T12:07:56+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ"
       ]
     },
     {
@@ -156,6 +313,16 @@
       ]
     },
     {
+      "id": "21b06ffff2ef8f13fdf4",
+      "title": "【LIVE DIGEST】BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」",
+      "url": "https://www.youtube.com/watch?v=RNIbcdfNrTE",
+      "source": "www.youtube.com",
+      "publishedAt": "2026-12-09T10:06:45+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
       "id": "ccaa89f973da1ef189d5",
       "title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
       "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
@@ -173,6 +340,16 @@
       "publishedAt": "2026-12-09T09:25:44+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "abccfac09003c88e35da",
+      "title": "「秘密結社」にいた元自衛官、ついにこういう事件起きてしまったかと思った話",
+      "url": "https://anond.hatelabo.jp/20261209171759",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-09T08:28:51+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -204,6 +381,16 @@
       "publishedAt": "2026-12-09T07:27:20+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "53605a0b895c265c1883",
+      "title": "「税」のカタチ：影響無視できない 「失われた30年」と消費税というペナルティー | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261207/k00/00m/020/146000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-09T07:22:42+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -1237,6 +1424,16 @@
       ]
     },
     {
+      "id": "408e149370a57ea945e7",
+      "title": "[第217話]ラーメン赤猫 - アンギャマン | 少年ジャンプ＋",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208087",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-06T15:00:19+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "a7c8214bc58d69aeb223",
       "title": "「17年勤めた会社を辞めた」という人の労働環境の悲惨さに注目→同じ境遇の体験談が多数寄せられ、そんな会社がたくさんある現実があらわに",
       "url": "https://togetter.com/li/2779522",
@@ -1509,6 +1706,16 @@
       "url": "https://news.jp/i/1502067638719841269",
       "source": "news.jp",
       "publishedAt": "2026-12-05T23:43:16+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "273731584344ae36f153",
+      "title": "【赤羽】肉汁餃子のダンダダン 赤羽店｜赤羽で餃子飲み！臨界ホッピーと肉汁餃子で乾杯",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5109.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-12-05T22:54:11+00:00",
       "topics": [
         "グルメ"
       ]
@@ -15943,6 +16150,7 @@
     "48035458060",
     "48227552162",
     "48283245823",
-    "48473648435"
+    "48473648435",
+    "48527606335"
   ]
 }
