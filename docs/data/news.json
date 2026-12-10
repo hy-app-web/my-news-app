@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-12-09T10:38:49+00:00",
+  "updatedAt": "2026-12-10T04:40:04+00:00",
   "articles": [
+    {
+      "id": "37f706179d0a708d86a1",
+      "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-10T03:20:41+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "ad8cc16f345f411ed7d3",
+      "title": "大学のカフェに行ったら、KADOKAWAの偉い人が就職説明会をやっていて「KADOKAWAがなんの会社かというと、IPを管理する会社です」と説明していて驚愕した",
+      "url": "https://togetter.com/li/2780990",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-10T02:47:56+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "9bb773834a5d221082ac",
+      "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-10T02:47:46+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "aca2c6a9a05dabeff988",
+      "title": "AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-mock-better-product",
+      "source": "tech.speee.jp",
+      "publishedAt": "2026-12-10T02:35:12+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "5d67f3e20d87199f5578",
+      "title": "京都で餅菓子巡りをしていたら、すごい餅に出会った話 圧倒的な「柔」と「甘」の包容力",
+      "url": "https://dailyportalz.jp/kiji/kyoto-sugoi-mochi",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-10T02:15:21+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "07e54de97aa1f1b45f79",
+      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁明することに→第一印象でAIっぽいと感じてしまうことと、根拠なく叩くことは違うのでは？",
+      "url": "https://togetter.com/li/2780973",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-10T01:52:15+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "8919856cefc97d4d076c",
+      "title": "Kodak、AI時代にマイクロフィルム復活 サイバー攻撃対策の需要受け製造再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-10T01:33:50+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "edf23f978a736c645d7d",
+      "title": "AI時代に最適な開発チームの作り方を振り返る - X Mile Engineer Blog",
+      "url": "https://tech.xmile.co.jp/entry/2026/12/10/AI%E6%99%82%E4%BB%A3%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E9%96%8B%E7%99%BA%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B",
+      "source": "tech.xmile.co.jp",
+      "publishedAt": "2026-12-10T01:26:23+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bbeaf79f13bb5f425b97",
+      "title": "MIXI/freee/東京海上HD登壇Security×Engineering Conference2027年2月2日(火)開催",
+      "url": "https://security-x-engineering-con.findy-tools.io/2027/",
+      "source": "security-x-engineering-con.findy-tools.io",
+      "publishedAt": "2026-12-10T00:53:00+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bfd4ccf3f0ba3096a105",
+      "title": "AIを宇宙に移住させる――研究者が提案する、人類の滅亡リスクを下げる方法【AGI研究者・山川宏】 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_986/",
+      "source": "levtech.jp",
+      "publishedAt": "2026-12-10T00:50:05+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ad0a129b8b39dcd969ac",
+      "title": "「流石に百人待ちクラスはスープ追いつきません」奈良県に山岡家がオープン 2時間半待った末「まずかった」という投稿に対して様々な意見相次ぐ",
+      "url": "https://togetter.com/li/2780783",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T20:20:32+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "cf235fa562eae6c30a0f",
+      "title": "2026年12月9日(水) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98016654.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-09T18:46:27+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "048b4ab32b5cf80ba3cb",
+      "title": "ここ数年で入社してきた20代の子たち、みんな頻繁に「寝坊した」とか言って平気な顔して午後から出社してくるが、令和は始業前に席に着いてる俺たちがおかしいのか？",
+      "url": "https://togetter.com/li/2780689",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T11:29:43+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "c8c11dce5b8378c8d9ee",
+      "title": "教育の中立性について｜辺野古ボート転覆事故遺族メモ",
+      "url": "https://note.com/beloved_tomoka/n/n16fdd04d1c2d",
+      "source": "note.com",
+      "publishedAt": "2026-12-09T11:16:38+00:00",
+      "topics": [
+        "東京",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "866edbb4d5758a4cf5ec",
+      "title": "生活保護、紹介状なしの大病院受診に料金負担求めず 厚労省 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA095CM0Z01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-09T11:12:19+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
     {
       "id": "ccaa89f973da1ef189d5",
       "title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
@@ -9,6 +163,26 @@
       "publishedAt": "2026-12-09T09:48:00+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "980e8de50ad52173ec07",
+      "title": "「干し柿をアールグレイに漬けて、ギリシャヨーグルトと塩1つまみで食べる」という禁断の扉を開けてしまって以来、もう普通の食べ方に戻れません→お洒落なスイーツに反響",
+      "url": "https://togetter.com/li/2780652",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-09T09:25:44+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "5c0abb3a947609cee12a",
+      "title": "食品価格「消費減税分下がらず」68% 経済学者、効果を疑問視 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-09T08:22:19+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -108,6 +282,16 @@
       ]
     },
     {
+      "id": "4769ec0ecf5c4415b602",
+      "title": "「3メートル先に120万リットルの重油タンク」「目の前がすべて『壁』で生き埋め状態」…江東区「巨大データセンター」建設をめぐり近隣住民が“白紙撤回”を要求（AERA DIGITAL） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/cd05e174edb96a57325395bac4933f794f0fd2b0",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-09T02:31:11+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "dae3baf24302c199a2fe",
       "title": "陸上養殖シリーズ番外編 補助金で建てた養殖場は、誰が後始末するのか",
       "url": "https://katukawa.com/?p=6716",
@@ -168,6 +352,16 @@
       "topics": [
         "バズ",
         "イベント"
+      ]
+    },
+    {
+      "id": "f3414e61af14e1228b98",
+      "title": "モスバーガー「note」好調 なぜ、AI時代に“手づくりの記事“にこだわるのか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news004.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-09T01:02:46+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -1307,6 +1501,16 @@
       "publishedAt": "2026-12-06T00:21:08+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "052bcbc261001a642619",
+      "title": "イスラム系少数民族が伝える「中華料理」 野菜たっぷり、清朝の迫害逃れた百年の歴史 | NEWSjp",
+      "url": "https://news.jp/i/1502067638719841269",
+      "source": "news.jp",
+      "publishedAt": "2026-12-05T23:43:16+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -15738,6 +15942,7 @@
     "47982595662",
     "48035458060",
     "48227552162",
-    "48283245823"
+    "48283245823",
+    "48473648435"
   ]
 }
