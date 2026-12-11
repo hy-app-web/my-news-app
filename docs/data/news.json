@@ -1,6 +1,183 @@
 {
-  "updatedAt": "2026-12-10T10:41:29+00:00",
+  "updatedAt": "2026-12-11T04:33:16+00:00",
   "articles": [
+    {
+      "id": "487d6045b49991547400",
+      "title": "計画を早められることが偉いと思っていた新卒1年目が、スコープを削って学んだこと - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/cut-scope-who-gets-hurt",
+      "source": "tech.speee.jp",
+      "publishedAt": "2026-12-11T02:52:03+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "c25d691ee8500141d615",
+      "title": "Googleのエンジニアが「AI開発の無謀なペース」を理由に同社を退職",
+      "url": "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-11T02:27:32+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "672330d7eabab4d3a675",
+      "title": "「ひとりフレンチ」で話題。麻布台ヒルズ「HillsHouseDining33」に学ぶ集客戦略 - おなじみ丨近くの店から、なじみの店へ。",
+      "url": "https://onaji.me/entry/2026/12/11",
+      "source": "onaji.me",
+      "publishedAt": "2026-12-11T02:00:13+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "ba0cc3af9ed47becb892",
+      "title": "外国人「白状しなきゃいけないことがある。ラーメンのピンク色の渦巻き模様のやつ、何なのかわからないから食べてない」",
+      "url": "https://togetter.com/li/2781443",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-11T01:36:54+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "a36d7a4c69afbb47cc60",
+      "title": "AI時代に見直したエンジニアのキャリアマップ ― 基礎力で越えるミドルの壁、全員のゴールとしてのシニア - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/11/070000",
+      "source": "tech.findy.co.jp",
+      "publishedAt": "2026-12-11T00:30:42+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "7e8b25b846350c96827d",
+      "title": "AIが作ったPR、レビューする人は何を見てマージするのか：認知コストを下げるSAST対応の設計 - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261211",
+      "source": "tech-blog.tabelog.com",
+      "publishedAt": "2026-12-11T00:06:57+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "6163b15cd97b81e7f09e",
+      "title": "エージェント使って内定が出たところを「辞退する」って言ったらエージェントの人めっちゃブチギレてて神→同じ体験をした人が結構多いみたいだが、キレる理由は？",
+      "url": "https://togetter.com/li/2781321",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-10T16:23:23+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "118f4aba0fcd3a8f8944",
+      "title": "[22話]世界を繋ぎ尽くすインターネット巫女 - コガッツオ/木野イチカ | 少年ジャンプ＋",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208709",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-10T15:29:05+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "33e5081716332bfe976b",
+      "title": "エア・ウォーター、伊藤忠が1000億円超出資へ 産業ガス販売で協業 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC102C90Q6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-10T14:02:13+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "69c548e08e160f900378",
+      "title": "いや、ファミリーマートのセルフレジは難しくね？ - たい焼き親子は空飛ぶ夢をみる",
+      "url": "https://www.taiyaki-oyako.com/entry/familymart-register",
+      "source": "www.taiyaki-oyako.com",
+      "publishedAt": "2026-12-10T13:35:47+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "f20c47b050d7ed355b32",
+      "title": "陸自3尉死亡事件、松本市の臥雲義尚市長「言語道断」 駐屯地からの回答は得られず：中日新聞Web",
+      "url": "https://www.chunichi.co.jp/article/1351774",
+      "source": "www.chunichi.co.jp",
+      "publishedAt": "2026-12-10T13:09:19+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "f41d4ef245108c917172",
+      "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
+      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
+      "source": "speakerdeck.com",
+      "publishedAt": "2026-12-10T11:58:33+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "ca295911bc856e32b7ed",
+      "title": "スマホ値引き「4万4000円上限」見直しへ 3キャリアが緩和要求も、楽天モバイルは「通信と端末の一体化」に反対",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-10T11:00:35+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "148d1c895676c760986e",
+      "title": "約30年前、税務署に「ゲームセンターは100円硬貨を基本とした商売なので消費税が上がると利益が圧迫される」と相談、「ゲームのプレイ時間を短くすればいい」と提案された",
+      "url": "https://togetter.com/li/2781191",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-10T10:44:52+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "3cb68adb0244aef47c61",
+      "title": "Windowsのサーバー向けソフト「IIS」などに脆弱性 日米の政府機関、被害確認 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-10T10:42:52+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "47becfec09063a902d69",
+      "title": "ホッケ、完全養殖成功 生食も可、北海道白老町 | NEWSjp",
+      "url": "https://news.jp/i/1503659630083981949",
+      "source": "news.jp",
+      "publishedAt": "2026-12-10T09:11:06+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "c088d5854616359d97ca",
+      "title": "くり山 本店@六角橋 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35370693/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-10T08:23:55+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
     {
       "id": "4bc59a1661b9c110cae0",
       "title": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎていて「次の世代に何でもいいからお酒を飲んでもらうにはどうしたらいいか？」",
@@ -10,6 +187,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "838d456afea3c4075aa0",
+      "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-10T06:57:20+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -30,6 +217,17 @@
       "publishedAt": "2026-12-10T05:01:19+00:00",
       "topics": [
         "沖縄"
+      ]
+    },
+    {
+      "id": "1a7ce831b888923077da",
+      "title": "大阪のマンション地下にデータセンター 水温上昇など影響も | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89423",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-10T04:11:33+00:00",
+      "topics": [
+        "AI",
+        "経済"
       ]
     },
     {
@@ -102,6 +300,16 @@
       "publishedAt": "2026-12-10T03:15:20+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "b3cd4347bbf87ad436ac",
+      "title": "大統領や議員らの個別株購入禁止、米下院で法案可決",
+      "url": "https://www.afpbb.com/articles/-/3666665",
+      "source": "www.afpbb.com",
+      "publishedAt": "2026-12-10T03:10:55+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -16151,6 +16359,7 @@
     "48227552162",
     "48283245823",
     "48473648435",
-    "48527606335"
+    "48527606335",
+    "48714069211"
   ]
 }
