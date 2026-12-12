@@ -1,6 +1,164 @@
 {
-  "updatedAt": "2026-12-11T10:35:37+00:00",
+  "updatedAt": "2026-12-12T04:28:35+00:00",
   "articles": [
+    {
+      "id": "ac16746ad6d1a62bacf2",
+      "title": "3歳児がタブレットを触りながら「なんで広告が出るの💢」とキレていたので「お金を払ってないから」と教えたら「お金を払ったのに広告消えない💢」と…小銭をお供えしてた",
+      "url": "https://togetter.com/li/2782029",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-12T01:13:55+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "c98c2629e2a01d4e97c7",
+      "title": "最近就職氷河期のやつらの怨嗟のこもったポスト流れてくるんだけど",
+      "url": "https://anond.hatelabo.jp/20261212101256",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-12T01:13:12+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0aa0c51eada354027265",
+      "title": "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-11T23:28:07+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "46de3b613ccff968a579",
+      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+      "url": "https://japan.cnet.com/article/35256246/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-11T21:19:51+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "af811a7da8f318206bbb",
+      "title": "2026年12月11日(金) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98018463.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-11T19:16:27+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "0baca7030a2c78b27c57",
+      "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
+      "url": "https://gigazine.net/news/20261211-openwhispr/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-11T14:04:39+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "a912da0db171964bc15a",
+      "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-11T13:31:27+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "a3cd7ff843fdae97b60e",
+      "title": "防衛費5年間66.3兆円、首相が表明 法人税増税を検討 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA1110Y0R11C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-11T13:20:35+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "167a0fa2e45c189ebff5",
+      "title": "「かの国」発言、小池百合子知事は撤回を…「差別の扇動」と批判するオンライン署名に賛同広がる：東京新聞デジタル",
+      "url": "https://www.tokyo-np.co.jp/article/534351",
+      "source": "www.tokyo-np.co.jp",
+      "publishedAt": "2026-12-11T12:28:04+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "71f40d1e4c4f32588f4a",
+      "title": "第4回しろおびセキュリティ 振り返り - 2LoD.sec",
+      "url": "https://nikinusu.hatenablog.com/entry/2026/12/11/183336",
+      "source": "nikinusu.hatenablog.com",
+      "publishedAt": "2026-12-11T11:48:14+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "0259efd8199135d59842",
+      "title": "ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/11/5978.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-12-11T11:26:37+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "7861ef4dec24e73195f6",
+      "title": "なぜ頭の悪い人は東京に住みたがるのか｜✹✹☆",
+      "url": "https://note.com/mul73/n/n1827cf0503c2",
+      "source": "note.com",
+      "publishedAt": "2026-12-11T11:17:23+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "49bc621813b3343fb84c",
+      "title": "「自衛官とすら呼べない」小泉防衛相、陸自3尉死亡事件巡り「私的訓練」という呼称も否定",
+      "url": "https://www.sankei.com/article/20261211-JQ7C3E6BPVGW5C4SEH3JEHZAKM/?outputType=asynd",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-11T10:53:58+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "97f15c6c85d3f09d6416",
+      "title": "小池都知事、会見途中で退席 馬喰町駅事件巡る発言への質問受け | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261211/k00/00m/310/271000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-11T10:41:51+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "3237a9ab7dd79c35bd01",
+      "title": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90236",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-11T09:24:24+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
     {
       "id": "7df510a1c9fe28567ee0",
       "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
@@ -9,6 +167,16 @@
       "publishedAt": "2026-12-11T08:36:50+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "c56402ec0539e8ccf63a",
+      "title": "紬@六角橋 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35371420/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-11T08:09:57+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -30,6 +198,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "8f694c546d2c825797ab",
+      "title": "イラク国立博物館が一般公開再開、「ギルガメシュ叙事詩」の粘土板断片など展示",
+      "url": "https://www.afpbb.com/articles/-/3666944",
+      "source": "www.afpbb.com",
+      "publishedAt": "2026-12-11T05:05:26+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -62,6 +240,16 @@
       "topics": [
         "バズ",
         "東京"
+      ]
+    },
+    {
+      "id": "2fcefb02d7ed258ae65e",
+      "title": "【週末駅弁】水戸駅「三浜たこめし」",
+      "url": "https://travel.watch.impress.co.jp/docs/series/ekiben/2163727.html",
+      "source": "travel.watch.impress.co.jp",
+      "publishedAt": "2026-12-11T03:51:39+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -300,6 +488,16 @@
       "publishedAt": "2026-12-10T09:11:06+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "b3b66bcda6a0a11a9d00",
+      "title": "「沖縄の人々が先住民との認識全くない」外務省、国連での中国の発言に反論 | 沖縄タイムス＋プラス",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1985016",
+      "source": "www.okinawatimes.co.jp",
+      "publishedAt": "2026-12-10T09:05:44+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -670,6 +868,16 @@
       "publishedAt": "2026-12-09T18:46:27+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "2e8e6d3ae8d5478e576c",
+      "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-09T13:14:50+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -16565,6 +16773,7 @@
     "48473648435",
     "48527606335",
     "48714069211",
-    "48765101010"
+    "48765101010",
+    "48930906906"
   ]
 }
