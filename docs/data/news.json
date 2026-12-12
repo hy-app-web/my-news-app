@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-12T04:28:35+00:00",
+  "updatedAt": "2026-12-12T10:12:44+00:00",
   "articles": [
+    {
+      "id": "f04868ac586d171b8fda",
+      "title": "セルビアで大規模爆発、爆薬メーカーがある町 「非常に多くの負傷者」",
+      "url": "https://www.cnn.co.jp/world/35256262.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-12T08:22:36+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "e0096709922e39949ead",
+      "title": "「効くわけないだろ こんな民間療法が オカルトだ 効いとる」小指に湿布を貼ったら平均睡眠時間が伸びてびっくり…ただ湿布はかぶれるかもなので気を付けたほうがいい",
+      "url": "https://togetter.com/li/2782150",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-12T07:51:02+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "d253ad10e3bd7893e298",
+      "title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-12T06:49:45+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "912f2cf91e3efce41799",
+      "title": "GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source": "github.com",
+      "publishedAt": "2026-12-12T03:58:40+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "18fd95c8addcb84e3329",
+      "title": "今日から始める AI×bot - Qiita",
+      "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
+      "source": "qiita.com",
+      "publishedAt": "2026-12-12T03:45:15+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "76172ae1ef43847a81ea",
+      "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
+      "source": "newsdig.tbs.co.jp",
+      "publishedAt": "2026-12-12T02:09:08+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
     {
       "id": "ac16746ad6d1a62bacf2",
       "title": "3歳児がタブレットを触りながら「なんで広告が出るの💢」とキレていたので「お金を払ってないから」と教えたら「お金を払ったのに広告消えない💢」と…小銭をお供えしてた",
@@ -20,6 +83,26 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "cc43087a79c221fbd743",
+      "title": "すき家に行ってみたら器が使い捨てになっていて、箸も割り箸に…箸が器に擦れるたびに発泡スチロール特有の耳障りな音がする→賛否が分かれる「ディストピア容器とも」",
+      "url": "https://togetter.com/li/2781993",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-12T01:04:17+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "901d81ff58208ce3a8ab",
+      "title": "キャッシュレス手数料、年6千万円の重荷 訪日客増で飲食店が悲鳴：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD81C2VVD8PTIL006M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-12T00:02:06+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -43,6 +126,18 @@
       "topics": [
         "AI",
         "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1f228d24fd1af540f55f",
+      "title": "スマートグラスはRokidを買えば間違いない｜shi3z",
+      "url": "https://note.com/shi3zblog/n/n0a434ef226fc",
+      "source": "note.com",
+      "publishedAt": "2026-12-11T21:19:31+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
         "バズ"
       ]
     },
@@ -140,6 +235,16 @@
       ]
     },
     {
+      "id": "87e68931741c06f62adb",
+      "title": "東海道新幹線「のぞみ13本」の時間帯が2倍に JR27年3月ダイヤ改正 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC114J20R11C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-11T10:53:50+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "97f15c6c85d3f09d6416",
       "title": "小池都知事、会見途中で退席 馬喰町駅事件巡る発言への質問受け | 毎日新聞",
       "url": "https://mainichi.jp/articles/20261211/k00/00m/310/271000c",
@@ -157,6 +262,17 @@
       "publishedAt": "2026-12-11T09:24:24+00:00",
       "topics": [
         "東京"
+      ]
+    },
+    {
+      "id": "943f816b613a19f2aaab",
+      "title": "楽天証券「441万件流出」で楽天経済圏に危機…それでも三木谷会長が会見に出てこないのはなぜ？",
+      "url": "https://diamond.jp/articles/-/405576",
+      "source": "diamond.jp",
+      "publishedAt": "2026-12-11T08:56:38+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
       ]
     },
     {
@@ -180,6 +296,16 @@
       ]
     },
     {
+      "id": "86f74c5a2274e1c88ce8",
+      "title": "グーグル在籍14年のエンジニアが退職 「無謀なAI開発ペース」に警鐘",
+      "url": "https://japan.cnet.com/article/35256219/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-11T07:54:04+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "04e1145dd2d0d33bd1d2",
       "title": "世界最大級のアニメ海賊版サイト「HiAnime」運営に懲役10年の判決 100以上の違法サイトを運営、広告収入は20億円超",
       "url": "https://kai-you.net/article/97349",
@@ -187,6 +313,16 @@
       "publishedAt": "2026-12-11T07:50:25+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "14fb60a8dcb764c3f81a",
+      "title": "楽天証券、情報漏洩で被害顧客に2000円 楠雄治社長「経営として深く反省」 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB1132Y0R11C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-11T07:22:08+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -201,6 +337,17 @@
       ]
     },
     {
+      "id": "9b8ee82c3bc523842cbd",
+      "title": "【速報】米エヌビディア半導体、貸し出し方式に",
+      "url": "https://www.47news.jp/15363043.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-11T05:29:33+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
       "id": "8f694c546d2c825797ab",
       "title": "イラク国立博物館が一般公開再開、「ギルガメシュ叙事詩」の粘土板断片など展示",
       "url": "https://www.afpbb.com/articles/-/3666944",
@@ -208,6 +355,16 @@
       "publishedAt": "2026-12-11T05:05:26+00:00",
       "topics": [
         "イベント"
+      ]
+    },
+    {
+      "id": "6db32141885fb10e9e31",
+      "title": "馬喰町事件への献花を踏み荒らす偽画像が拡散してたり、画像作成者はおそらく韓国所在だったり - 電脳塵芥",
+      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/11/130000",
+      "source": "nou-yunyun.hatenablog.com",
+      "publishedAt": "2026-12-11T05:03:33+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -263,6 +420,16 @@
       ]
     },
     {
+      "id": "7262b76305b7f1cd794e",
+      "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-11T03:03:46+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "1de42d16caaf63f8acc0",
       "title": "AIが28年末までに人間の能力を大幅に上回る可能性、アンソロピック",
       "url": "https://www.afpbb.com/articles/-/3666913",
@@ -271,6 +438,16 @@
       "topics": [
         "AI",
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "7e47d275915a6ac7131b",
+      "title": "ウェスティンホテル東京の「クリスマスビュッフェ」が1人参戦でも最高だった / もはやクリスマスを巻いて明日行った方がいいレベル",
+      "url": "https://rocketnews24.com/2026/12/11/https-rocketnews24-com-wp-admin-post-phppost2877218actionedit/",
+      "source": "rocketnews24.com",
+      "publishedAt": "2026-12-11T02:57:13+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -516,6 +693,16 @@
       "url": "https://musicarena.exblog.jp/35370693/",
       "source": "musicarena.exblog.jp",
       "publishedAt": "2026-12-10T08:23:55+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "aa2356e608ce8e1a91f4",
+      "title": "亡き母が「お茄子とお芋のグラタン」と呼んでいた料理があった、ネットのない時代のその料理の正体が最近やっとわかった→もしかして…という話がいろいろ届く",
+      "url": "https://togetter.com/li/2781055",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-10T07:24:38+00:00",
       "topics": [
         "グルメ"
       ]
@@ -889,6 +1076,16 @@
       "topics": [
         "テクノロジー",
         "バズ"
+      ]
+    },
+    {
+      "id": "e1b49d0ba488bddbfc74",
+      "title": "小池都知事の「かの国では抗日映画」発言は、憎悪を煽る「犬笛」ではないか | Words Move the World この言葉で世界が動く",
+      "url": "https://courrier.jp/columns/468208/",
+      "source": "courrier.jp",
+      "publishedAt": "2026-12-09T11:44:29+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -1679,6 +1876,16 @@
       "topics": [
         "AI",
         "ビジネス"
+      ]
+    },
+    {
+      "id": "e76d341d277e586f7b33",
+      "title": "「俺は趣味でシュトレンを作っている男、シュシュって呼んでくれ」なぜかTwitterに多数いるシュトレン自作勢が集まってきて完全に異常だった",
+      "url": "https://togetter.com/li/2779770",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-07T11:24:38+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -16774,6 +16981,7 @@
     "48527606335",
     "48714069211",
     "48765101010",
-    "48930906906"
+    "48930906906",
+    "48961866161"
   ]
 }
