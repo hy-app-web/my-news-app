@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-12-18",
+      "generatedAt": "2026-12-12T08:59:41.614Z",
+      "scheduledFor": "2026-12-12T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 16,
+      "items": [
+        {
+          "id": "0baca7030a2c78b27c57",
+          "summary": "OpenWhisprは、Windows・macOS・Linuxに対応する無料のオープンソース音声入力アプリ。ローカルとクラウドのAIを選んで使え、会議の文字起こしや話者の識別、音声・動画ファイルの書き起こしにも対応する。",
+          "basis": "本文",
+          "sourceUrl": "https://gigazine.net/news/20261211-openwhispr/"
+        },
+        {
+          "id": "a912da0db171964bc15a",
+          "summary": "楽天証券は情報漏えいについて記者会見を開き、最大1639万件の情報が流出したと説明した。氏名と資産・収入情報が含まれる顧客271万人には2000円相当のお詫びを用意し、実害が確認された場合は別途個別に補償する。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/"
+        },
+        {
+          "id": "0259efd8199135d59842",
+          "summary": "生成AI技術の動向を紹介する記事では、MicrosoftのシンプルなAI向けハーネス「Freehand」や、画像を編集可能なSVGに変換するBaiduの技術を取り上げた。AI向けの軽量な3Dエンジン「Forma」なども紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.techno-edge.net/article/2026/12/11/5978.html"
+        },
+        {
+          "id": "8f694c546d2c825797ab",
+          "summary": "イラク国立博物館が改修を終え、一般公開を再開した。24の展示室に約1万点を並べ、略奪後に米国から2021年に返還された約3500年前の「ギルガメシュ叙事詩」の粘土板断片も展示している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.afpbb.com/articles/-/3666944"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-11-18",
       "generatedAt": "2026-12-11T09:01:51.516Z",
       "scheduledFor": "2026-12-11T18:00:00+09:00",
@@ -403,39 +436,6 @@
           "summary": "古いPHPやLaravelの脆弱性対応について、筆者はサポート中のバージョンへの更新が重要だと解説する。コードの機械的な書き換えにRectorを使い、残る修正にAIを活用する進め方を紹介している。",
           "basis": "本文",
           "sourceUrl": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-11-28-18",
-      "generatedAt": "2026-11-28T09:03:49.186Z",
-      "scheduledFor": "2026-11-28T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 16,
-      "items": [
-        {
-          "id": "736cfe5e759e266071e8",
-          "summary": "Claude Codeが日本語での応答指示を守れず、作業中の報告や最終回答が英語に戻る事例を筆者が紹介した。指示ファイルへの追記だけでは再発したため、応答終了時に動くStopフックを使って対処している。",
-          "basis": "本文",
-          "sourceUrl": "https://zenn.dev/hitori_pm/articles/cc955887656339"
-        },
-        {
-          "id": "0f052cfbff795bf1f617",
-          "summary": "文春オンラインは、関芳弘文科相が2018年に開いた少人数の食事会について、政治資金パーティーとして300万円の収入が計上されていたと報じた。同誌は実質的に寄付を集める会合だった可能性があり、法違反の疑いがあると指摘している。",
-          "basis": "本文",
-          "sourceUrl": "https://bunshun.jp/articles/-/94118"
-        },
-        {
-          "id": "165e5060ba10246aa0ce",
-          "summary": "開発者の吉羽龍太郎氏は、AIがコードを書く時代の組織と設計をテーマにした講演資料を公開した。チームの境界がソフトウェアの設計に影響するため、必要に応じて組織構造を変更できる備えが必要だと述べている。",
-          "basis": "本文",
-          "sourceUrl": "https://www.ryuzee.com/contents/blog/14629"
-        },
-        {
-          "id": "0e700c298841d4f2d6c5",
-          "summary": "ドールメーカーのアゾンインターナショナルは、個人情報保護を理由に公式通販サイト「AZONET」の閉店を発表した。ITmediaによると、約18年間運営したサイトの会員は約8万人で、全社売上高の約15％を占めていた。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2611/27/2000003518/"
         }
       ]
     }
