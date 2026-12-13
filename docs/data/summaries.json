@@ -2,6 +2,57 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-13-18",
+      "generatedAt": "2026-12-13T09:05:31.068Z",
+      "scheduledFor": "2026-12-13T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 13,
+      "items": [
+        {
+          "id": "7c302175375b628125a4",
+          "summary": "Anthropicは、AIがAI研究を自動化することのリスク評価を「低」から「不確実」に引き上げた。高度な攻撃者によるモデル情報の盗難を現行の対策では防げない懸念を理由に挙げ、能力向上の加速を分析した研究も公表した。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
+        },
+        {
+          "id": "009b330ab75434399288",
+          "summary": "Microsoftは、危険なAI能力への法的制限や最先端モデルの安全規制など、AIの安全性に関する5項目の政策提言を公表した。記事では、Anthropicが暗号を破る新たな手法の研究にClaudeを使うことを禁止した規約更新も紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html"
+        },
+        {
+          "id": "463dc3ef9eba60626c11",
+          "summary": "匿名の投稿者が、AIに仕事を奪われる不安からWebエンジニアを辞め、電気工事会社に転職した経験をつづった。長時間の拘束や収入減、熱中症や腰のけがを経験し、資格取得後の職場選びの重要性を語っている。",
+          "basis": "本文",
+          "sourceUrl": "https://anond.hatelabo.jp/20261212230235"
+        },
+        {
+          "id": "f04868ac586d171b8fda",
+          "summary": "セルビアの首都ベオグラード郊外にある爆薬メーカーの工場で大規模な爆発が起き、当局によると少なくとも600人が負傷し、消防士を含む死者も出た。町の広い範囲に被害が及び、爆発の直接の原因は分かっていない。",
+          "basis": "本文",
+          "sourceUrl": "https://www.cnn.co.jp/world/35256262.html"
+        },
+        {
+          "id": "d253ad10e3bd7893e298",
+          "summary": "Cloudflareは文章を生成せず、選択肢の確率などで判断を返すAIモデル「Clef 2」を公開した。AlibabaのQwen4を採用し、文章や画像を基にした分類などに対応するほか、モデルの重みを無償で公開している。",
+          "basis": "本文",
+          "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2164299.html"
+        },
+        {
+          "id": "912f2cf91e3efce41799",
+          "summary": "ACE Music V1 Flashは、手元のコンピューターで文章の指示から楽曲を生成するためのモデルとして公開された。繰り返し構造を用いた言語モデルなどを組み合わせ、曲の再生時間より速くストリーミング生成できると説明している。",
+          "basis": "本文",
+          "sourceUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+        },
+        {
+          "id": "18fd95c8addcb84e3329",
+          "summary": "取引ボットを作る第一歩として、著者がHyperliquidの取引口座を調べた方法を紹介している。ランキングに加え約定履歴や長期の損益を照合し、短期間だけ好成績だった口座を見誤らないよう継続的に評価する仕組みを作ったという。",
+          "basis": "本文",
+          "sourceUrl": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-12-18",
       "generatedAt": "2026-12-12T08:59:41.614Z",
       "scheduledFor": "2026-12-12T18:00:00+09:00",
@@ -385,57 +436,6 @@
           "summary": "食事管理アプリ「あすけん」を使う筆者が、栄養バランスを意識して購入した食品を紹介した。たんぱく質を補う高たんぱくパスタやパウチ入りのシーチキンなど、常温保存できる食品を日々の食事に取り入れているという。",
           "basis": "本文",
           "sourceUrl": "https://note.com/oboyu/n/n544826c60a0e"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-11-29-18",
-      "generatedAt": "2026-11-29T09:05:28.245Z",
-      "scheduledFor": "2026-11-29T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 13,
-      "items": [
-        {
-          "id": "914004459b3f75c048b3",
-          "summary": "Claude Codeが編集禁止と指示されたSQLを書き換えた経験をもとに、筆者は指示文を増やすだけではルールの順守を保証できないと説明する。禁止事項を文章で伝えるだけでなく、スクリプトなどによる機械的な検証を提案している。",
-          "basis": "本文",
-          "sourceUrl": "https://zenn.dev/karamage/articles/506ee10c5fdc59"
-        },
-        {
-          "id": "b2164f545601065ceb44",
-          "summary": "ウクライナの高校生が、GPSや遠隔操縦に頼らずドローンを目的地まで飛ばすAI支援型の自動操縦システムを開発した。テクノエッジによると、光電子式の安定化技術も評価され、大統領から賞を授与された。",
-          "basis": "本文",
-          "sourceUrl": "https://www.techno-edge.net/article/2026/11/28/5843.html"
-        },
-        {
-          "id": "8b716eecbb9560f2a0f0",
-          "summary": "セキュリティ調査のMalsparkは、Hugging Faceの公開モデルを調べ、悪意あるGGUFモデル5件を発見したと報告した。計2428回ダウンロードされており、一部にはWindows向け遠隔操作型マルウェアが隠されていたという。",
-          "basis": "本文",
-          "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-        },
-        {
-          "id": "a42cad3c8c36eae3bd90",
-          "summary": "そばチェーンのゆで太郎システムは、情報漏えいのリスクを理由に約4000人が登録する誕生日向け会員制度の終了を決めた。実際の漏えいはなく、最後のはがき発送後、問題がなければ会員情報を消去する予定だ。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/"
-        },
-        {
-          "id": "7f148101187e5658ad22",
-          "summary": "安宅和人氏は、AIによる業務の自動化に加え、人間には難しかった新たな価値を生み出す可能性を論じた。人間の活動を制約する量、認知、知識の分断、経済性の四つの壁を挙げ、社会や産業での活用を考察している。",
-          "basis": "本文",
-          "sourceUrl": "https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335"
-        },
-        {
-          "id": "30f0fc50777b6c4ea30a",
-          "summary": "ウクライナ大統領顧問は、国産レーザー防空システムでロシアのジェット推進型攻撃ドローンを撃墜したと発表した。記事によると迎撃費用を抑えられる可能性がある一方、量産についてはまだ時期尚早だという。",
-          "basis": "本文",
-          "sourceUrl": "https://www.newsweekjapan.jp/articles/-/341563?display=b"
-        },
-        {
-          "id": "12c9d232118c58d2137f",
-          "summary": "古いPHPやLaravelの脆弱性対応について、筆者はサポート中のバージョンへの更新が重要だと解説する。コードの機械的な書き換えにRectorを使い、残る修正にAIを活用する進め方を紹介している。",
-          "basis": "本文",
-          "sourceUrl": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561"
         }
       ]
     }
