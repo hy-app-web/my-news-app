@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-13T04:41:44+00:00",
+  "updatedAt": "2026-12-13T10:20:27+00:00",
   "articles": [
+    {
+      "id": "e8c316d76bc0999d222c",
+      "title": "東京ビッグサイトのイベントで男性が刃物で自傷 警視庁が現行犯逮捕：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDF255GVDFOXIE008M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-13T07:15:08+00:00",
+      "topics": [
+        "バズ",
+        "イベント",
+        "東京"
+      ]
+    },
+    {
+      "id": "636a0c75f43bb1d4e7d6",
+      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生 犯人は確保されたが、サークル参加者も含めて再入場となる事態に",
+      "url": "https://togetter.com/li/2782677",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-13T06:58:34+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "f362c309a3f5ca0caf57",
+      "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
+      "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
+      "source": "note.com",
+      "publishedAt": "2026-12-13T06:29:27+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "cceacd34893ec2ca2b4d",
+      "title": "辺野古転覆事故で同志社国際高、一転して「報告書開示しない」…武石さん両親「隠さなければならないことがあるのか」",
+      "url": "https://www.yomiuri.co.jp/national/incident/20261213-GYT1T00080/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-13T02:55:46+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "c88e2acf251b992439c3",
+      "title": "https://xenospectrum.com/openai-riemann-abc-lean-proofs/",
+      "url": "https://xenospectrum.com/openai-riemann-abc-lean-proofs/",
+      "source": "xenospectrum.com",
+      "publishedAt": "2026-12-13T02:46:16+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0f6e301a9161b3ef6b7d",
+      "title": "2026年本屋大賞受賞作、発売前から「本屋大賞を取ります！」と宣言していた出版社がマーケティング戦略の舞台裏を語り「なんだか冷める」→作家や書店員からも賛否の声",
+      "url": "https://togetter.com/li/2782553",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-13T02:40:16+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
     {
       "id": "c35b93c1c1aae40c1384",
       "title": "「グローバリズムの時代は終わった」、バンス氏が宣言 G20サミット前の講演で",
@@ -20,6 +87,16 @@
       "publishedAt": "2026-12-13T01:57:36+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "6ad7301d788dbf727efa",
+      "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
+      "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
+      "source": "blog.craftz.dog",
+      "publishedAt": "2026-12-13T01:28:06+00:00",
+      "topics": [
+        "AI"
       ]
     },
     {
@@ -58,6 +135,16 @@
       ]
     },
     {
+      "id": "d31f42a811e5f04c0c57",
+      "title": "AIがAIを改良する「再帰的自己改善」に現実味 Anthropic、次期モデルの学習延期",
+      "url": "https://japan.cnet.com/article/35256267/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-12T23:04:49+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
       "id": "703b91dd31e7095ab8b6",
       "title": "認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog",
       "url": "https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry",
@@ -85,6 +172,16 @@
       "publishedAt": "2026-12-12T21:13:49+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "4f3417175be3e317c7a2",
+      "title": "セブン、コンビニ初の在留外国人向け食品 ベトナムなど100万人照準 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC075NZ0X01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-12T17:18:51+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -131,6 +228,28 @@
       ]
     },
     {
+      "id": "af13aab4972e9a09de3b",
+      "title": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
+      "url": "https://note.com/renovia/n/nee1cfee53f07",
+      "source": "note.com",
+      "publishedAt": "2026-12-12T12:56:41+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "93430833c485107b5b03",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "source": "buttondown.com",
+      "publishedAt": "2026-12-12T10:18:09+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
       "id": "8a1b58e6a7d5def18a46",
       "title": "永守重信氏らに4400億円請求 オアシスがニデック旧経営陣を提訴 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOCD034CA0T01C26A2000000/",
@@ -139,6 +258,27 @@
       "topics": [
         "ビジネス",
         "経済"
+      ]
+    },
+    {
+      "id": "71e0674aa5b52562d647",
+      "title": "トマ・ピケティ「国連で静かに進んでいる”ある交渉”が、世界を一変させるかもしれない」（クーリエ・ジャポン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/f02693156e6db62b9bb5c2480502ac4ab4f167a1",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-12T09:02:37+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "fb182d07e165331a668b",
+      "title": "大阪のマンション地下にデータセンターができ、水道水が40℃に…酒屋では「コルクが勝手に抜けて商売にならない」→なぜそんな場所に？ 写真や資料から事情が見えてきた",
+      "url": "https://togetter.com/li/2782226",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-12T08:54:26+00:00",
+      "topics": [
+        "AI"
       ]
     },
     {
@@ -159,6 +299,16 @@
       "publishedAt": "2026-12-12T07:51:02+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "0a028b53660c7072e343",
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "source": "developers.cloudflare.com",
+      "publishedAt": "2026-12-12T06:56:35+00:00",
+      "topics": [
+        "AI"
       ]
     },
     {
@@ -538,6 +688,16 @@
       ]
     },
     {
+      "id": "b5de6089b454d72b5a57",
+      "title": "60万部の『イン・ザ・メガチャーチ』 発売前から異例の「本屋大賞を取ります！」宣言",
+      "url": "https://bookplus.nikkei.com/atcl/column/082000561/120700008/",
+      "source": "bookplus.nikkei.com",
+      "publishedAt": "2026-12-11T05:19:27+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "8f694c546d2c825797ab",
       "title": "イラク国立博物館が一般公開再開、「ギルガメシュ叙事詩」の粘土板断片など展示",
       "url": "https://www.afpbb.com/articles/-/3666944",
@@ -627,6 +787,16 @@
       "publishedAt": "2026-12-11T03:03:12+00:00",
       "topics": [
         "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "7ae88aa4eff825cc99e9",
+      "title": "米国が急ぐ耐量子暗号(PQC)移行と次期マイナカードの課題【鈴木淳也のPay Attention】",
+      "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2163872.html",
+      "source": "www.watch.impress.co.jp",
+      "publishedAt": "2026-12-11T02:59:34+00:00",
+      "topics": [
         "テクノロジー"
       ]
     },
@@ -1246,6 +1416,16 @@
       ]
     },
     {
+      "id": "30864ced4bac614d0fd8",
+      "title": "｢食べログ投稿したら全員出禁｣都内の焼き鳥店に貼り紙…飲食業界で広がるグルメサイト不信の必然と残された選択肢",
+      "url": "https://toyokeizai.net/articles/-/967153",
+      "source": "toyokeizai.net",
+      "publishedAt": "2026-12-09T22:05:59+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "ad0a129b8b39dcd969ac",
       "title": "「流石に百人待ちクラスはスープ追いつきません」奈良県に山岡家がオープン 2時間半待った末「まずかった」という投稿に対して様々な意見相次ぐ",
       "url": "https://togetter.com/li/2780783",
@@ -1265,6 +1445,16 @@
       "publishedAt": "2026-12-09T18:46:27+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "382366237729d6d7de2b",
+      "title": "「女の子を傷物にして、警察に行こうか」メンズエステ店の客に因縁つけ“恐喝”男女4人逮捕 道仁会の資金源か｜KBCニュース",
+      "url": "https://kbc.co.jp/news/article.php?id=18657872&ymd=2026-12-08",
+      "source": "kbc.co.jp",
+      "publishedAt": "2026-12-09T17:13:41+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -1445,6 +1635,16 @@
       ]
     },
     {
+      "id": "3d7df953d1b0114bdbdd",
+      "title": "BYDラッコ、目標｢受注1万台｣困難 販売網など4つの課題 - 日経モビリティ",
+      "url": "https://www.nikkei.com/prime/mobility/article/DGXZQOUC304X20Q6A131C2000000",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-09T03:44:58+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "8aa2fe6d8b917febb1d5",
       "title": "デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話 - freee Developers Hub",
       "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
@@ -1589,6 +1789,16 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "36789045dc482fee8795",
+      "title": "6年前の家庭用GPU1枚で3.26億パラメータの対話AI「Lyra-326M」をセルビアの14歳が自作。約180時間かけてゼロから学習（生成AIクローズアップ） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/09/5939.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-12-09T00:02:00+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -17193,6 +17403,7 @@
     "48765101010",
     "48930906906",
     "48961866161",
-    "49067874775"
+    "49067874775",
+    "49097643126"
   ]
 }
