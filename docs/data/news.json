@@ -1,6 +1,146 @@
 {
-  "updatedAt": "2026-12-12T10:12:44+00:00",
+  "updatedAt": "2026-12-13T04:41:44+00:00",
   "articles": [
+    {
+      "id": "c35b93c1c1aae40c1384",
+      "title": "「グローバリズムの時代は終わった」、バンス氏が宣言 G20サミット前の講演で",
+      "url": "https://www.cnn.co.jp/usa/35256273.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-13T02:24:15+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "246466a998d34f69094c",
+      "title": "墓じまいで「住職が400万要求」 件数が最高更新の裏でトラブルも：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDC26H1VDCULLI005M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-13T01:57:36+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "97eff384bf3f7ee9b73f",
+      "title": "ハラミちゃんの青森公演でチケットに書かれたS列が会場に存在せず、席がない人は全員一曲も聴けずに退場→その後イベント会社とハラミちゃんが謝罪、振替公演を行うことに",
+      "url": "https://togetter.com/li/2782536",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-12T23:54:22+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "38e62962eb90e8c71535",
+      "title": "米テック囲うアイルランド、税収10年で2倍 対日黒字も膨らむ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGR02CZP0S5A400C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-12T23:53:24+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1755550beb48d898a8ec",
+      "title": "ウクライナ製ドローンで進む「脱中国」 依存に潜む二つのリスク：朝日新聞",
+      "url": "https://digital.asahi.com/articles/ASVDC03W2VDCUTFK007M.html?iref=comtop_7_01",
+      "source": "digital.asahi.com",
+      "publishedAt": "2026-12-12T23:45:39+00:00",
+      "topics": [
+        "テクノロジー",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "703b91dd31e7095ab8b6",
+      "title": "認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry",
+      "source": "engineers.ntt.com",
+      "publishedAt": "2026-12-12T23:04:26+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7c302175375b628125a4",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-12T23:01:59+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "009b330ab75434399288",
+      "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新 暗号解読利用を禁止に",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-12T21:13:49+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5ec5925faa841fbfde3c",
+      "title": "いま、国連で世界を一変させる可能性がある「静かな革命」が起きている | トマ・ピケティ「新しい“眼”で世界を見よう」",
+      "url": "https://courrier.jp/columns/468278/",
+      "source": "courrier.jp",
+      "publishedAt": "2026-12-12T16:25:57+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "d176fbee773503e91173",
+      "title": "生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDD0DJ1VDDUHBI02RM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-12T15:19:54+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "463dc3ef9eba60626c11",
+      "title": "電気工事士に逃げたエンジニアの末路",
+      "url": "https://anond.hatelabo.jp/20261212230235",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-12T14:10:03+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "9aeeb643ef88f820fb99",
+      "title": "【悲報】歴代再生数1位がINMU KING解説になりました",
+      "url": "https://www.youtube.com/watch?v=VxkUKHoAsIc",
+      "source": "www.youtube.com",
+      "publishedAt": "2026-12-12T13:16:46+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "8a1b58e6a7d5def18a46",
+      "title": "永守重信氏らに4400億円請求 オアシスがニデック旧経営陣を提訴 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCD034CA0T01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-12T09:55:50+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
     {
       "id": "f04868ac586d171b8fda",
       "title": "セルビアで大規模爆発、爆薬メーカーがある町 「非常に多くの負傷者」",
@@ -29,6 +169,16 @@
       "publishedAt": "2026-12-12T06:49:45+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "b8a7f8b8f6fac154ec67",
+      "title": "自家製麺 SHIN(新)@反町 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35372092/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-12T06:48:12+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -118,6 +268,16 @@
       ]
     },
     {
+      "id": "be25bd28d39641ad6a3c",
+      "title": "【赤坂】やきとん大吉 赤坂見附店｜大人の街で楽しむ本格焼きとんとホッピー酒場",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5098.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-12-11T21:41:35+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "46de3b613ccff968a579",
       "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
       "url": "https://japan.cnet.com/article/35256246/",
@@ -149,6 +309,16 @@
       "publishedAt": "2026-12-11T19:16:27+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "40e32b02238a97d3e47b",
+      "title": "福岡移住はやめておけ。東京から移住して4年、私が失ったもの。｜KORO@東京→福岡",
+      "url": "https://note.com/leal_hornet6034/n/n933a71de7d0b",
+      "source": "note.com",
+      "publishedAt": "2026-12-11T14:46:40+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -245,6 +415,16 @@
       ]
     },
     {
+      "id": "de23c16e13535b90fc9c",
+      "title": "小池都知事「違和感抱かない日本人いない」 馬喰町事件に関連し発言：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDC2GT8VDCOXIE032M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-11T10:45:55+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
       "id": "97f15c6c85d3f09d6416",
       "title": "小池都知事、会見途中で退席 馬喰町駅事件巡る発言への質問受け | 毎日新聞",
       "url": "https://mainichi.jp/articles/20261211/k00/00m/310/271000c",
@@ -313,6 +493,16 @@
       "publishedAt": "2026-12-11T07:50:25+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "629a697efb79212d46c2",
+      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知",
+      "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+      "source": "hatena-announce.hatenastaff.com",
+      "publishedAt": "2026-12-11T07:37:23+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -585,6 +775,16 @@
       ]
     },
     {
+      "id": "1a1029b73a8d63e73514",
+      "title": "Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "source": "www.ipa.go.jp",
+      "publishedAt": "2026-12-10T13:35:57+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "69c548e08e160f900378",
       "title": "いや、ファミリーマートのセルフレジは難しくね？ - たい焼き親子は空飛ぶ夢をみる",
       "url": "https://www.taiyaki-oyako.com/entry/familymart-register",
@@ -736,6 +936,16 @@
       "publishedAt": "2026-12-10T06:57:20+00:00",
       "topics": [
         "イベント"
+      ]
+    },
+    {
+      "id": "1f2b7e8cd951b83fa4bf",
+      "title": "一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）",
+      "url": "https://www.cygames.co.jp/news/id-25214/",
+      "source": "www.cygames.co.jp",
+      "publishedAt": "2026-12-10T06:26:25+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -16982,6 +17192,7 @@
     "48714069211",
     "48765101010",
     "48930906906",
-    "48961866161"
+    "48961866161",
+    "49067874775"
   ]
 }
