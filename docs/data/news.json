@@ -1,6 +1,163 @@
 {
-  "updatedAt": "2026-12-13T10:20:27+00:00",
+  "updatedAt": "2026-12-14T04:43:17+00:00",
   "articles": [
+    {
+      "id": "abfa3ccf4a68a3e3393a",
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-14T03:01:59+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "d535246d44698d0b20e5",
+      "title": "小池都知事が憤るのも無理はない…都民の税金1.6兆円を巻き上げ｢借金返済｣に回す総務省のタカリ構造",
+      "url": "https://president.jp/articles/-/124321",
+      "source": "president.jp",
+      "publishedAt": "2026-12-14T02:23:44+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "6f4b98c7540ee73ddf83",
+      "title": "マクドナルドのチキンマックナゲット15ピース490円のやつ、マジでなんやねんこれ、広島がマックに何をしたって言うねん「岩国こそ何したんだよ」",
+      "url": "https://togetter.com/li/2783260",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T01:02:54+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "c82269befdcaebc43d4b",
+      "title": "AWS Greenlight でどう変わる？ 業務マニュアルから AI エージェントのルールを作る - Taste of Tech Topics",
+      "url": "https://acro-engineer.hatenablog.com/entry/2026/12/14/070000",
+      "source": "acro-engineer.hatenablog.com",
+      "publishedAt": "2026-12-14T00:39:17+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c1a69760b427e74f68d8",
+      "title": "AI時代の開発生産性ダッシュボードを作ってみた - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
+      "source": "kaminashi-developer.hatenablog.jp",
+      "publishedAt": "2026-12-14T00:20:38+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "88e0bc128298ce5ef9a7",
+      "title": "SHIFTが「年収600万円以下」の採用をやめたワケ 年収に「300万円上乗せ」して採用したい人材は",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news015.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-13T23:42:54+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e1cfd72b731e6999bf19",
+      "title": "多重下請けはもう必要ない 人月商売をやめたSHIFT、AI駆動開発で「プログラマー不要」と言い切る理由",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news014.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-13T23:42:09+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ccdd9cf463d889717f2c",
+      "title": "マイクロン、メモリー価格にピーク論 中国台頭でもたげる3年前の悪夢 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN0505Q0V01C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-13T22:51:48+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "186da1213b25e55d9d84",
+      "title": "【FGO】人気爆発“ダイナマイト利休”開発秘話。第3再臨にはさらに薄着の設定画もあるが“大人の事情”で公開されず。正式名称に色素氏も開発陣も困惑 | ゲーム・エンタメ最新情報のファミ通.com",
+      "url": "https://www.famitsu.com/article/202612/97243",
+      "source": "www.famitsu.com",
+      "publishedAt": "2026-12-13T19:31:54+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "fa096bf33c961916a149",
+      "title": "近年何かと「つまらない」と厳しい意見が集まる『ONE PIECE』だが、ある感想が褒めているようで皮肉にも聞こえて、複雑な意見が続々と集まる",
+      "url": "https://togetter.com/li/2783099",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-13T15:54:06+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "c501068b84d1d9d16464",
+      "title": "“消せない広告”苦情が急増 背景にネット広告の収益構造 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-13T15:11:18+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0454bd3d3170a5a42fa7",
+      "title": "夜行列車の切符片手に手汗が止まらない→もしかしてこのサンライズってもう発車してますか？「やっちゃいましたね」",
+      "url": "https://togetter.com/li/2782999",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-13T14:01:11+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "b86e3498a40f76a019d7",
+      "title": "「暮らしを後回し」高市政権に抗議の集会 新宿・歩行者天国 5年66兆円超える防衛費方針の見直し求める：東京新聞デジタル",
+      "url": "https://www.tokyo-np.co.jp/article/534663",
+      "source": "www.tokyo-np.co.jp",
+      "publishedAt": "2026-12-13T11:04:01+00:00",
+      "topics": [
+        "経済",
+        "東京"
+      ]
+    },
+    {
+      "id": "dbcd28da54842df19fc5",
+      "title": "なんか、『ついに出たか…』という感じのパッケージ「コスト安いからね…」「ずっと疑問なんだけどなんで食品会社はAI食品画像の嫌悪感に気づけないの」",
+      "url": "https://togetter.com/li/2782845",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-13T10:48:36+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "7188bd94f72e6322b8d7",
+      "title": "イーロン・マスク氏ら米テック右派に吹く逆風 技術万能主義に潜む危うさ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQODK2922U0Z21C26A1000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-13T08:51:15+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
     {
       "id": "e8c316d76bc0999d222c",
       "title": "東京ビッグサイトのイベントで男性が刃物で自傷 警視庁が現行犯逮捕：朝日新聞",
@@ -33,6 +190,26 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "b7d9d4b62b0b8b31341d",
+      "title": "青に輝く「光のトンネル」 新函館北斗駅で出迎え 2月末まで | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261213/k00/00m/310/044000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-13T05:36:19+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "aa5507c091e861fa2f85",
+      "title": "「551は普通の豚まん」という声に「普通でも騙されててもええから、普段食ってるその豚まんを教えてくれ」→切実な訴えにおすすめの肉まん集まる",
+      "url": "https://togetter.com/li/2782594",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-13T03:10:09+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -172,6 +349,16 @@
       "publishedAt": "2026-12-12T21:13:49+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "0026da47046a9dcfcb4a",
+      "title": "『【おうちおやつ】ホットケーキミックス200g使い切り！簡単サクふわドーナッツ２種類』",
+      "url": "https://ameblo.jp/miyurebaba/entry-12987147222.html",
+      "source": "ameblo.jp",
+      "publishedAt": "2026-12-12T20:28:16+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -570,6 +757,16 @@
       "url": "https://www.asahi.com/articles/ASVDC2GT8VDCOXIE032M.html",
       "source": "www.asahi.com",
       "publishedAt": "2026-12-11T10:45:55+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "1103c7dd54b0e9dbf636",
+      "title": "多摩モノレール延伸区間の駅舎デザイン決定 東大和～武蔵村山～瑞穂町",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164196.html",
+      "source": "www.watch.impress.co.jp",
+      "publishedAt": "2026-12-11T10:45:09+00:00",
       "topics": [
         "東京"
       ]
@@ -2491,6 +2688,16 @@
       "publishedAt": "2026-12-07T02:43:03+00:00",
       "topics": [
         "東京"
+      ]
+    },
+    {
+      "id": "32a50210bebb1f18217f",
+      "title": "なぜ光る？奥深すぎる蓄光の秘密を聞いてきた",
+      "url": "https://dailyportalz.jp/kiji/phosphorescent-pigments",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-07T02:26:05+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -17404,6 +17611,7 @@
     "48930906906",
     "48961866161",
     "49067874775",
-    "49097643126"
+    "49097643126",
+    "49214249643"
   ]
 }
