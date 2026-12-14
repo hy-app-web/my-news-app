@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-14T04:43:17+00:00",
+  "updatedAt": "2026-12-14T10:47:39+00:00",
   "articles": [
+    {
+      "id": "f661886f60be30d747ca",
+      "title": "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO - BBCニュース",
+      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo",
+      "source": "www.bbc.com",
+      "publishedAt": "2026-12-14T08:39:43+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d6f47bf8173c5ecfab6b",
+      "title": "【情報募集】今日、アプリ側から繋がらない症状出てる？経路の切り分けを集めたい - VM・ツール技術板",
+      "url": "https://25ch.jp/thread/6163",
+      "source": "25ch.jp",
+      "publishedAt": "2026-12-14T07:35:36+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "331a52cd38a32f368ef7",
+      "title": "14人で29,800円、小鉢や単品まで……2024年にロケットニュース編集部が松屋を貸し切って開催した忘年会に「割とよくね？」とポジティブな反応が続々と寄せられる",
+      "url": "https://togetter.com/li/2783470",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T07:15:49+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "f815da43376e36bf21a3",
+      "title": "ラジオ局アナウンサー「AIに推しの曲のリクエストを全国の放送局に送らせる方法…みたいなnoteを見つけた、だから同じ文言で同じ曲へのリクエストが大量に届いていたのか」",
+      "url": "https://togetter.com/li/2783462",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T07:03:16+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d2b89dd47fba2441b62b",
+      "title": "【速報中】消費税減税関連法 参議院本会議で可決・成立 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-14T05:26:19+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "fb9aecff8e8b712a83f1",
+      "title": "ドミノ・ピザである商品を注文しようとしたら「調査目的のため注文できません。がっかりさせてすみません」→ブチギレた投稿者「おとり広告では？」と消費者庁に問い合わせる",
+      "url": "https://togetter.com/li/2783421",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T05:07:44+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "311a1e41c10112bbb92c",
+      "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能",
+      "url": "https://gigazine.net/news/20261214-ace-music-v1-flash/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-14T03:39:13+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bdee71b3952074c22c25",
+      "title": "「スマートカメラで撮った映像は当社が利用可能」極端すぎる利用規約、批判を受け撤回【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2164427.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-14T03:05:47+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
     {
       "id": "abfa3ccf4a68a3e3393a",
       "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
@@ -20,6 +104,28 @@
       "topics": [
         "バズ",
         "東京"
+      ]
+    },
+    {
+      "id": "0283f6091f1897db4164",
+      "title": "露のウクライナ侵攻から学ぶ 危うい「中国を理解したつもり」 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261211/k00/00m/030/082000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-14T01:49:59+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "e122cd44ec95ad44920e",
+      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる 世界中から衝撃の作例が続々",
+      "url": "https://ascii.jp/elem/000/004/460/4460479/",
+      "source": "ascii.jp",
+      "publishedAt": "2026-12-14T01:45:38+00:00",
+      "topics": [
+        "AI",
+        "バズ"
       ]
     },
     {
@@ -95,6 +201,17 @@
       ]
     },
     {
+      "id": "34afd3a49343a6fd09b0",
+      "title": "本屋大賞騒動、出版社が致命的に失ったもの。 −ラーメンハゲは客の前で「情報を食ってる」とは絶対に言わない−｜二郎-O@エンタメ編集者",
+      "url": "https://note.com/yamako_k/n/n711b40c1c698",
+      "source": "note.com",
+      "publishedAt": "2026-12-13T18:42:02+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
       "id": "fa096bf33c961916a149",
       "title": "近年何かと「つまらない」と厳しい意見が集まる『ONE PIECE』だが、ある感想が褒めているようで皮肉にも聞こえて、複雑な意見が続々と集まる",
       "url": "https://togetter.com/li/2783099",
@@ -145,6 +262,16 @@
       "publishedAt": "2026-12-13T10:48:36+00:00",
       "topics": [
         "AI",
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "05c02aa58351694dd468",
+      "title": "サトシのビットコインは「凍結した方が良い」--ビットフライヤー加納代表",
+      "url": "https://japan.cnet.com/article/35256278/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-13T10:07:24+00:00",
+      "topics": [
         "ビジネス"
       ]
     },
@@ -203,6 +330,26 @@
       ]
     },
     {
+      "id": "4aa43ea974168a392af6",
+      "title": "アーダーン元首相も“海外脱出” 「理想の国」ニュージーランドの現実 | TBS CROSS DIG with Bloomberg",
+      "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3139246",
+      "source": "newsdig.tbs.co.jp",
+      "publishedAt": "2026-12-13T04:35:56+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "04c144ce8a79ff72a144",
+      "title": "インスタストーリーで『お席空いてます！来て〜！』と見かけたので行ってみたお店、「一人なんですが…」と聞いたら、空いてるが席あったのに「満席です」と言われてしまった",
+      "url": "https://togetter.com/li/2782595",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-13T03:10:30+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "aa5507c091e861fa2f85",
       "title": "「551は普通の豚まん」という声に「普通でも騙されててもええから、普段食ってるその豚まんを教えてくれ」→切実な訴えにおすすめの肉まん集まる",
       "url": "https://togetter.com/li/2782594",
@@ -210,6 +357,16 @@
       "publishedAt": "2026-12-13T03:10:09+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "84d60395d7e2a95d638f",
+      "title": "売り上げ激減の青春１８きっぷ、読者は「元の制度に戻して」大半…ＪＲ側「新しい旅のスタイルで利用を」",
+      "url": "https://www.yomiuri.co.jp/local/kansai/feature/crosstalk/20261212-GYTAT00021/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-13T03:08:15+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -274,6 +431,16 @@
       "publishedAt": "2026-12-13T01:28:06+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "0790ccfa1325f3b9f498",
+      "title": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ",
+      "url": "https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/",
+      "source": "www.secomtrust.net",
+      "publishedAt": "2026-12-13T01:12:29+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -605,6 +772,16 @@
       ]
     },
     {
+      "id": "30f4400dc75a72cec216",
+      "title": "４７年ぶり「逆転可決」か、「消費税減税法案」きょうの参院本会議で与党が成立目指す",
+      "url": "https://www.yomiuri.co.jp/politics/20261212-GYT1T00008/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-11T22:31:27+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "be25bd28d39641ad6a3c",
       "title": "【赤坂】やきとん大吉 赤坂見附店｜大人の街で楽しむ本格焼きとんとホッピー酒場",
       "url": "https://waraibuta2.blog.fc2.com/blog-entry-5098.html",
@@ -644,6 +821,16 @@
       "url": "https://yk841.livedoor.blog/archives/98018463.html",
       "source": "yk841.livedoor.blog",
       "publishedAt": "2026-12-11T19:16:27+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "7b7acabff80ac09df00d",
+      "title": "パリのメイドと料理人 - 森永ミキ / パリのメイドと料理人 | コミックバンチKai",
+      "url": "https://kuragebunch.com/episode/12207421984638542619",
+      "source": "kuragebunch.com",
+      "publishedAt": "2026-12-11T15:57:35+00:00",
       "topics": [
         "グルメ"
       ]
@@ -697,6 +884,16 @@
       "publishedAt": "2026-12-11T12:28:04+00:00",
       "topics": [
         "東京"
+      ]
+    },
+    {
+      "id": "c70530702bcea1f795cf",
+      "title": "カプコンに「逆転裁判にハマりすぎて株を買いました、新作をお待ちしてます」と送ったことがあるが、ついに新作が出るのでお礼をしなければならない",
+      "url": "https://togetter.com/li/2781751",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-11T12:06:36+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -1001,6 +1198,16 @@
       "id": "7e47d275915a6ac7131b",
       "title": "ウェスティンホテル東京の「クリスマスビュッフェ」が1人参戦でも最高だった / もはやクリスマスを巻いて明日行った方がいいレベル",
       "url": "https://rocketnews24.com/2026/12/11/https-rocketnews24-com-wp-admin-post-phppost2877218actionedit/",
+      "source": "rocketnews24.com",
+      "publishedAt": "2026-12-11T02:57:13+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "4fcead96ae6c9347fd11",
+      "title": "ウェスティンホテル東京の「クリスマスビュッフェ」が1人参戦でも最高だった / もはやクリスマスを巻いて明日行った方がいいレベル",
+      "url": "https://rocketnews24.com/2026/12/11/287721/",
       "source": "rocketnews24.com",
       "publishedAt": "2026-12-11T02:57:13+00:00",
       "topics": [
@@ -17612,6 +17819,7 @@
     "48961866161",
     "49067874775",
     "49097643126",
-    "49214249643"
+    "49214249643",
+    "49268625678"
   ]
 }
