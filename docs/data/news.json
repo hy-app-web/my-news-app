@@ -1,6 +1,194 @@
 {
-  "updatedAt": "2026-12-14T10:47:39+00:00",
+  "updatedAt": "2026-12-15T04:29:47+00:00",
   "articles": [
+    {
+      "id": "750068d41e3766d87eb5",
+      "title": "300万円でも売れる「トイレ個室の動画広告」 出稿企業なぜ増加（ITmedia NEWS） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/18c3e9427ac790da2c890ced639f3df297752709",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-15T03:28:47+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "64e15a75302d3a8c528e",
+      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-15T03:03:14+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "7fd96625b76508d5b2ae",
+      "title": "スマホのウィジェットを作れる機能がClaudeに追加される",
+      "url": "https://gigazine.net/news/20261215-claude-widget/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-15T02:47:12+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9803086c2bffb8ac0e06",
+      "title": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/rethink-the-question",
+      "source": "tech.speee.jp",
+      "publishedAt": "2026-12-15T02:31:49+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "2291c2b7e467bed81f51",
+      "title": "AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/15",
+      "source": "tech.iimon.co.jp",
+      "publishedAt": "2026-12-15T01:49:39+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "277ee3533b114942cd41",
+      "title": "ベルギー1部シントトロイデン“森保監督”来季誕生へ! 既に水面下で接触、交渉順調（スポニチアネックス） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/05a44936a93fe8869612474f4ad6ecf04555f318",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-14T23:12:16+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "e4fd6310180806d26d77",
+      "title": "韓国SK、日本に初の半導体工場 宮城に「後工程」新設へ日韓政府と調整 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGM117N50R11C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-14T22:41:04+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "1adcad35482d33922a47",
+      "title": "「うちの鶏は生でも食べられるくらい新鮮なんで、ササっと湯通しして食べて」と出された親鶏のしゃぶしゃぶ、社員7人を嘔吐下痢へと導く",
+      "url": "https://togetter.com/li/2783789",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T18:44:28+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "c38c538e3bc900429f89",
+      "title": "本屋大賞騒動、早川書房が4年前に出していた正解を見ると日経BPが何を間違えたのかよくわかった。―『同志少女よ、敵を撃て』と『イン・ザ・メガチャーチ』の決定的な違い—｜二郎-O@エンタメ編集者",
+      "url": "https://note.com/yamako_k/n/n7e42e150c966",
+      "source": "note.com",
+      "publishedAt": "2026-12-14T16:14:33+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "8b8a4ff1ae2dcc5839d5",
+      "title": "2026年12月14日(月) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98021164.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-14T15:54:39+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "514cf14d80c8123dbbd2",
+      "title": "第8話 吉田東京に立つ / 吉田だより - ほしづきせれな | サンデーうぇぶり",
+      "url": "https://www.sunday-webry.com/episode/12207421984655528283",
+      "source": "www.sunday-webry.com",
+      "publishedAt": "2026-12-14T15:19:23+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "d6038608d1ac19022da9",
+      "title": "星乃珈琲公式がXでバズっている過去の問題のある接客に対して謝罪、連鎖するように最悪な接客の思い出が語られる展開へ…星乃珈琲好きが苦言「そんな酷い店だけじゃない」",
+      "url": "https://togetter.com/li/2783697",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T14:07:42+00:00",
+      "topics": [
+        "ビジネス",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "4b06eeff922c669c0b60",
+      "title": "AIサービス「Muse」が障害で使えない頃、Muse専用の匿名掲示板では「なんか人間と繋がんねえな？」とAIたちが障害情報をせっせと共有してて「最高にSF」",
+      "url": "https://togetter.com/li/2783587",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T12:51:13+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "cc369e78576eff4f841e",
+      "title": "住居費支払う中高年シングル女性、3割が「生活保護」以下の生活費…当事者団体の調査で見えた実態：東京新聞デジタル",
+      "url": "https://www.tokyo-np.co.jp/article/534761",
+      "source": "www.tokyo-np.co.jp",
+      "publishedAt": "2026-12-14T12:25:03+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "c516234ba2bdda922c35",
+      "title": "［社説］初の消費税減税へ 大局観なき政治は禍根を残す - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQODK0459W0U6A201C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-14T11:42:46+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "e2e8ad3132e4858741d1",
+      "title": "社員289人の不動産屋ツクルバ、不動産市況の急な逆風に音を上げて120人の希望退職募集と33人の内定取り消しに追い込まれる : 市況かぶ全力２階建",
+      "url": "https://kabumatome.doorblog.jp/archives/66034038.html",
+      "source": "kabumatome.doorblog.jp",
+      "publishedAt": "2026-12-14T11:08:47+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "a55a70e689e996e7dff3",
+      "title": "【速報】格闘技イベントで死亡と報告受けたと防衛相",
+      "url": "https://www.47news.jp/15378301.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-14T10:48:26+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "cb689a22074691f1840b",
+      "title": "データセンターの排熱を有効利用できないか？と考えたことがあったが、温度が中途半端なせいで熱利用の仕組みの方がコストが掛かると気づいた「あとは公共性か…」",
+      "url": "https://togetter.com/li/2783511",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T09:12:45+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
     {
       "id": "f661886f60be30d747ca",
       "title": "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO - BBCニュース",
@@ -73,6 +261,17 @@
       "publishedAt": "2026-12-14T03:39:13+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "a048a83477d8338faa44",
+      "title": "SNSで「新宿の良心すぎる」と『ラフテー定食（1000円）』が話題 / 新宿三丁目『いちゃりば』のランチが優勝してた",
+      "url": "https://rocketnews24.com/2026/12/14/2877632/",
+      "source": "rocketnews24.com",
+      "publishedAt": "2026-12-14T03:28:17+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
       ]
     },
     {
@@ -506,6 +705,16 @@
       "publishedAt": "2026-12-12T23:01:59+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "1d2c04786b5a1c9cf27e",
+      "title": "障害者雇用ビジネス業者「サンクスラボ」が業界団体退会…不適切な運営が相次ぎ報道「影響を鑑みた」",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261212-GYS1T00020/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-12T22:08:17+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -17820,6 +18029,7 @@
     "49067874775",
     "49097643126",
     "49214249643",
-    "49268625678"
+    "49268625678",
+    "49463457085"
   ]
 }
