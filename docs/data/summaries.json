@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-15-18",
+      "generatedAt": "2026-12-15T08:56:58.442Z",
+      "scheduledFor": "2026-12-15T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 16,
+      "items": [
+        {
+          "id": "64e15a75302d3a8c528e",
+          "summary": "米大学の研究者は教職員約1万1千人に模擬フィッシングメールを送り、夏時間移行前後の反応を比較した。移行後のリンククリック率は17.76％で移行前の15.66％を上回り、先行研究では移行後の睡眠が約40分短くなるとされる。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/"
+        },
+        {
+          "id": "c38c538e3bc900429f89",
+          "summary": "編集者の筆者が、本屋大賞を受賞した2作品について、それぞれの出版社の販売戦略を紹介した記事を比較した。営業施策には共通点がある一方、作品を読者に届ける話と受賞目標の達成を語る話では受ける印象が異なると論じている。",
+          "basis": "本文",
+          "sourceUrl": "https://note.com/yamako_k/n/n7e42e150c966"
+        },
+        {
+          "id": "e2e8ad3132e4858741d1",
+          "summary": "不動産会社ツクルバについて、約120人の希望退職募集と、新卒内定者33人への労働契約の合意解約の協議申し入れが紹介された。記事は同社が補償金と就職支援を提示する予定だと伝え、関連する反応をまとめている。",
+          "basis": "本文",
+          "sourceUrl": "https://kabumatome.doorblog.jp/archives/66034038.html"
+        },
+        {
+          "id": "d6f47bf8173c5ecfab6b",
+          "summary": "AIサービスの利用者らが、アプリから応答が返らないなどの症状について掲示板で情報を交換した。投稿者は発生時刻や別経路での動作を尋ね、参加者がそれぞれの観測を共有しているが、公式発表は確認されていないと記している。",
+          "basis": "本文",
+          "sourceUrl": "https://25ch.jp/thread/6163"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-14-18",
       "generatedAt": "2026-12-14T08:59:09.596Z",
       "scheduledFor": "2026-12-14T18:00:00+09:00",
@@ -397,39 +430,6 @@
           "summary": "Valveは、2027年2月に予定していたSteam Nextフェスの開催中止を発表した。ゲームや体験版の増加で審査に遅れが生じており、提出手順や作品の見つけやすさを改善する時間を確保するためだという。",
           "basis": "本文",
           "sourceUrl": "https://automaton-media.com/articles/newsjp/20261201-481806/"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-01-18",
-      "generatedAt": "2026-12-01T09:02:20.404Z",
-      "scheduledFor": "2026-12-01T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 16,
-      "items": [
-        {
-          "id": "5b681bcf48088ed5e8c7",
-          "summary": "Qiitaの記事は、AIがサイバー攻撃と防御の双方に使われる現状を、開発元や各国機関の報告をもとに整理した。AIの振る舞いを考える際には、誰がどの規則の下で何をさせるかを見る必要があると述べている。",
-          "basis": "本文",
-          "sourceUrl": "https://qiita.com/songchong/items/60ed7d9056db1c433556"
-        },
-        {
-          "id": "8153478ecd5d8162456c",
-          "summary": "ケータイ Watchは、5G対応スマホでも音声通話には主に4GのVoLTEが使われてきた理由を解説した。5GのVoNRでは4Gへの切り替えが不要になり、通話中も5Gのデータ通信を使える一方、音質は大きく変わらないという。",
-          "basis": "本文",
-          "sourceUrl": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html"
-        },
-        {
-          "id": "e357670353a35ae75087",
-          "summary": "AIモデルの応答制限を取り除くツール「Heretic」について、開発者が開発の停止を発表し、リポジトリをアーカイブした。GIGAZINEによると、開発者は後継者を指定せず、関心のある貢献者に今後を委ねている。",
-          "basis": "本文",
-          "sourceUrl": "https://gigazine.net/news/20261130-heretic-end/"
-        },
-        {
-          "id": "50b6876a5348ee5f2fca",
-          "summary": "ノートアプリ「Obsidian」の公式コネクターを使うと、ChatGPTやClaudeなどのAIエージェントからノートの検索や編集が可能になる。アプリ本体にAIは組み込まれず、連携は利用者が選べる。",
-          "basis": "本文",
-          "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2160294.html"
         }
       ]
     }
