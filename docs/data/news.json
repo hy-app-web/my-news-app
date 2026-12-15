@@ -1,6 +1,93 @@
 {
-  "updatedAt": "2026-12-15T04:29:47+00:00",
+  "updatedAt": "2026-12-15T10:37:07+00:00",
   "articles": [
+    {
+      "id": "db13022458f34b9423d8",
+      "title": "『3COINS』新作ボードゲーム商品の発売中止に関するお詫びとお知らせ | 3COINS(スリーコインズ)のニュース | PAL CLOSET(パルクローゼット) - パルグループ公式ファッション通販サイト",
+      "url": "https://www.palcloset.jp/display/article/detail/?acd=2612153co_001",
+      "source": "www.palcloset.jp",
+      "publishedAt": "2026-12-15T09:53:37+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "69bc43d2c18c8eb3d038",
+      "title": "MetaがAI学習のため本を大量購入し破壊、極秘プロジェクトの実態が訴訟で明らかに",
+      "url": "https://japan.cnet.com/article/35256377/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-15T08:35:44+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0860d37a507d3d450ca8",
+      "title": "服飾雑貨等販売のブルーブルーエジャパン（株）（東京）が会社更生 | 東京商工リサーチ",
+      "url": "https://www.tsr-net.co.jp/news/tsr/detail/1203615_1521.html",
+      "source": "www.tsr-net.co.jp",
+      "publishedAt": "2026-12-15T07:45:56+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "8e0150f9b24dd58ba0cb",
+      "title": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
+      "url": "https://anond.hatelabo.jp/20261215161418",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-15T07:31:25+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0238a5cf400c7a6a6d3d",
+      "title": "主張/リニア開業未定/見通しない事業 中止の決断を | しんぶん赤旗｜日本共産党",
+      "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-15/2026121502_01_0.php",
+      "source": "www.jcp.or.jp",
+      "publishedAt": "2026-12-15T07:22:27+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "9105b0e40a1396c3f050",
+      "title": "【速報】ホンダ、防衛装備品納入の政府要請辞退",
+      "url": "https://www.47news.jp/15382098.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-15T05:46:10+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "270f990213c14db76e73",
+      "title": "チャームの出現でAIとデバイスの環境はどうかわるか？｜深津 貴之 (fladdict)",
+      "url": "https://note.com/fladdict/n/n5022f1fbfe3c",
+      "source": "note.com",
+      "publishedAt": "2026-12-15T05:19:45+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b16b14eaffda3321de71",
+      "title": "3COINS「スリコ」がボードゲームの盗用疑惑で炎上。ゲームは盗用されても泣き寝入りするしかないのか（ヨッピー） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/expert/articles/8271480dfd58bf72960382d4859eac975e41b8e4",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-15T05:04:15+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
     {
       "id": "750068d41e3766d87eb5",
       "title": "300万円でも売れる「トイレ個室の動画広告」 出稿企業なぜ増加（ITmedia NEWS） - Yahoo!ニュース",
@@ -12,6 +99,16 @@
       ]
     },
     {
+      "id": "4d028fb0db179616a694",
+      "title": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
+      "url": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-15T03:28:19+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
       "id": "64e15a75302d3a8c528e",
       "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
       "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
@@ -19,6 +116,17 @@
       "publishedAt": "2026-12-15T03:03:14+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "6800053fdfe1599d8829",
+      "title": "食後にヨドバシの家電階にある試飲でコーヒーをタダ飲み、普通に旨かったのでデロンギを衝動買い→スタバで400円出すよりも87,400円の出費がトータルで節約できるか議論に",
+      "url": "https://togetter.com/li/2783972",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-15T02:55:28+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
       ]
     },
     {
@@ -43,6 +151,16 @@
       ]
     },
     {
+      "id": "a200dad7405ac62fa91f",
+      "title": "GitLab、各ページにこっそり「AIエージェント向け隠し指示文」 自社CLIを“必須ツール”と記述 無効化もできず（生成AIクローズアップ） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/15/6017.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-12-15T02:04:22+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "2291c2b7e467bed81f51",
       "title": "AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG",
       "url": "https://tech.iimon.co.jp/entry/2026/12/15",
@@ -51,6 +169,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "4f51e819a7445431aed7",
+      "title": "【速報】当初報告、イベント内容は分からずと防衛相",
+      "url": "https://www.47news.jp/15380122.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-15T01:27:17+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -71,6 +199,16 @@
       "publishedAt": "2026-12-14T22:41:04+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "47a2420b89af2ac0cfd3",
+      "title": "（コンビニにて）「このクソ高いパン、誰が買うの？」シュトーレンを知らない人の素朴な疑問にシュトーレンに自信ニキ、ネキが集まる",
+      "url": "https://togetter.com/li/2783599",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-14T20:08:31+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -180,6 +318,16 @@
       ]
     },
     {
+      "id": "8eb09244b2b8c4c2ca1c",
+      "title": "食品消費税減税、値下がり4%分のみの見方 直前の値上げラッシュで - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA102W60Q6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-14T09:28:03+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "cb689a22074691f1840b",
       "title": "データセンターの排熱を有効利用できないか？と考えたことがあったが、温度が中途半端なせいで熱利用の仕組みの方がコストが掛かると気づいた「あとは公共性か…」",
       "url": "https://togetter.com/li/2783511",
@@ -197,6 +345,16 @@
       "publishedAt": "2026-12-14T08:39:43+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "3610bd6a38a119a1d7b7",
+      "title": "日産、新型「スカイライン」先行公開 6速MT×3.0リッターV6ツインターボFR設定で2027年春正式発表へ",
+      "url": "https://car.watch.impress.co.jp/docs/news/2164408.html",
+      "source": "car.watch.impress.co.jp",
+      "publishedAt": "2026-12-14T08:09:25+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -229,6 +387,16 @@
       "publishedAt": "2026-12-14T07:03:16+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "4dc669bf03f52e26aa6b",
+      "title": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解／Plus/Pro/Businessの利用枠は「GPT-6.2 Astra」の3倍に、APIの標準料金は据え置き",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2164385.html",
+      "source": "forest.watch.impress.co.jp",
+      "publishedAt": "2026-12-14T06:14:24+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -389,6 +557,16 @@
       ]
     },
     {
+      "id": "9dc424b991cef23f6263",
+      "title": "今日の料理 第201回 2026/11/25～11/28",
+      "url": "https://fairysbible.com/blog-entry-6731.html",
+      "source": "fairysbible.com",
+      "publishedAt": "2026-12-13T19:39:21+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "186da1213b25e55d9d84",
       "title": "【FGO】人気爆発“ダイナマイト利休”開発秘話。第3再臨にはさらに薄着の設定画もあるが“大人の事情”で公開されず。正式名称に色素氏も開発陣も困惑 | ゲーム・エンタメ最新情報のファミ通.com",
       "url": "https://www.famitsu.com/article/202612/97243",
@@ -454,6 +632,16 @@
       ]
     },
     {
+      "id": "6f06cb0c884182a36f42",
+      "title": "【沼袋】炭火串焼 無垢｜名店仕込みの期待膨らむ新店でホッピー♪",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5133.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-12-13T11:01:28+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "dbcd28da54842df19fc5",
       "title": "なんか、『ついに出たか…』という感じのパッケージ「コスト安いからね…」「ずっと疑問なんだけどなんで食品会社はAI食品画像の嫌悪感に気づけないの」",
       "url": "https://togetter.com/li/2782845",
@@ -482,6 +670,16 @@
       "publishedAt": "2026-12-13T08:51:15+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "05306ccfd25b85410ba3",
+      "title": "本日の COMITIA158 会場内で発生した事案について",
+      "url": "https://www.comitia.co.jp/pdf/158_notice_20261213.pdf",
+      "source": "www.comitia.co.jp",
+      "publishedAt": "2026-12-13T08:10:23+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -892,6 +1090,16 @@
       "publishedAt": "2026-12-12T06:48:12+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "9ccb44a6990db775535a",
+      "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
+      "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-12T05:46:58+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -18030,6 +18238,7 @@
     "49097643126",
     "49214249643",
     "49268625678",
-    "49463457085"
+    "49463457085",
+    "49520419766"
   ]
 }
