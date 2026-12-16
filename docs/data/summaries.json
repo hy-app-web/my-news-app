@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-16-18",
+      "generatedAt": "2026-12-16T09:04:14.618Z",
+      "scheduledFor": "2026-12-16T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 15,
+      "items": [
+        {
+          "id": "46771564a94182c30b94",
+          "summary": "筆者は、日本の労働生産性について考えた上で、AIを開発時間の短縮や費用削減だけに使うのではなく、新しい付加価値を生むためにも活用すべきだと主張する。提案時には顧客にどんな価値を提供できるかを語るよう呼びかけている。",
+          "basis": "本文",
+          "sourceUrl": "https://qiita.com/stella44/items/e477bcd2042477273b66"
+        },
+        {
+          "id": "6d0c6c975c7fb0eead0b",
+          "summary": "陸上自衛隊の3等陸尉が私的訓練後に死亡した事件で、陸自は訓練に関する報道後も、格闘を伴う民間イベントで死亡したと説明する内部文書を共有していた。文書には隊員から問い合わせがあった場合の回答方針が記されていた。",
+          "basis": "本文",
+          "sourceUrl": "https://kumanichi.com/articles/2068844"
+        },
+        {
+          "id": "db13022458f34b9423d8",
+          "summary": "3COINSを運営するパルは、12月19日に発売予定だった新作ボードゲーム全16種の販売中止を発表した。既存作品との類似性を指摘され、考案者やクリエイターへの配慮が不十分だったと判断し、企画開発の管理体制を強化するとしている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.palcloset.jp/display/article/detail/?acd=2612153co_001"
+        },
+        {
+          "id": "88cb1c767f188cfc8930",
+          "summary": "トレンドマイクロは、サーバーの脆弱性を悪用した攻撃で、パートナーポータルの氏名やメールアドレス、ログイン用パスワードなどが漏えいしたと発表した。対象のパスワードはリセットし、影響を受けた顧客へ個別に連絡している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+        },
+        {
+          "id": "0860d37a507d3d450ca8",
+          "summary": "雑貨店「ブルーブルーエ」などを運営するブルーブルーエジャパンが、東京地裁に会社更生法の適用を申請した。東京商工リサーチによると負債は約40億円で、アパレル大手ワールドがスポンサー支援の意向を示している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.tsr-net.co.jp/news/tsr/detail/1203615_1521.html"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-15-18",
       "generatedAt": "2026-12-15T08:56:58.442Z",
       "scheduledFor": "2026-12-15T18:00:00+09:00",
@@ -403,33 +442,6 @@
           "summary": "NVIDIAは、医療・生物学向けの「CodonFM 5B」や、AIエージェント向けの「Nemotron 4 Super」など複数のオープンモデルを発表した。意思決定向けのモデルや、金融・小売業向けのモデルも含まれる。",
           "basis": "本文",
           "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-02-18",
-      "generatedAt": "2026-12-02T09:06:51.761Z",
-      "scheduledFor": "2026-12-02T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 17,
-      "items": [
-        {
-          "id": "bc12a59a650cbbba867f",
-          "summary": "GMOインターネットの映像担当者が、動画の仕上がりのばらつきを抑える制作方法を紹介した。Figmaで色や書体などを管理し、Notionに判断の記録を残し、Claudeを使って構成からレビューまで進める。",
-          "basis": "本文",
-          "sourceUrl": "https://developers.gmo.jp/technology/87369/"
-        },
-        {
-          "id": "fb72916b12e800d30262",
-          "summary": "AWSは、AIエージェントと数学的な検証を組み合わせてバグを探す「Project C2」を発表した。仕様と実際のコードの挙動を比較し、見つかった問題をテストで確認して修正案を作る仕組みで、現在は特定の顧客に提供している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html"
-        },
-        {
-          "id": "15cdd89c339bb94f9770",
-          "summary": "Valveは、2027年2月に予定していたSteam Nextフェスの開催中止を発表した。ゲームや体験版の増加で審査に遅れが生じており、提出手順や作品の見つけやすさを改善する時間を確保するためだという。",
-          "basis": "本文",
-          "sourceUrl": "https://automaton-media.com/articles/newsjp/20261201-481806/"
         }
       ]
     }
