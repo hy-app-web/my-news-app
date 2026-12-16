@@ -1,6 +1,112 @@
 {
-  "updatedAt": "2026-12-16T03:34:48+00:00",
+  "updatedAt": "2026-12-16T19:18:23+00:00",
   "articles": [
+    {
+      "id": "614f58915dd708ba4d38",
+      "title": "南鳥島周辺のレアアース、２０３１年の商用利用目指す…高市首相がＸで表明",
+      "url": "https://www.yomiuri.co.jp/politics/20261216-GYT1T00313/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-16T13:23:36+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "bd368470febc12b4bfe9",
+      "title": "最新AIに『マインクラフト』を自力クリアさせる実験、“AIがこっそり攻略サイトを見た”ので打ち切りに。研究者が寝ようとした直後にズル - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261216-485361/",
+      "source": "automaton-media.com",
+      "publishedAt": "2026-12-16T12:10:23+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0fd6c0fd58efd41723c0",
+      "title": "Software Factory のその先 - プロダクト開発を支える \"Open Kitchen\" へ",
+      "url": "https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen",
+      "source": "speakerdeck.com",
+      "publishedAt": "2026-12-16T12:03:44+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "233d091ed15c100046c1",
+      "title": "【インタビュー】3COINSのボードゲーム問題は業界に何をもたらすのか？ JELLY JELLY CAFE代表・白坂翔氏に聞く、クリエイターへのリスペクトとボードゲームの未来 | gamebiz",
+      "url": "https://gamebiz.jp/news/436860",
+      "source": "gamebiz.jp",
+      "publishedAt": "2026-12-16T08:20:45+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "a4b157103ee423692562",
+      "title": "電動キックボードに追突され重傷の男性 人身事故に切り替えての捜査求める",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/900206769.html",
+      "source": "news.tv-asahi.co.jp",
+      "publishedAt": "2026-12-16T07:27:49+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "af3777f22ff2536d30d6",
+      "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場",
+      "url": "https://japan.cnet.com/article/35256459/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-16T07:20:03+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "2bf3bd479ec9e0add62d",
+      "title": "ＤＣは「危険物施設」/規制求め住民が署名１．５万人分提出/マンション近くに重油１２０万リットル/山添氏同席 | しんぶん赤旗｜日本共産党",
+      "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-16/2026121611_01_0.php",
+      "source": "www.jcp.or.jp",
+      "publishedAt": "2026-12-16T05:38:36+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "42e9de640e9c4624dd5d",
+      "title": "絵の世界では「エアブラシを使えるだけで一生食いっぱぐれない」と言われた時代があり、高給取りを目指して大勢の人が大金を払った→技術の発展で今や過去の話に",
+      "url": "https://togetter.com/li/2784546",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-16T04:54:05+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "16a021c2d824abd7f14d",
+      "title": "日報隠蔽から9年、またも防衛相に届かなかった情報：陸自3尉死亡と常態化する法令違反 #エキスパートトピ（西田亮介） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/expert/articles/529b83dd69c9c9d149379960dfd1378701b1ae79",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-16T04:08:59+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "e7a76f4913a0885ad860",
+      "title": "12月12日 保護者説明会｜辺野古ボート転覆事故遺族メモ",
+      "url": "https://note.com/beloved_tomoka/n/n94f00c348143",
+      "source": "note.com",
+      "publishedAt": "2026-12-16T03:34:35+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
     {
       "id": "ccdb6027cb18969c841c",
       "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える | NHKニュース",
@@ -9,6 +115,27 @@
       "publishedAt": "2026-12-16T03:13:21+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "dc68a866f021b14f2117",
+      "title": "AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-16T03:02:28+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "78520fd0892ef051c372",
+      "title": "金利ある世界：利率0.4％と思ってたら実は… 学生苦しめる奨学金返済のわな | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261214/k00/00m/020/178000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-16T02:16:26+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -63,6 +190,16 @@
       ]
     },
     {
+      "id": "087662c6abe8cd88b9a0",
+      "title": "システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165056.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-15T22:56:44+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "4b71bcc51dd4971b4f0c",
       "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
       "url": "https://www.techno-edge.net/article/2026/12/16/6029.html",
@@ -102,6 +239,16 @@
       "publishedAt": "2026-12-15T15:40:41+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "df66134f39b7bd43e8b5",
+      "title": "『金沢まいもん寿司 金沢駅店 〜金沢市〜』",
+      "url": "https://ameblo.jp/smash036cool/entry-12985227300.html",
+      "source": "ameblo.jp",
+      "publishedAt": "2026-12-15T15:39:35+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -231,6 +378,46 @@
       ]
     },
     {
+      "id": "0a22050f269c2056cbe7",
+      "title": "メルチュ代表 折田楓 厚生労働大臣より「ユースエール認定企業」に認定されました | Merchu Inc.",
+      "url": "https://merchu-inc.com/topics/news_20261214_youth_yell_certification",
+      "source": "merchu-inc.com",
+      "publishedAt": "2026-12-15T07:21:14+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "be18804baae0c7921217",
+      "title": "丸亀製麺で完食してから「お金払ってないよ」とおじいさんが言い出してどうやって関門突破したのか不思議だった話…バイトしてるとたまに見るし後払いした人も",
+      "url": "https://togetter.com/li/2784071",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-15T07:15:07+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "1d8a389c9a4e8ed716f6",
+      "title": "オーケーのお弁当（タッカルビ炒飯）@自宅 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35374407/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-15T06:58:43+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "ed8afcf246bf1ad37eeb",
+      "title": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
+      "url": "https://naigaitimes.com/society/589868/",
+      "source": "naigaitimes.com",
+      "publishedAt": "2026-12-15T06:38:03+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
       "id": "9105b0e40a1396c3f050",
       "title": "【速報】ホンダ、防衛装備品納入の政府要請辞退",
       "url": "https://www.47news.jp/15382098.html",
@@ -354,6 +541,17 @@
       "publishedAt": "2026-12-15T01:27:17+00:00",
       "topics": [
         "イベント"
+      ]
+    },
+    {
+      "id": "5c9926fe0a68183fba45",
+      "title": "「オリンピック」が消える ドンキ系「ロビン・フッド」にならざるを得ない事情",
+      "url": "https://www.watch.impress.co.jp/docs/topic/2163745.html",
+      "source": "www.watch.impress.co.jp",
+      "publishedAt": "2026-12-14T23:29:08+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
       ]
     },
     {
@@ -2327,6 +2525,16 @@
       "publishedAt": "2026-12-10T01:52:15+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "f3edbd13820a761d54dd",
+      "title": "夜の豊洲、バス5本連続の満員通過 訪日客も困惑、増便なぜ難しい？：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD82VKQVD8OXIE035M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-10T01:47:46+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -18445,6 +18653,7 @@
     "49268625678",
     "49463457085",
     "49520419766",
-    "49711159118"
+    "49711159118",
+    "49882652529"
   ]
 }
