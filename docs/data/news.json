@@ -1,6 +1,140 @@
 {
-  "updatedAt": "2026-12-15T10:37:07+00:00",
+  "updatedAt": "2026-12-16T03:34:48+00:00",
   "articles": [
+    {
+      "id": "ccdb6027cb18969c841c",
+      "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92291",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-16T03:13:21+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "c0e30dbed3287b9baf8b",
+      "title": "ミノ駆動氏が提唱する「目的駆動設計」。AIに「SOLID原則で」と指示してもコードは良くならない理由 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_994/",
+      "source": "levtech.jp",
+      "publishedAt": "2026-12-16T01:41:47+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1b64bc76cf35e8439bbe",
+      "title": "東京で20日に雪が降る可能性 21日にかけて関東は山沿いを中心に雪の強まりに注意（日本気象協会tenki.jp） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/17a9c314464273ecc870c1d0edc87116f31b642c",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-16T01:35:34+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "1e797629550dc3b96161",
+      "title": "「正しく作る」から「速く届ける」へ ─ アウトプットが増えたあとのリードタイム改善と、チームごとのAI活用｜AI Engineering Summit Tokyo 2026 Winter 登壇レポート - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/16/070000",
+      "source": "tech.findy.co.jp",
+      "publishedAt": "2026-12-16T00:46:31+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4597f1e5bf16471be43d",
+      "title": "都営バス5本連続の満員通過、豊洲に「乗れない」停留所 都は対策へ（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/d36c9798f2fa20038a4560aa7a88dd827e63cbc0",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-15T23:50:24+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "9bd9849a2b8cf885399c",
+      "title": "かなり欲しいけど絶対いらない家電、豆から挽くタイプのコーヒーメーカー→実際に使ってるとQoLは爆上がりするらしい「楽したいならマキネッタでもいい」",
+      "url": "https://togetter.com/li/2784089",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-15T23:26:56+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "4b71bcc51dd4971b4f0c",
+      "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/16/6029.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-12-15T22:50:44+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "46771564a94182c30b94",
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」 - Qiita",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+      "source": "qiita.com",
+      "publishedAt": "2026-12-15T17:46:17+00:00",
+      "topics": [
+        "AI",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "18b1fa1a8e24df91fcec",
+      "title": "2026年12月15日(火) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98022091.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-15T15:49:24+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "0726f6827fbb9f863613",
+      "title": "テスラの運転支援、EU全域で27年1月承認 安全基準に特例 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN15BBH0V11C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-15T15:40:41+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "5c73e83b21194bca115a",
+      "title": "逆に｢美味し◯ぼ」が日本の食にもたらした、良い影響は何かありますでしょうか？ | mond",
+      "url": "https://mond.how/topics/pdytg301e92ivvc/54jkquhvfjyp1u8",
+      "source": "mond.how",
+      "publishedAt": "2026-12-15T13:56:54+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "7ebd50aeac180dcb2237",
+      "title": "全132巻の予定だった『こち亀』のデアゴスティーニが6巻目にして休刊するお知らせ→既に作中で「あるある」として話になっていた",
+      "url": "https://togetter.com/li/2784178",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-15T10:47:02+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "6d0c6c975c7fb0eead0b",
+      "title": "私的訓練報道後も「格闘を伴うイベントで死亡」 陸自が内部文書で共有 3等陸尉死亡｜熊本日日新聞社",
+      "url": "https://kumanichi.com/articles/2068844",
+      "source": "kumanichi.com",
+      "publishedAt": "2026-12-15T09:56:44+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
     {
       "id": "db13022458f34b9423d8",
       "title": "『3COINS』新作ボードゲーム商品の発売中止に関するお詫びとお知らせ | 3COINS(スリーコインズ)のニュース | PAL CLOSET(パルクローゼット) - パルグループ公式ファッション通販サイト",
@@ -13,6 +147,27 @@
       ]
     },
     {
+      "id": "d3d9869875e14dd4dce1",
+      "title": "円相場 ことし7月以来 一時1ドル＝162円台に 円安進む | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de91727",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-15T09:27:46+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "88cb1c767f188cfc8930",
+      "title": "【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ",
+      "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+      "source": "www.trendmicro.com",
+      "publishedAt": "2026-12-15T08:56:15+00:00",
+      "topics": [
+        "テクノロジー",
+        "ビジネス"
+      ]
+    },
+    {
       "id": "69bc43d2c18c8eb3d038",
       "title": "MetaがAI学習のため本を大量購入し破壊、極秘プロジェクトの実態が訴訟で明らかに",
       "url": "https://japan.cnet.com/article/35256377/",
@@ -22,6 +177,26 @@
         "AI",
         "テクノロジー",
         "バズ"
+      ]
+    },
+    {
+      "id": "2f9952d5562aafb8cc4b",
+      "title": "【独自】ホンダ、防衛装備納入辞退 小型ジェット、政府が打診",
+      "url": "https://www.47news.jp/15382315.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-15T08:09:26+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "eb2c7e9aef6ba3cc2e58",
+      "title": "学歴詐称疑惑のX投稿は根拠ない…東京地裁、杉並区議に削除と岸本聡子区長への33万円賠償を命令：東京新聞デジタル",
+      "url": "https://www.tokyo-np.co.jp/article/535018",
+      "source": "www.tokyo-np.co.jp",
+      "publishedAt": "2026-12-15T08:06:30+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -202,6 +377,16 @@
       ]
     },
     {
+      "id": "08c5d7c3de3cf359fd0b",
+      "title": "自衛隊員ら私的訓練「格闘技イベントで死亡」、防衛相に最初の報告時…詳細把握なら「別の対応あり得た」",
+      "url": "https://www.yomiuri.co.jp/national/incident/20261215-GYT1T00022/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-14T22:18:54+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
       "id": "47a2420b89af2ac0cfd3",
       "title": "（コンビニにて）「このクソ高いパン、誰が買うの？」シュトーレンを知らない人の素朴な疑問にシュトーレンに自信ニキ、ネキが集まる",
       "url": "https://togetter.com/li/2783599",
@@ -353,6 +538,16 @@
       "url": "https://car.watch.impress.co.jp/docs/news/2164408.html",
       "source": "car.watch.impress.co.jp",
       "publishedAt": "2026-12-14T08:09:25+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "c740ca5ae42520c96ea0",
+      "title": "なぜ日本の賃金は伸びないのか 消えたストライキと「上げさせる力」（今野晴貴） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/expert/articles/22b9c250649b03cc1f7079246b54e1e549c1f1bb",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-14T07:55:05+00:00",
       "topics": [
         "経済"
       ]
@@ -6034,6 +6229,16 @@
       "topics": [
         "ビジネス",
         "経済"
+      ]
+    },
+    {
+      "id": "abc292c1950de82dd8a6",
+      "title": "クラシックなのに「寝て、飲んで、しゃべってOK」。カルチャー×マーケティングで赤字から10万人動員の成功へ | CINRA",
+      "url": "https://www.cinra.net/article/202608-cill-classic-concert_imgwykcl",
+      "source": "www.cinra.net",
+      "publishedAt": "2026-11-30T12:20:14+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -18239,6 +18444,7 @@
     "49214249643",
     "49268625678",
     "49463457085",
-    "49520419766"
+    "49520419766",
+    "49711159118"
   ]
 }
