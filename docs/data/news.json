@@ -1,6 +1,143 @@
 {
-  "updatedAt": "2026-12-16T19:18:23+00:00",
+  "updatedAt": "2026-12-17T09:18:55+00:00",
   "articles": [
+    {
+      "id": "58907376c6013e0a05de",
+      "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-17T08:12:55+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "80e911e8977523c5c61a",
+      "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+      "source": "tech.kickflow.co.jp",
+      "publishedAt": "2026-12-17T07:33:15+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6089af6b17d3315b53ec",
+      "title": "GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円 - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261217-485548/",
+      "source": "automaton-media.com",
+      "publishedAt": "2026-12-17T06:34:29+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "343029f2cb4a54f76a51",
+      "title": "AI 時代前後に公開された脆弱性 2 万件ずつ分析してみた",
+      "url": "https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/",
+      "source": "www.mechanica-inc.com",
+      "publishedAt": "2026-12-17T06:28:40+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "248db6338c37af3931be",
+      "title": "カツアゲに台パン──治安の悪い90年代のゲーセンを体験するイベント開催 監修にウメハラ、ときどら",
+      "url": "https://kai-you.net/article/97470",
+      "source": "kai-you.net",
+      "publishedAt": "2026-12-17T05:16:50+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "f70ad5a11929906fa1fe",
+      "title": "今年度の国の税収 初めて90兆円を超える見通し | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92987",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-17T04:57:57+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "4a3b46da556fae45089d",
+      "title": "東京都の法人事業税、地方に再配分30%→52% 政府・与党方針 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA16AX20W6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-17T03:57:14+00:00",
+      "topics": [
+        "経済",
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "4409632dd1d796889d4a",
+      "title": "ニュース - 角川シネマ有楽町",
+      "url": "https://www.kadokawa-cinema.jp/theaters/yurakucho/news/309/",
+      "source": "www.kadokawa-cinema.jp",
+      "publishedAt": "2026-12-17T03:21:16+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "dd128ccc3debd252d3fc",
+      "title": "免税なのに返金は出国後 新制度で訪日客に買い控えの動き：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDJ162SVDJPTIL01FM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-17T02:45:28+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "1dd0f0046156ace29970",
+      "title": "60年以上クルマが走った銀座の高架道路が「人のための空間」に！ ランニングや映画上映、芝生でお弁当も。完成は2030年代以降 KK線（東京高速道路）",
+      "url": "https://suumo.jp/journal/2026/12/17/223207/",
+      "source": "suumo.jp",
+      "publishedAt": "2026-12-17T02:00:15+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "032589c52e75908eb9b0",
+      "title": "英BBC受信料、テレビ視聴の有無を問わず全世帯から徴収へ 支払わないと「厳しい制裁」",
+      "url": "https://www.afpbb.com/articles/-/3667754",
+      "source": "www.afpbb.com",
+      "publishedAt": "2026-12-17T01:23:36+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "9bfcd96414487b1a361e",
+      "title": "Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料 | ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-gemini-agent-news/",
+      "source": "www.gizmodo.jp",
+      "publishedAt": "2026-12-16T23:34:05+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "f7a674e952c8d2d1a080",
+      "title": "「今は夢の中で知る由もなく……。」STARTO社が「コンプライアンス違反」を理由に元A.B.C-Zの河合郁人さんとの契約解除を発表し、様々な意見が集まる",
+      "url": "https://togetter.com/li/2784871",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-16T19:32:07+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
     {
       "id": "614f58915dd708ba4d38",
       "title": "南鳥島周辺のレアアース、２０３１年の商用利用目指す…高市首相がＸで表明",
@@ -33,6 +170,17 @@
       ]
     },
     {
+      "id": "c5b54018b8728ceee19b",
+      "title": "「お前に聞いてるんだよ」小泉防衛相 ジャーナリストへの“逆質問”反論が物議…「意味不明」とツッコミの声が相次いだ回答の中身 | 女性自身",
+      "url": "https://jisin.jp/domestic/2615576/",
+      "source": "jisin.jp",
+      "publishedAt": "2026-12-16T10:06:14+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
       "id": "233d091ed15c100046c1",
       "title": "【インタビュー】3COINSのボードゲーム問題は業界に何をもたらすのか？ JELLY JELLY CAFE代表・白坂翔氏に聞く、クリエイターへのリスペクトとボードゲームの未来 | gamebiz",
       "url": "https://gamebiz.jp/news/436860",
@@ -40,6 +188,18 @@
       "publishedAt": "2026-12-16T08:20:45+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "e9323da42ddb88e2399a",
+      "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に",
+      "url": "https://ascii.jp/elem/000/004/455/4455142/",
+      "source": "ascii.jp",
+      "publishedAt": "2026-12-16T08:14:33+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
       ]
     },
     {
@@ -105,6 +265,16 @@
       "topics": [
         "バズ",
         "沖縄"
+      ]
+    },
+    {
+      "id": "370fdc4bc19c4ff01c4d",
+      "title": "首都人口の４分の１が熱狂した伝説のコンサート、４６年ぶり復活の裏側 土石流に苦しむネパールから「是非来てほしい」 ゴダイゴ、夜空に響く「銀河鉄道９９９」 | NEWSjp",
+      "url": "https://news.jp/i/1500687398237373375",
+      "source": "news.jp",
+      "publishedAt": "2026-12-16T03:25:04+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -398,6 +568,16 @@
       ]
     },
     {
+      "id": "3aea8c86472618166414",
+      "title": "情シスと振り返る、今年の“ヤバかった”セキュリティ事件ビッグ5 1位は現場が大騒ぎだったあの騒動 (1/3)",
+      "url": "https://ascii.jp/elem/000/004/460/4460460/",
+      "source": "ascii.jp",
+      "publishedAt": "2026-12-15T07:12:39+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
       "id": "1d8a389c9a4e8ed716f6",
       "title": "オーケーのお弁当（タッカルビ炒飯）@自宅 | MusicArena",
       "url": "https://musicarena.exblog.jp/35374407/",
@@ -448,6 +628,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "aecd50b08f2c626d26f1",
+      "title": "酵母は夢を見るか - イシコ / 特別読切 | マグコミ",
+      "url": "https://magcomi.com/episode/12207421984518167579",
+      "source": "magcomi.com",
+      "publishedAt": "2026-12-15T03:50:14+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -565,6 +755,16 @@
       ]
     },
     {
+      "id": "9c93e4f448341cf9fa31",
+      "title": "宵宮凪がマネに夜食を作る理由 第11話",
+      "url": "https://manga-one.com/manga/28498/chapter/363784",
+      "source": "manga-one.com",
+      "publishedAt": "2026-12-14T23:00:20+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "e4fd6310180806d26d77",
       "title": "韓国SK、日本に初の半導体工場 宮城に「後工程」新設へ日韓政府と調整 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOGM117N50R11C26A2000000/",
@@ -635,6 +835,16 @@
       "publishedAt": "2026-12-14T15:19:23+00:00",
       "topics": [
         "東京"
+      ]
+    },
+    {
+      "id": "275964123add685eec51",
+      "title": "[第114話]限界OL霧切ギリ子 - ミートスパ土本 | 少年ジャンプ＋",
+      "url": "https://shonenjumpplus.com/episode/9253191258425836768",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-14T15:00:28+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -18654,6 +18864,7 @@
     "49463457085",
     "49520419766",
     "49711159118",
-    "49882652529"
+    "49882652529",
+    "50019073168"
   ]
 }
