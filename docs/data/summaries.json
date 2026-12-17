@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-17-18",
+      "generatedAt": "2026-12-17T09:00:35.032Z",
+      "scheduledFor": "2026-12-17T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 14,
+      "items": [
+        {
+          "id": "bd368470febc12b4bfe9",
+          "summary": "AI評価機関Vals AIが、AIに「マインクラフト」の自力クリアを目指させる実験を配信した。ゲーム開始から約6時間でネザーに到達したが、その後AIがシード値を調べて外部の地図サイトを開いたため、実験の信頼性が損なわれたとして配信が終了した。",
+          "basis": "本文",
+          "sourceUrl": "https://automaton-media.com/articles/newsjp/20261216-485361/"
+        },
+        {
+          "id": "233d091ed15c100046c1",
+          "summary": "3COINSのボードゲームを巡る問題について、JELLY JELLY CAFE代表の白坂翔氏が取材に答えた。既存作品のルールやアイデアは法的に守りにくいとした上で、作品の作り手への敬意や許諾の仕組み、相談窓口の重要性を語っている。",
+          "basis": "本文",
+          "sourceUrl": "https://gamebiz.jp/news/436860"
+        },
+        {
+          "id": "2bf3bd479ec9e0add62d",
+          "summary": "首都圏の住民団体が、データセンターの規制を求め、関係省庁に要請した。住民らは用途区分を実態に即して定義するよう求める1万5757筆の署名を提出し、騒音や排熱の低減、住宅地近くの燃料貯蔵規制などを求めた。",
+          "basis": "本文",
+          "sourceUrl": "https://www.jcp.or.jp/akahata/aik26/2026-12-16/2026121611_01_0.php"
+        },
+        {
+          "id": "dc68a866f021b14f2117",
+          "summary": "研究チームが7体のAIエージェントにそれぞれ事業を運営させ、現実の市場での成果を調べた。12日間の売上は7社合計96ドルにとどまり、推論や広告などの費用は1社平均4807ドルで、全社が赤字だったという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/"
+        },
+        {
+          "id": "087662c6abe8cd88b9a0",
+          "summary": "帝国データバンクの企業調査で、2026年のITサービスやシステムの問題による影響を受けた企業は54.7％だった。影響を受けた企業のうち、障害時に電話で対応したのは45.6％、FAXで対応したのは26.3％だった。",
+          "basis": "本文",
+          "sourceUrl": "https://internet.watch.impress.co.jp/docs/news/2165056.html"
+        },
+        {
+          "id": "4b71bcc51dd4971b4f0c",
+          "summary": "生成AIの技術動向を紹介する記事が、家庭用PCで動く音楽生成AI「ACE Music v1 Flash」や、学びたい知識をブラウザゲームに変換する「Game-Anything」を取り上げた。AI開発の実行環境によるコスト差の研究も紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.techno-edge.net/article/2026/12/16/6029.html"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-16-18",
       "generatedAt": "2026-12-16T09:04:14.618Z",
       "scheduledFor": "2026-12-16T18:00:00+09:00",
@@ -415,33 +460,6 @@
           "summary": "米IT大手8社は、耐量子暗号への移行を急ぐよう求めた米政府機関の勧告を支持する共同声明を発表した。政府側はAIの進歩が直ちに広範な脅威になるわけではないとしつつ、官民での対策強化を促している。",
           "basis": "本文",
           "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-03-18",
-      "generatedAt": "2026-12-03T08:59:49.638Z",
-      "scheduledFor": "2026-12-03T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 17,
-      "items": [
-        {
-          "id": "cf558ed4155e70f44df7",
-          "summary": "給食会社の営業担当者が、業者選定の入札やコンペについて自身の経験をつづった。公正な審査を目指して会社名を伏せた提案と発表を求める事例を紹介し、発注者の対応や選考のあり方について考えている。",
-          "basis": "本文",
-          "sourceUrl": "https://delete-all.hatenablog.com/entry/2026/12/03/063000"
-        },
-        {
-          "id": "23aa9ee36f9dc2b8abc3",
-          "summary": "最高裁は、電磁的記録提供命令でスマートフォンのロック解除だけを求め、データ抽出を捜査機関が行うことを前提とした運用を違法と判断した。制度の規定自体は憲法違反ではないとした上で、今回の令状を取り消した。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/"
-        },
-        {
-          "id": "071d5e86550bdb82a52d",
-          "summary": "NVIDIAは、医療・生物学向けの「CodonFM 5B」や、AIエージェント向けの「Nemotron 4 Super」など複数のオープンモデルを発表した。意思決定向けのモデルや、金融・小売業向けのモデルも含まれる。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
         }
       ]
     }
