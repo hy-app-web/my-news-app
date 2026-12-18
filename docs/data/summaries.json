@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-18-18",
+      "generatedAt": "2026-12-18T08:59:19.486Z",
+      "scheduledFor": "2026-12-18T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 14,
+      "items": [
+        {
+          "id": "58907376c6013e0a05de",
+          "summary": "PHPの開発元が深刻度「緊急」を含む脆弱性の修正を予告したことを受け、ゲームや行政機関などのサービスが対応のため一時停止を予定した。記事によると、サポート中の全バージョンに影響するという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/"
+        },
+        {
+          "id": "6089af6b17d3315b53ec",
+          "summary": "Superheatは、AIの推論に使うGPUの排熱で水を温める給湯器の試作機を発表した。RTX 4090を2基搭載し、演算能力を外部に貸し出す仕組みもあるが、記事は月額レンタル料や電気代が課題になると伝えている。",
+          "basis": "本文",
+          "sourceUrl": "https://automaton-media.com/articles/newsjp/20261217-485548/"
+        },
+        {
+          "id": "248db6338c37af3931be",
+          "summary": "1990年代のゲームセンターを再現する体験型イベントが、2027年2月から東京・高田馬場で開かれる。格闘ゲームプレイヤーへの聞き取りを基に、当時の文化や人間模様をフィクションとして構成し、参加者は演出用の財布を持って物語を体験する。",
+          "basis": "本文",
+          "sourceUrl": "https://kai-you.net/article/97470"
+        },
+        {
+          "id": "1dd0f0046156ace29970",
+          "summary": "2025年に自動車専用道路としての役目を終えた東京・銀座のKK線で、歩行者が過ごせる空間への再生が進んでいる。全線の完成は2030年代から2040年代の予定で、すでにランニングや映画上映などの試験的な利用が行われている。",
+          "basis": "本文",
+          "sourceUrl": "https://suumo.jp/journal/2026/12/17/223207/"
+        },
+        {
+          "id": "032589c52e75908eb9b0",
+          "summary": "英政府はBBCの受信料制度を見直し、テレビの視聴にかかわらず原則として全世帯に支払いを求める案を発表した。政府は現行の年180ポンドに代わり年150ポンドを想定し、困窮者への支援や一部の割引も設ける方針だ。",
+          "basis": "本文",
+          "sourceUrl": "https://www.afpbb.com/articles/-/3667754"
+        },
+        {
+          "id": "9bfcd96414487b1a361e",
+          "summary": "Googleが個人向けの「Geminiエージェント」を発表し、米国などで無料提供を始めた。メールや予定の整理、予約などを支援する機能が紹介されており、記事によると日本での提供時期は未発表で、音声会話の関連機能は順次展開中という。",
+          "basis": "本文",
+          "sourceUrl": "https://www.gizmodo.jp/article/2612-gemini-agent-news/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-17-18",
       "generatedAt": "2026-12-17T09:00:35.032Z",
       "scheduledFor": "2026-12-17T18:00:00+09:00",
@@ -427,39 +472,6 @@
           "summary": "市場調査会社Alinea Analyticsによると、2026年11月にSteamで発売されたゲームのうち、同時接続者数が10人を超えた作品は17％だった。記事は新作が急増する一方で、多くの作品が注目を集めにくい状況を伝えている。",
           "basis": "本文",
           "sourceUrl": "https://automaton-media.com/articles/newsjp/20261204-482680/"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-04-18",
-      "generatedAt": "2026-12-04T08:58:45.590Z",
-      "scheduledFor": "2026-12-04T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 16,
-      "items": [
-        {
-          "id": "a97d401893813ec74b72",
-          "summary": "熊本日日新聞は、陸上自衛隊による個人情報収集を巡り、同じ「BSD報告書」という用語が米軍の公開資料にも記載されていたと報じた。政府はこれまで、自衛隊の報告書の存否について明らかにしていない。",
-          "basis": "本文",
-          "sourceUrl": "https://kumanichi.com/articles/2064654"
-        },
-        {
-          "id": "1a244b7bb7540ab41070",
-          "summary": "端末アプリ「Rex」は、複数の端末やコンピューターにまたがる作業やAIエージェントの実行を管理できると案内している。接続を切ってもセッションを維持し、別の端末から続きを開ける仕組みだという。",
-          "basis": "本文",
-          "sourceUrl": "https://www.superlogical.com/rex"
-        },
-        {
-          "id": "352b8d60e955682e1ed5",
-          "summary": "「unkernel」はLinuxカーネルをWebAssemblyに変換し、ブラウザー上でLinux環境を動かす仕組みだ。GIGAZINEは実際にデスクトップを起動し、ターミナルの操作やアプリの追加を試した様子を紹介している。",
-          "basis": "本文",
-          "sourceUrl": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/"
-        },
-        {
-          "id": "0aa0fb8ae024b9e609b3",
-          "summary": "米IT大手8社は、耐量子暗号への移行を急ぐよう求めた米政府機関の勧告を支持する共同声明を発表した。政府側はAIの進歩が直ちに広範な脅威になるわけではないとしつつ、官民での対策強化を促している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/"
         }
       ]
     }
