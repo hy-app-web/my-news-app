@@ -1,6 +1,165 @@
 {
-  "updatedAt": "2026-12-17T09:18:55+00:00",
+  "updatedAt": "2026-12-18T09:11:54+00:00",
   "articles": [
+    {
+      "id": "9f58564e434ff99ba4c3",
+      "title": "Meta「Muse」がリアルタイム音声対話に対応 表情が変わるアバターと旅行計画や面接練習",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-18T05:06:22+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b58fd1746c3325c6b324",
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-18T04:47:51+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e2b87bff5cea37822658",
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-18T03:44:20+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b66d8ad6438d07e0d1ab",
+      "title": "禁じられたゲーム通貨・アイテム売買は違法？ 横浜で相次ぐ無罪判決：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDK3VS6VDKULOB003M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-18T03:16:56+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "fa91e0cc119203006295",
+      "title": "山梨方面に行くと、一升瓶で『ぶどう汁』『ぶどう液』というものが売られている「ぶどうジュースとは違う」「2000円前後」",
+      "url": "https://togetter.com/li/2785461",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-18T02:24:52+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "9f5b0483e5c6e8ac79cc",
+      "title": "昔バイトしてた純喫茶のココアのレシピ「あのモッタリココアのコツはバターと生クリームか」「砂糖もバターもヤバいけど絶対美味い…」",
+      "url": "https://togetter.com/li/2785447",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-18T02:23:06+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "72aa9d25c50c2107947f",
+      "title": "信任状捧呈式でビル街の中を馬車が走る 外国の大使が変わると信任状を渡すために皇居に馬車で向かう",
+      "url": "https://dailyportalz.jp/kiji/shinninjo-houteishiki-basha",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-18T02:15:43+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "474727ac30cb48151cba",
+      "title": "印刷所に依頼しても返事がないので問い合わせ、「今日が入稿完了日になるため、希望日に間に合わず、希望日にしたい場合は追加料金を払う必要がある」との内容が来て横転",
+      "url": "https://togetter.com/li/2785420",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-18T02:04:04+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "493cfbba70b87c6fab3e",
+      "title": "【特集】 SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-18T00:50:37+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "473dafa6d7cf5b1fd28b",
+      "title": "ドイツ3割増、イタリア2割増 欧州でも膨らむ防衛費 反発する若者：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDK3CCMVDKUHBI02GM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-18T00:47:50+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "f087172927e817813684",
+      "title": "悠仁さまが「ラーメン二郎」に来店 列に並んでいた客は二度見、自信なさげに“コール”に挑戦 食べきれずに残してしまい、店員が注意しないか周囲はヒヤヒヤ",
+      "url": "https://www.news-postseven.com/archives/20261218_2148678.html?DETAIL=",
+      "source": "www.news-postseven.com",
+      "publishedAt": "2026-12-18T00:17:39+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "768e46790f62ff88bd08",
+      "title": "悠仁さまが「ラーメン二郎」に来店 列に並んでいた客は二度見、自信なさげに“コール”に挑戦 食べきれずに残してしまい、店員が注意しないか周囲はヒヤヒヤ",
+      "url": "https://www.news-postseven.com/archives/20261218_2148678.html",
+      "source": "www.news-postseven.com",
+      "publishedAt": "2026-12-17T23:33:12+00:00",
+      "topics": [
+        "バズ",
+        "グルメ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "99d3baee6a0b522f2e1a",
+      "title": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が家で勝手に読んだ時に揉めるから「熱心なご家族です」と書いて、とアドバイスした",
+      "url": "https://togetter.com/li/2785377",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-17T22:44:46+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "2eeae193b6166adbe0d6",
+      "title": "[23話]世界を繋ぎ尽くすインターネット巫女 - コガッツオ/木野イチカ | 少年ジャンプ＋",
+      "url": "https://shonenjumpplus.com/episode/9253191258425837291",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-17T15:00:22+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "c4d216a38a110f7ae959",
+      "title": "【速報】辺野古転覆事故で遺族を特別委に参考人招致",
+      "url": "https://www.47news.jp/15393626.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-17T10:11:14+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
     {
       "id": "58907376c6013e0a05de",
       "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
@@ -40,6 +199,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "0c6c1106c9e20407847c",
+      "title": "「まいばすけっとは、東京の民が願ったことをあまりにも正確に叶えた神である」合理性を選択した結果、何ひとつ願いを裏切っていないのになぜか悲しい姿で顕現した",
+      "url": "https://togetter.com/li/2785089",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-17T06:23:19+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -98,12 +267,33 @@
       ]
     },
     {
+      "id": "47f54bda17bbe4fcdb40",
+      "title": "古いPCでお奨めの初心者向け軽量「Linux」デスクトップ3選（＋ボーナスの1つ）",
+      "url": "https://japan.zdnet.com/article/35256296/",
+      "source": "japan.zdnet.com",
+      "publishedAt": "2026-12-17T02:17:15+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "1dd0f0046156ace29970",
       "title": "60年以上クルマが走った銀座の高架道路が「人のための空間」に！ ランニングや映画上映、芝生でお弁当も。完成は2030年代以降 KK線（東京高速道路）",
       "url": "https://suumo.jp/journal/2026/12/17/223207/",
       "source": "suumo.jp",
       "publishedAt": "2026-12-17T02:00:15+00:00",
       "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "92c9bb1522bfa4ad3472",
+      "title": "日本の貧しい農村や漁村には「おめ一人だげ東京さ逃げだら、おめの親兄弟も皆、この村に住めんようしちゃるっげな！」みたいなババアがいるという話→田舎あるあるでは？",
+      "url": "https://togetter.com/li/2784955",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-17T01:28:53+00:00",
+      "topics": [
+        "経済",
         "東京"
       ]
     },
@@ -430,6 +620,16 @@
       "topics": [
         "バズ",
         "グルメ"
+      ]
+    },
+    {
+      "id": "75022cacbef3d1118bef",
+      "title": "中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及",
+      "url": "https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-15T13:43:24+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -3403,6 +3603,16 @@
       "publishedAt": "2026-12-08T06:29:18+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "e430a70d16e98377e36f",
+      "title": "郁人のこと応援するの、疲れちゃったよ〜^_^｜芽生",
+      "url": "https://note.com/myu0925_f/n/n25b399b380f1",
+      "source": "note.com",
+      "publishedAt": "2026-12-08T05:19:41+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -18865,6 +19075,7 @@
     "49520419766",
     "49711159118",
     "49882652529",
-    "50019073168"
+    "50019073168",
+    "50263780707"
   ]
 }
