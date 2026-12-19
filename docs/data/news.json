@@ -1,6 +1,181 @@
 {
-  "updatedAt": "2026-12-18T09:11:54+00:00",
+  "updatedAt": "2026-12-19T08:54:47+00:00",
   "articles": [
+    {
+      "id": "084b5453e926dd13de68",
+      "title": "とあるスパゲッティ専門店、オススメしたいのに未だに店名が読めない「うーんまさかなぁ、と思ったら本当にそれだった」「おれはこういう店に弱いんだ」",
+      "url": "https://togetter.com/li/2786070",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-19T06:24:26+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "3161aacea4270ef68db1",
+      "title": "若い男性の恋愛キャンセルは、無理ゲーへの正常な反応である｜台田レイジ",
+      "url": "https://note.com/taida_reizi/n/ndd09bd14fc3b",
+      "source": "note.com",
+      "publishedAt": "2026-12-19T03:17:46+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "193988badaed7b1dddaf",
+      "title": "蕎麦屋で隣に座ったおっさん「親子丼にカツ乗せて！」店員のおばちゃん「カツ丼じゃダメなんですか」おっさん「カツ…丼…そんなのあるの？たまごでとじてるのそれ？」",
+      "url": "https://togetter.com/li/2785999",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-19T03:13:14+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "9b0e23c0d1ddc594e2c6",
+      "title": "ローカルLLMが進化しているのはいいし動くのはいいんだけどやりたいことは..",
+      "url": "https://anond.hatelabo.jp/20261219103031",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-19T01:31:48+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5c36c2827a4c6cbd0841",
+      "title": "お客様が「あの〜AIで車検の見積りしたんですけど、この金額でやってもらえますか？」と来店、「AIにやってもらえばその金額で出来ると思いますよ」と丁重にお断りした",
+      "url": "https://togetter.com/li/2785945",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-19T00:52:38+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "86ee2da45c2114db25ed",
+      "title": "アメリカでびっくりしたのは、割といい値段のハンバーガー屋で集団がポテトとかまるまる食べずにそのまま捨てていたこと→食べ物を平気で捨てる文化圏の話",
+      "url": "https://togetter.com/li/2785948",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-19T00:46:25+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "d1cae150bcd44aeb49dc",
+      "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+      "source": "forest.watch.impress.co.jp",
+      "publishedAt": "2026-12-18T23:15:29+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "27218514c12666cf958e",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-18T23:06:05+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c95050717b61bf49bd85",
+      "title": "エムスリー 個人情報が漏えい 最大1億円規模の被害も確認 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93980",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-18T16:54:47+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "caa17ce523d7dc070b90",
+      "title": "トヨタは｢ギリギリまで決めない｣から世界一になれた…日本企業が持っている｢技術｣よりすごい\"本当の強み\"（プレジデントオンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/9506d63e3249e2dbd3d3cb6bd275796b4409e606",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-18T16:47:22+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "03e6d226009856b14474",
+      "title": "小泉進次郎の現役自衛官死亡事件を巡る一連の発言が不可解すぎる：ロマン優光連載422",
+      "url": "https://bunkaonline.jp/archives/9348",
+      "source": "bunkaonline.jp",
+      "publishedAt": "2026-12-18T14:46:54+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "8363a6ae3e5bb644e4e6",
+      "title": "ファミマ、コピー機サービスで36万件の情報漏洩か 印刷情報が流出 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC18C6S0Y6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-18T14:02:27+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "e73d2d76817d10c16f0a",
+      "title": "懲戒処分…食堂で不正に食事した3等陸曹 食べたのは10食分で4200円相当 朝霞駐屯地の食堂で見かけた同僚、不審に思って報告し発覚…3等陸曹「食事が残ってもったいないから」（埼玉新聞） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/4dd4de4e189f213a7685262f4a26d3186e107593",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-18T12:57:36+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "faf91c836cab0956f278",
+      "title": "器具・容器包装 | 消費者庁",
+      "url": "https://www.caa.go.jp/policies/policy/consumer_safety/food_safety/food_safety_portal/article/index.html",
+      "source": "www.caa.go.jp",
+      "publishedAt": "2026-12-18T11:24:03+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "abbc23ca51be6778195b",
+      "title": "置き配後の盗難、原則として宅配業者の補償対象外 国交省が指針",
+      "url": "https://japan.cnet.com/article/35256619/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-18T11:14:40+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "6ede6276c3c29e8d9ac4",
+      "title": "小泉進次郎防衛相“逆ギレ会見”で「紅生姜しか食べてない」牛丼動画が再燃「節目で蒸し返される」懸念も | 女性自身",
+      "url": "https://jisin.jp/domestic/2616188/",
+      "source": "jisin.jp",
+      "publishedAt": "2026-12-18T10:58:51+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "439cb07c9067e2be10c7",
+      "title": "置き配盗難、原則補償ありません 国交省指針、責任明確化（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/e00cf5a893903e87727a8daae31d60609bca8d23",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-18T08:11:10+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
     {
       "id": "9f58564e434ff99ba4c3",
       "title": "Meta「Muse」がリアルタイム音声対話に対応 表情が変わるアバターと旅行計画や面接練習",
@@ -424,6 +599,16 @@
       "publishedAt": "2026-12-16T05:38:36+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "e50dd63824e168b54273",
+      "title": "はてなブックマークってやっぱりちょっと頭悪いと思うんだよ",
+      "url": "https://anond.hatelabo.jp/20261216134338",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-16T04:57:29+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -2138,6 +2323,16 @@
       ]
     },
     {
+      "id": "74763f9ba33738a92289",
+      "title": "「コンビニで卒業証明書」発行サービスが緊急停止 個人情報漏えいの恐れ--NTT西日本",
+      "url": "https://japan.cnet.com/article/35256230/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-11T11:21:05+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "7861ef4dec24e73195f6",
       "title": "なぜ頭の悪い人は東京に住みたがるのか｜✹✹☆",
       "url": "https://note.com/mul73/n/n1827cf0503c2",
@@ -2217,6 +2412,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "cb7052c3e29aade2ee64",
+      "title": "私のdiscordの時代が終わって私の知るインターネットも終わった - シロクマの屑籠",
+      "url": "https://p-shirokuma.hatenadiary.com/entry/20261211/1796976000",
+      "source": "p-shirokuma.hatenadiary.com",
+      "publishedAt": "2026-12-11T08:43:31+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -19076,6 +19281,7 @@
     "49711159118",
     "49882652529",
     "50019073168",
-    "50263780707"
+    "50263780707",
+    "50467713844"
   ]
 }
