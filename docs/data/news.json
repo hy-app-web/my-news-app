@@ -1,6 +1,98 @@
 {
-  "updatedAt": "2026-12-19T08:54:47+00:00",
+  "updatedAt": "2026-12-19T14:52:44+00:00",
   "articles": [
+    {
+      "id": "b7de3240e48fa152f238",
+      "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
+      "url": "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
+      "source": "keens.github.io",
+      "publishedAt": "2026-12-19T14:33:10+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "743402fd26e6f06a7523",
+      "title": "村上信五 政治家転身に含み「吉村知事にずっと維新に誘われる」「大阪都になったら…」 | 東スポWEB",
+      "url": "https://www.tokyo-sports.co.jp/articles/-/413773",
+      "source": "www.tokyo-sports.co.jp",
+      "publishedAt": "2026-12-19T13:40:31+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "88baafd3369c05fda14e",
+      "title": "オンラインで外国人の採用面接をしたら、職務経歴書は流暢な日本語なのに会話すると具体性ゼロ…履歴書にはAIのプロンプトインジェクションが仕込まれていた",
+      "url": "https://togetter.com/li/2786138",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-19T11:19:12+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5e6c57f7c6ab456e57b5",
+      "title": "AIコスト増大に悩む企業 月90万円、利用制限も（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-19T11:08:11+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b7f2e5a2a535714a5122",
+      "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
+      "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+      "source": "nyosegawa.com",
+      "publishedAt": "2026-12-19T10:41:33+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "4b00b647b1a7d367c5e0",
+      "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら大失敗←イタリアにはそれに近い料理がちゃんといくつもある",
+      "url": "https://togetter.com/li/2786110",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-19T09:59:15+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "75ad95ee09522c7fca30",
+      "title": "マイナポイント事務局に不正アクセス 個人情報約5.8万件が漏えい 問い合わせた人の名前や電話番号など 暗証番号は含まれず | TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3169397",
+      "source": "newsdig.tbs.co.jp",
+      "publishedAt": "2026-12-19T09:49:55+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "5949c2dd932d8b4035e9",
+      "title": "独自言語で話し始めたAIたち 進化するAIを制御できるのか | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88282",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-19T09:12:10+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "881d888c015d02179e6a",
+      "title": "米商務省、日本企業3社に禁輸措置 「先端半導体の流出に関与」 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261219/k00/00m/030/106000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-19T08:54:01+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
     {
       "id": "084b5453e926dd13de68",
       "title": "とあるスパゲッティ専門店、オススメしたいのに未だに店名が読めない「うーんまさかなぁ、と思ったら本当にそれだった」「おれはこういう店に弱いんだ」",
@@ -9,6 +101,16 @@
       "publishedAt": "2026-12-19T06:24:26+00:00",
       "topics": [
         "グルメ"
+      ]
+    },
+    {
+      "id": "1e96463f94fb1a2fdef6",
+      "title": "TP-Link Systemsが社名を「Arqorem」に変更",
+      "url": "https://24wireless.info/tp-link-systems-name-change-to-arqorem",
+      "source": "24wireless.info",
+      "publishedAt": "2026-12-19T03:26:37+00:00",
+      "topics": [
+        "ビジネス"
       ]
     },
     {
@@ -31,6 +133,37 @@
       "topics": [
         "バズ",
         "グルメ"
+      ]
+    },
+    {
+      "id": "707a3abdb5d5556f8fd1",
+      "title": "ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」",
+      "url": "https://gigazine.net/news/20261219-what-happened-to-silicon-valley/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-19T03:06:31+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "d9621df46ecb223eed44",
+      "title": "シャトレーゼのマルゲリータ、定番商品にリニューアルでアレルギー食品をぶち込んでくるのはやめていただけませんか…「これ難しい問題ですね」",
+      "url": "https://togetter.com/li/2785978",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-19T02:37:26+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "ea174c426d62767c94ff",
+      "title": "スーパーに行くたび、政治がまともじゃないと感じる。倹約したその先、日本にはどんな「食の形」が残っているのか",
+      "url": "https://www.huffingtonpost.jp/entry/story_jp_6b2319c3e4b0be1abaf0eed7",
+      "source": "www.huffingtonpost.jp",
+      "publishedAt": "2026-12-19T01:47:55+00:00",
+      "topics": [
+        "経済",
+        "バズ"
       ]
     },
     {
@@ -117,6 +250,16 @@
       ]
     },
     {
+      "id": "2038dd20664dcaf944c3",
+      "title": "プロ野球:オリックス球団、京セラドーム活用で新部署 外部人材を登用 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUF18AIW0Y6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-18T14:34:37+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "8363a6ae3e5bb644e4e6",
       "title": "ファミマ、コピー機サービスで36万件の情報漏洩か 印刷情報が流出 - 日本経済新聞",
       "url": "https://www.nikkei.com/article/DGXZQOUC18C6S0Y6A211C2000000/",
@@ -167,6 +310,26 @@
       ]
     },
     {
+      "id": "697f06a9b9d94b06cecc",
+      "title": "「利上げはアホ」今や昔 4回容認の高市首相がはまった二つの誤算：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDK3F5KVDKULFA002M.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-18T09:26:50+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "5b423f16fdcf9a545310",
+      "title": "紬@六角橋 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35376763/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-18T08:39:54+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "439cb07c9067e2be10c7",
       "title": "置き配盗難、原則補償ありません 国交省指針、責任明確化（共同通信） - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/e00cf5a893903e87727a8daae31d60609bca8d23",
@@ -174,6 +337,16 @@
       "publishedAt": "2026-12-18T08:11:10+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "326a43c211a990054b80",
+      "title": "全トヨタ労連、7年ぶり金額要求を明示 ベア1万5000円 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOFD184TS0Y6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-18T07:44:50+00:00",
+      "topics": [
+        "経済"
       ]
     },
     {
@@ -194,6 +367,16 @@
       "publishedAt": "2026-12-18T04:47:51+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "5e9398cbf25141aa2bd5",
+      "title": "先輩の肉 1話 - ジャンプルーキー！",
+      "url": "https://rookie.shonenjump.com/series/TWpXKpZvxfk/TWpXKpZvxfs",
+      "source": "rookie.shonenjump.com",
+      "publishedAt": "2026-12-18T04:26:00+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -313,6 +496,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "25c7bce86c0adc1ab7fd",
+      "title": "【高田馬場】本酒場 満丸 東店｜90分飲み放題！串かつとたこ焼きで大阪気分",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5097.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-12-17T21:27:48+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -1137,6 +1330,16 @@
       "publishedAt": "2026-12-14T23:12:16+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "d150bb7bcfe10b431977",
+      "title": "悪しき習慣を断ち切る｜沖縄と映画と社会と（沖映社）",
+      "url": "https://note.com/okieisha/n/n9afc0d31fb7b",
+      "source": "note.com",
+      "publishedAt": "2026-12-14T23:04:24+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -19282,6 +19485,7 @@
     "49882652529",
     "50019073168",
     "50263780707",
-    "50467713844"
+    "50467713844",
+    "50501350350"
   ]
 }
