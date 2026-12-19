@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-19-18",
+      "generatedAt": "2026-12-19T09:05:35.642Z",
+      "scheduledFor": "2026-12-19T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 15,
+      "items": [
+        {
+          "id": "d1cae150bcd44aeb49dc",
+          "summary": "Googleは、処理速度とコスト効率を重視したAIモデル「Gemini Helium」を発表した。従来のHydrogenを改良し、コーディングや複数の作業の並列処理に対応するほか、Geminiエージェントの標準モデルにも採用される。",
+          "basis": "本文",
+          "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2166278.html"
+        },
+        {
+          "id": "27218514c12666cf958e",
+          "summary": "Googleが新しいAIモデル「Gemini Helium」の提供を世界で順次開始した。無料版のGeminiアプリでも利用でき、記事によると、従来モデルと比べて開発者がAIによる編集を中止・取り消す頻度が減ったという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/"
+        },
+        {
+          "id": "faf91c836cab0956f278",
+          "summary": "消費者庁は、食品衛生法の規格に適合しないおそれがある冷蔵庫の自動製氷機の給水ポンプ部品について、6社による自主回収を案内した。これまでの溶出試験では物質は検出されず、直ちに健康への影響を示す情報は得られていないという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.caa.go.jp/policies/policy/consumer_safety/food_safety/food_safety_portal/article/index.html"
+        },
+        {
+          "id": "9f58564e434ff99ba4c3",
+          "summary": "Metaは、パーソナルAIエージェント「Muse」とリアルタイムに話せる音声会話機能を日本でも提供開始した。旅行の計画や面接練習などに使え、会話に合わせてアバターの表情やジェスチャーが変わるという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html"
+        },
+        {
+          "id": "b58fd1746c3325c6b324",
+          "summary": "国内企業が出資するNoetraは、国産AI開発の「FRONTiaプロジェクト」で大規模言語モデル2種類を開発したと発表した。日本国内の法人・団体に非商用目的で無償提供し、利用には申請が必要となる。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-18-18",
       "generatedAt": "2026-12-18T08:59:19.486Z",
       "scheduledFor": "2026-12-18T18:00:00+09:00",
@@ -433,45 +472,6 @@
           "summary": "技術ブログの筆者が、AIによる分析結果や時系列データを蓄積する方法として、S3とDuckDBを組み合わせた構成を紹介した。日付ごとに保存したデータを必要なときに分析し、他のデータと組み合わせる活用法を解説している。",
           "basis": "本文",
           "sourceUrl": "https://zenn.dev/gamella/articles/4b5cdb7db100fc"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-05-18",
-      "generatedAt": "2026-12-05T09:02:42.410Z",
-      "scheduledFor": "2026-12-05T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 15,
-      "items": [
-        {
-          "id": "2732332fec30c377c0c6",
-          "summary": "技術ブログの筆者は、macOS標準のSSH接続で使われる鍵交換方式を調べ、耐量子暗号が優先されていない状況に気づいたと紹介した。OpenSSHの対応状況を整理し、将来の通信解読に備えた早めの対策について論じている。",
-          "basis": "本文",
-          "sourceUrl": "https://hnw.hatenablog.com/entry/2026/12/04/214758"
-        },
-        {
-          "id": "13b588ba7a1d7052dc4f",
-          "summary": "ナウキャストの隅田氏は、コーディングエージェントを制御する仕組みを自作する意義を技術ブログで解説した。日々の開発で試行錯誤を重ねることが、製品にAIエージェントを組み込む技術の向上にも役立つと述べている。",
-          "basis": "本文",
-          "sourceUrl": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41"
-        },
-        {
-          "id": "cb2f7a1778e14c2aa183",
-          "summary": "NTTデータのローン申し込みシステムへの不正アクセスを受け、同システムを利用する8金融機関が申し込みサービスを停止した。京都銀行の個人ローンサイトでは、利用者1万638人分の氏名や住所などが漏えいしたという。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/"
-        },
-        {
-          "id": "c7fde287e3e7c5407f04",
-          "summary": "AlibabaがAIモデル「Qwen4-35B-A3B」を公開したとGIGAZINEが報じた。公開された説明によると、画像なども扱えるモデルで、全体のパラメーター数は350億、処理時に使うのは30億となっている。",
-          "basis": "本文",
-          "sourceUrl": "https://gigazine.net/news/20261204-qwen4-35b-a3b/"
-        },
-        {
-          "id": "e207bad194f96339ed83",
-          "summary": "市場調査会社Alinea Analyticsによると、2026年11月にSteamで発売されたゲームのうち、同時接続者数が10人を超えた作品は17％だった。記事は新作が急増する一方で、多くの作品が注目を集めにくい状況を伝えている。",
-          "basis": "本文",
-          "sourceUrl": "https://automaton-media.com/articles/newsjp/20261204-482680/"
         }
       ]
     }
