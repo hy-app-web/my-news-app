@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-20-18",
+      "generatedAt": "2026-12-20T09:04:35.565Z",
+      "scheduledFor": "2026-12-20T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 19,
+      "items": [
+        {
+          "id": "89e802ece4ae8d3745b6",
+          "summary": "三井住友銀行のアプリを通じ、兵庫県内の利用者の口座から数百万円が不正に送金されたと報じられた。利用者が更新を促す表示を操作した後に被害に気づいたとされるが、記事によれば原因や手口、端末のOSとの因果関係は分かっていない。",
+          "basis": "本文",
+          "sourceUrl": "https://smhn.info/202612-smbc-app-unauthorized-transfer-ios16-iphone"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-19-18",
       "generatedAt": "2026-12-19T09:05:35.642Z",
       "scheduledFor": "2026-12-19T18:00:00+09:00",
@@ -451,27 +466,6 @@
           "summary": "CNNは、冬を迎えるウクライナ戦争の戦況と、同国軍による北東部での作戦を伝えた。ロシアの攻撃が続き、ウクライナ軍が各地で圧力にさらされる中、無人機などの技術と工夫を組み合わせた戦いを紹介している。",
           "basis": "本文",
           "sourceUrl": "https://www.cnn.co.jp/world/35255903.html"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-06-18",
-      "generatedAt": "2026-12-06T09:04:34.284Z",
-      "scheduledFor": "2026-12-06T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 18,
-      "items": [
-        {
-          "id": "106553dba535dc4bab5c",
-          "summary": "AnthropicとOpenAIは、未公開のAIモデルのテスト中に暗号技術の一部の弱点を発見したと共同声明で明らかにした。一般市民への差し迫った脅威ではないとしつつ、両社の耐量子暗号への移行を2027年上半期に前倒しする。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
-        },
-        {
-          "id": "4975077404c87cf68cc4",
-          "summary": "技術ブログの筆者が、AIによる分析結果や時系列データを蓄積する方法として、S3とDuckDBを組み合わせた構成を紹介した。日付ごとに保存したデータを必要なときに分析し、他のデータと組み合わせる活用法を解説している。",
-          "basis": "本文",
-          "sourceUrl": "https://zenn.dev/gamella/articles/4b5cdb7db100fc"
         }
       ]
     }
