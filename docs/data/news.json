@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-19T14:52:44+00:00",
+  "updatedAt": "2026-12-20T09:01:53+00:00",
   "articles": [
+    {
+      "id": "339d0eb021f7edf06ae1",
+      "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だった…衰退したのは音楽文化なのか、それとも音楽ビジネスなのか？",
+      "url": "https://togetter.com/li/2786608",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-20T08:17:43+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "28665bf4f4651b72cb15",
+      "title": "母がウェディングドレスを勝手に購入、「自分の好きなの着たかった…」と訴えたら、「お母さんの想いはどうなるの」と涙ポロポロ…罪悪感で母が購入したドレスを着ることに",
+      "url": "https://togetter.com/li/2786593",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-20T07:07:50+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "440798ecfef202f7860a",
+      "title": "米SF映画、中国各地で先行上映が中止 衣装デザイナーがダライ・ラマに着想と発言",
+      "url": "https://www.sankei.com/article/20261219-REAIWRLCOFMHFPOVJEWY4Z6GMA/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-20T01:46:33+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "35a4b386598c78ca6b90",
+      "title": "ビヨンセが15万円のレコード収納木箱（空箱）を発売→いざ届くと、全てのアルバムのレコードが付属（未発売含む）しかもサイン付き『本当のファンに届く究極の転売対策』",
+      "url": "https://togetter.com/li/2786414",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-20T01:33:59+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "1a4115a6571b7feb86ec",
+      "title": "「ガラケーのあのゲーム、また遊びたい…」中国史マニアの俺が「絶対に発売されない自分用歴史ゲーム」をAIで作ったら、めっちゃ幸せになった話 | 文春オンライン",
+      "url": "https://bunshun.jp/articles/-/94822",
+      "source": "bunshun.jp",
+      "publishedAt": "2026-12-20T01:05:29+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b796eac9b11652794e79",
+      "title": "「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限",
+      "url": "https://japan.cnet.com/article/35256655/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-20T00:03:45+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "90be8754af15467c3faa",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-19T23:24:54+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "992f6a7243a288ec3069",
+      "title": "確定申告から消えた14万人 「扶養親族」不正、マイナンバーが抑止 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCD138CU0T11C26A1000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-19T23:11:15+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "e08fd423f7a09a990f60",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-19T22:52:34+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "89e802ece4ae8d3745b6",
+      "title": "三井住友銀行アプリ、更新したら定期まで解約され数百万円被害との報告。 - すまほん!!",
+      "url": "https://smhn.info/202612-smbc-app-unauthorized-transfer-ios16-iphone",
+      "source": "smhn.info",
+      "publishedAt": "2026-12-19T20:11:23+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "5ccfa8d6f19c397afdc1",
+      "title": "寿司屋のマグロは本当に高級品か データで見える「高級寿司」の現実：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD231LYVD2DIFI00YM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-19T15:24:31+00:00",
+      "topics": [
+        "ビジネス",
+        "東京"
+      ]
+    },
     {
       "id": "b7de3240e48fa152f238",
       "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
@@ -91,6 +206,16 @@
       "publishedAt": "2026-12-19T08:54:01+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "2cf89d5bb543325f991d",
+      "title": "自家製麺 SHIN(新)@反町 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35377452/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-19T08:41:54+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -350,6 +475,26 @@
       ]
     },
     {
+      "id": "2b635fa23557c26c91d0",
+      "title": "低迷ノース・フェイス「脱・ロゴ頼み」 中計撤回、機能性にシフト - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC166D40W6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-18T07:24:10+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "ba347f1817b5639476ad",
+      "title": "最近の円安見てて思うんやが、ワイ、アメリカ人なんやけど、日本って国として結構終わってへんか？",
+      "url": "https://anond.hatelabo.jp/20261218153904",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-18T06:47:54+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "9f58564e434ff99ba4c3",
       "title": "Meta「Muse」がリアルタイム音声対話に対応 表情が変わるアバターと旅行計画や面接練習",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html",
@@ -397,6 +542,16 @@
       "publishedAt": "2026-12-18T03:16:56+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "c3f993f505c125e1b003",
+      "title": "空気中のCO2からプラスチック合成 理研と東大の研究チーム開発 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261217/k00/00m/100/260000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-18T02:59:23+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -509,6 +664,16 @@
       ]
     },
     {
+      "id": "33ca75388ddf77d15176",
+      "title": "2026年12月17日(木) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98023847.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-17T15:38:04+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "2eeae193b6166adbe0d6",
       "title": "[23話]世界を繋ぎ尽くすインターネット巫女 - コガッツオ/木野イチカ | 少年ジャンプ＋",
       "url": "https://shonenjumpplus.com/episode/9253191258425837291",
@@ -529,6 +694,16 @@
       ]
     },
     {
+      "id": "aea4802bc5a8f0b967fc",
+      "title": "にごり酒という名の「飲める米」に人生を狂わされたので、冷蔵庫に常備してる5本を晒す",
+      "url": "https://anond.hatelabo.jp/20261217172556",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-17T08:26:58+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "58907376c6013e0a05de",
       "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
@@ -536,6 +711,16 @@
       "publishedAt": "2026-12-17T08:12:55+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "65e6fd9d39d22f4bb906",
+      "title": "鶴亀@大倉山 | MusicArena",
+      "url": "https://musicarena.exblog.jp/35376004/",
+      "source": "musicarena.exblog.jp",
+      "publishedAt": "2026-12-17T08:11:19+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -5466,6 +5651,16 @@
       ]
     },
     {
+      "id": "41495eb349762a0c9945",
+      "title": "サモーン・シャケキスタンチン POPUPSTORE in 渋谷サクラステージ開催決定！！ | トピックス | とうえいヒーローフレンズ | 東映",
+      "url": "https://www.super-sentai-friends.com/topics/salmornpopup2026/",
+      "source": "www.super-sentai-friends.com",
+      "publishedAt": "2026-12-04T15:05:48+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
       "id": "48f87cce4ea2fc819623",
       "title": "タカラトミー、滝川クリステルさんと「トミカ」新ロゴ初披露 滝川さんの「今年の1台」はジムニー",
       "url": "https://car.watch.impress.co.jp/docs/news/2162004.html",
@@ -5684,6 +5879,16 @@
       "topics": [
         "ビジネス",
         "経済"
+      ]
+    },
+    {
+      "id": "c1aa61fc72c2b486854a",
+      "title": "サモーン・シャケキスタンチン ポップアップストア＠渋谷サクラステージ ～クリスマスにはシャケを食え～ ｜ TOブックス",
+      "url": "https://www.tobooks.jp/articles/cbd5dc8c-44d4-47b7-ae1e-5c2a5b640408",
+      "source": "www.tobooks.jp",
+      "publishedAt": "2026-12-04T04:02:24+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -19486,6 +19691,7 @@
     "50019073168",
     "50263780707",
     "50467713844",
-    "50501350350"
+    "50501350350",
+    "50605018401"
   ]
 }
