@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-12-20T09:01:53+00:00",
+  "updatedAt": "2026-12-21T10:07:52+00:00",
   "articles": [
+    {
+      "id": "d32fe367ab801054ae9d",
+      "title": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止",
+      "url": "https://gigazine.net/news/20261221-openai-unexpected-goal-drift/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-21T06:47:14+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "6fffa300bd8f2f19a929",
+      "title": "■ 経済指標の改善と経済政策の成功を混同している この記事全体に共通す..",
+      "url": "https://anond.hatelabo.jp/20261221145753",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-21T06:19:50+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "b85b046a811a357eeefa",
+      "title": "買い物を「AIに丸投げ」する時代が来る？ VisaやGoogleが仕掛ける次世代ショッピングの現在地と課題",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/21/news069.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-21T06:07:04+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b00dea7bc67b867312b4",
+      "title": "「日本のマクロ経済政策は驚くほど成功している」は驚くほど分析が雑である",
+      "url": "https://anond.hatelabo.jp/20261221145035",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-21T05:50:47+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "2a43f28e25503318c941",
+      "title": "「東京、このままだと独身高齢者まみれの土地になるよな」歳を取ると地元に帰るのだろうか？身寄りのない老人を大量に抱えて介護はどうする？→東京の未来像に様々な意見",
+      "url": "https://togetter.com/li/2787105",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-21T05:33:38+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "85e8fada4acab4cb1c99",
+      "title": "低遅延/低コストの「Gemini Helium」登場。性能はHydrogen並み",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2166510.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-21T05:24:59+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "eeacfce1a651ad98ea26",
+      "title": "2026年、タコスブーム到来。それでも世界で9100店舗を展開する「タコベル」が日本で増えなかった訳 #エキスパートトピ（三輪大輔） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/expert/articles/8d4370f4963ba91377b0e36ed57283a8589a04cb",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-21T04:37:24+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "2bba509ea0ce77ce735f",
+      "title": "都心中古マンション「下落局面」 値下げ率8.5%はリーマン超え：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDJ25C0VDJULFA00NM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-21T03:47:37+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "e1326d50ea34d7e31432",
+      "title": "撤退したスーパーの跡地が\"宝の山\"になる…ドンキ､ロピア､トライアルが｢居抜き｣で手にした強み（プレジデントオンライン） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/973a183cd5baca7aa1d4ccbc83a63acd783d81cd",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-21T02:30:33+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "3ddbb3478ce37dc97c95",
+      "title": "日本のマクロ経済政策は驚くほど成功している｜八月革命",
+      "url": "https://note.com/clean_macaw118/n/n411b373eb93e",
+      "source": "note.com",
+      "publishedAt": "2026-12-21T02:29:45+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "809e9872c2c05337cd95",
+      "title": "これからは何をどう学ぶ？ 1000記事の学習記録を振り返ってわかった、AIでも変わらない「選び方」と変わった「学び方」 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_991/",
+      "source": "levtech.jp",
+      "publishedAt": "2026-12-21T01:56:10+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "6b1a2e4bd46840e692e1",
+      "title": "牛肉はいつから、なぜ買われなくなったのか：家計調査とCPIで見る肉の買い方｜朝日新聞社 メディア研究開発センター",
+      "url": "https://note.com/asahi_ictrad/n/nc3cf4834f143",
+      "source": "note.com",
+      "publishedAt": "2026-12-21T00:31:31+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "6eb2480783eb4b884dc7",
+      "title": "Anthropic、“AIがコードを書く時代”に向けたRust風新言語「Rattle」公開。プログラムの正しさを実行ファイルのバイト列まで数学的に証明（生成AIクローズアップ） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/21/6073.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-12-21T00:13:29+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "915feb775a9eb9890406",
+      "title": "無印で買い物したあとに外で待ってた妻と合流したら、めっちゃ泣いててめちゃくちゃ焦った→理由を聞いたら、やべぇ女だった",
+      "url": "https://togetter.com/li/2786792",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-20T14:29:13+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "1b8d05a66d8e2d37acf5",
+      "title": "構造化しないUI",
+      "url": "https://baku89.com/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%81%97%E3%81%AA%E3%81%84UI",
+      "source": "baku89.com",
+      "publishedAt": "2026-12-20T12:22:54+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "a08a3999cb5742a77e23",
+      "title": "石破茂前首相「自衛隊には最高の規律と最高の栄誉がなければいけない」 | 文化放送",
+      "url": "https://www.joqr.co.jp/news/article/187808/",
+      "source": "www.joqr.co.jp",
+      "publishedAt": "2026-12-20T08:26:33+00:00",
+      "topics": [
+        "ビジネス",
+        "イベント"
+      ]
+    },
     {
       "id": "339d0eb021f7edf06ae1",
       "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だった…衰退したのは音楽文化なのか、それとも音楽ビジネスなのか？",
@@ -12,6 +182,16 @@
       ]
     },
     {
+      "id": "2211bc2eb08731f7f889",
+      "title": "よみぞめ",
+      "url": "https://yomizome.page/",
+      "source": "yomizome.page",
+      "publishedAt": "2026-12-20T07:57:17+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "28665bf4f4651b72cb15",
       "title": "母がウェディングドレスを勝手に購入、「自分の好きなの着たかった…」と訴えたら、「お母さんの想いはどうなるの」と涙ポロポロ…罪悪感で母が購入したドレスを着ることに",
       "url": "https://togetter.com/li/2786593",
@@ -19,6 +199,16 @@
       "publishedAt": "2026-12-20T07:07:50+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "5758b0e8713b7ee550da",
+      "title": "沖縄本島の南北結ぶ鉄軌道導入へ、沖縄県が政府と協議体設置で調整…渋滞や均衡ある発展課題",
+      "url": "https://www.yomiuri.co.jp/economy/20261220-GYT1T00054/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-20T01:57:39+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -40,6 +230,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "9b57fcbc32c9da5d78cc",
+      "title": "部屋着で買い物来ただけなのに、いきなりポムポムプリンのイベント始まってガチ勢みたいになってんの気まずい「概念コーデ組んできたファン」",
+      "url": "https://togetter.com/li/2786397",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-20T01:12:38+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -879,6 +1079,16 @@
       "publishedAt": "2026-12-16T19:32:07+00:00",
       "topics": [
         "ビジネス"
+      ]
+    },
+    {
+      "id": "08ac6b84f0214aa09fcd",
+      "title": "麺類と心7 泡立つ味噌ラーメン",
+      "url": "https://fairysbible.com/blog-entry-6734.html",
+      "source": "fairysbible.com",
+      "publishedAt": "2026-12-16T18:15:35+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -19692,6 +19902,7 @@
     "50263780707",
     "50467713844",
     "50501350350",
-    "50605018401"
+    "50605018401",
+    "50776906502"
   ]
 }
