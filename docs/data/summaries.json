@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-21-18",
+      "generatedAt": "2026-12-21T09:00:51.681Z",
+      "scheduledFor": "2026-12-21T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 16,
+      "items": [
+        {
+          "id": "1a4115a6571b7feb86ec",
+          "summary": "中国史を専門とする筆者が、昔ガラケーで遊んだ戦略ゲームへの思いから、AIを使って自分用の歴史ゲームを作った経験を紹介した。ネットに残る攻略情報やゲームのデータ、自分が魅力を感じた点をAIに伝えて制作を始めたという。",
+          "basis": "本文",
+          "sourceUrl": "https://bunshun.jp/articles/-/94822"
+        },
+        {
+          "id": "90be8754af15467c3faa",
+          "summary": "Google DeepMindでAIモデルの内部動作を調べる研究チームを率いていたニール・ナンダ氏が退社し、安全性研究が追いついていないとしてAI開発の減速を訴えた。同氏は今後、AIのリスクを評価する非営利組織METRに参加する。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
+        },
+        {
+          "id": "e08fd423f7a09a990f60",
+          "summary": "Anthropicは次期Claude Opusから、大規模言語モデルの事前学習に関する研究での利用を制限すると発表した。自社内の研究用モデルには同じ制限を設けない方針で、技術や権力の集中につながるとの批判も出ている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/"
+        },
+        {
+          "id": "b7f2e5a2a535714a5122",
+          "summary": "開発者が、日本語の音声合成モデル「chibi-tts」と、読みやアクセントを決める「chibi-yomi」を公開した。両モデルはブラウザ内で動作し、紹介ページでは最初に約10MBをダウンロードした後、入力文をサーバーへ送らずに読み上げられる。",
+          "basis": "本文",
+          "sourceUrl": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-20-18",
       "generatedAt": "2026-12-20T09:04:35.565Z",
       "scheduledFor": "2026-12-20T18:00:00+09:00",
@@ -433,39 +466,6 @@
           "summary": "矢野経済研究所は、15～69歳の1万人を対象にした調査から、国内の「オタク」人口を約1966万人と推計した。自認する人と他人からそう呼ばれたことのある人を含み、分野別ではアニメが約608万人で最多だった。",
           "basis": "本文",
           "sourceUrl": "https://www.yano.co.jp/press-release/show/press_id/4265"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-07-18",
-      "generatedAt": "2026-12-07T09:00:36.363Z",
-      "scheduledFor": "2026-12-07T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 16,
-      "items": [
-        {
-          "id": "505314882db5f16f788f",
-          "summary": "NTTデータの技術記事は、攻撃者もAIを利用して攻撃を速める時代のセキュリティ設計を考察した。脆弱性を作らないだけでなく、攻撃が始まった後もシステムを維持できるよう備える必要があると述べている。",
-          "basis": "本文",
-          "sourceUrl": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64"
-        },
-        {
-          "id": "11b82eafea7acb827c1e",
-          "summary": "ブログ「うきさんぽ」の筆者が、東京都立川市の「立川 石ゃ森」でミックスワンタン麺を食べた感想を紹介した。あっさりした醤油スープにエビと肉のワンタンを合わせ、週末の訪問では入店まで約1時間待ったという。",
-          "basis": "本文",
-          "sourceUrl": "https://ukisanpo.hatenablog.com/entry/2026/12/06/203837"
-        },
-        {
-          "id": "825ddf950153490757cf",
-          "summary": "英国の対外情報機関MI6のメトレウェリ長官は、国際会議でAIによる複雑なサイバー混乱の可能性を警告した。AIが能力向上を繰り返す「再帰的自己改善」が目前に迫っていると述べ、開発企業に安全対策の強化を求めた。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/"
-        },
-        {
-          "id": "e516c40ce6f0a1ba11b0",
-          "summary": "CNNは、冬を迎えるウクライナ戦争の戦況と、同国軍による北東部での作戦を伝えた。ロシアの攻撃が続き、ウクライナ軍が各地で圧力にさらされる中、無人機などの技術と工夫を組み合わせた戦いを紹介している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.cnn.co.jp/world/35255903.html"
         }
       ]
     }
