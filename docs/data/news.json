@@ -1,6 +1,201 @@
 {
-  "updatedAt": "2026-12-21T10:07:52+00:00",
+  "updatedAt": "2026-12-22T09:52:03+00:00",
   "articles": [
+    {
+      "id": "bd4be7e0009aea8a3310",
+      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報） - はてなの告知",
+      "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
+      "source": "hatena-announce.hatenastaff.com",
+      "publishedAt": "2026-12-22T08:42:52+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "584ecd63a41e62475b64",
+      "title": "【速報】マイナポータルに不正アクセス、外部通信遮断も影響範囲は調査中",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "publishedAt": "2026-12-22T08:16:18+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "3d215591e3fc5ed7502f",
+      "title": "マイナポータルが不正アクセスを受け、自治体への電子申請などを停止中 急ぐ場合は窓口の利用を",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166841.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-22T05:36:48+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "b490c5a2fce846ea52e6",
+      "title": "Cygames、自社作品内へのAI活用は「現時点で一切ない」株主総会で明言 AI子会社は開発効率化に主軸 | オタク総研",
+      "url": "https://0115765.com/archives/218912",
+      "source": "0115765.com",
+      "publishedAt": "2026-12-22T05:19:25+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0df4e4a09d9954a47f70",
+      "title": "マイナポータル、不正アクセスで一部停止 転居や法人設立手続きに影響 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA222XP0S6A221C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-22T05:06:19+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "3c2394083ab50c6f613e",
+      "title": "「使い捨てアプリ」の時代が来る？ Microsoft「Copilot Code」から読み解く転換点",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-22T04:12:21+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "445e6c56c8731661c0dc",
+      "title": "Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004279/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-22T03:41:32+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ba4b72413e031c1453f7",
+      "title": "サッカー界のバグ？ メッシの「6σ」を23年分のデータで調べてみた｜朝日新聞社 メディア研究開発センター",
+      "url": "https://note.com/asahi_ictrad/n/n639114827716",
+      "source": "note.com",
+      "publishedAt": "2026-12-22T03:33:36+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "9b4063fa5523688aae53",
+      "title": "ファミリーマートの『台湾ルーローまん』を見て困惑する台湾人たち「何なんですかこれ」「台湾にはそもそもこんな食べ物なんてないｗｗ」",
+      "url": "https://togetter.com/li/2787546",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-22T03:13:35+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "6dc2783c7da37a03c883",
+      "title": "私的訓練で３等陸尉死亡、陸上幕僚長が姿勢を大きく転換…会見２時間超・「後手」批判に危機感",
+      "url": "https://www.yomiuri.co.jp/national/20261222-GYT1T00021/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-22T02:06:01+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "235249172229bd31c176",
+      "title": "【創業年順】東京近郊の古典酒場・老舗大衆酒場135選③",
+      "url": "https://waraibuta2.blog.fc2.com/blog-entry-5110.html",
+      "source": "waraibuta2.blog.fc2.com",
+      "publishedAt": "2026-12-21T21:26:17+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "6e6df04902f00807370d",
+      "title": "年末年始の帰省問題：夫の実家に行きたくない妻 - 団塊シニアのひとりごと",
+      "url": "https://se278019.hatenablog.com/entry/2026/12/22/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E5%B8%B0%E7%9C%81%E5%95%8F%E9%A1%8C%EF%BC%9A%E5%A4%AB%E3%81%AE%E5%AE%9F%E5%AE%B6%E3%81%AB%E8%A1%8C%E3%81%8D%E3%81%9F%E3%81%8F%E3%81%AA%E3%81%84%E5%A6%BB",
+      "source": "se278019.hatenablog.com",
+      "publishedAt": "2026-12-21T19:48:35+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "c4354ed4692d2fe6951f",
+      "title": "2026年12月21日(月) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98027427.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-21T17:11:46+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "5e298e13f7048af8fed5",
+      "title": "memo:M1とその審査システムについて｜飯田泰之",
+      "url": "https://note.com/iida_yasuyuki/n/n2128dc9a8537",
+      "source": "note.com",
+      "publishedAt": "2026-12-21T15:36:01+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "896ad140addd5b7abe5b",
+      "title": "「今後も食品の本体価格は毎年約4％ずつ上がり続ける」高市首相が強引に始める“消費減税”が説得力に欠ける理由 | デイリー新潮",
+      "url": "https://www.dailyshincho.jp/article/2026/12211000/",
+      "source": "www.dailyshincho.jp",
+      "publishedAt": "2026-12-21T14:39:31+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "f85503ac0972f2bbe57c",
+      "title": "辺野古基地移設反対は「同志社教育の体現」 転覆事故で学校が独自の検証報告書、内容判明",
+      "url": "https://www.sankei.com/article/20261221-TX3AFCO57RMYTMUHYO6ELAXDIA/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-21T13:06:35+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
+      "id": "5f9d2660108641ae2549",
+      "title": "日本製鉄のUSスチール買収から1年半、「過去20数年で最高の活気」「将来は鉄工所で働く」と街に大きな変化が…日米関係にとって「最善のシナリオ」では",
+      "url": "https://togetter.com/li/2787262",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-21T12:30:55+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "d77d33cbe1dfa4c7323f",
+      "title": "ぴあが新木場に約6000人規模のライブホール開発、大阪の森之宮アリーナ計画にも参画 - 音楽ナタリー",
+      "url": "https://natalie.mu/music/news/704036",
+      "source": "natalie.mu",
+      "publishedAt": "2026-12-21T09:27:05+00:00",
+      "topics": [
+        "ビジネス",
+        "東京"
+      ]
+    },
+    {
+      "id": "c19a70e7fd476c4de5e1",
+      "title": "【独自】小泉防衛相への内部報告メール入手「自衛官が逮捕されその旨が報道される可能性もある」などの文面 「私的訓練」陸自隊員死亡（2026年12月21日掲載）｜日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/politics/f52b31f3c9d347fab496f1c7a63eb739",
+      "source": "news.ntv.co.jp",
+      "publishedAt": "2026-12-21T08:25:03+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
     {
       "id": "d32fe367ab801054ae9d",
       "title": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止",
@@ -104,6 +299,16 @@
       "topics": [
         "経済",
         "バズ"
+      ]
+    },
+    {
+      "id": "04f7d44c3954270a9cc1",
+      "title": "本を捨てられない夫婦が“街に本棚”を開いたら、思いがけない広がりに。東京・杉並「蔵書室ふもと」の自由な居場所づくり - 天然生活web",
+      "url": "https://tennenseikatsu.jp/_ct/17879485/p2",
+      "source": "tennenseikatsu.jp",
+      "publishedAt": "2026-12-21T02:25:36+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -19903,6 +20108,7 @@
     "50467713844",
     "50501350350",
     "50605018401",
-    "50776906502"
+    "50776906502",
+    "51026940932"
   ]
 }
