@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-22-18",
+      "generatedAt": "2026-12-22T08:59:29.843Z",
+      "scheduledFor": "2026-12-22T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 14,
+      "items": [
+        {
+          "id": "6fffa300bd8f2f19a929",
+          "summary": "経済政策を評価する際、経済指標が改善したという事実だけで政策が成功したと結論づけることはできない、と匿名の筆者が論じている。政策がなかった場合との比較や外部環境の影響、副作用と持続可能性の検討が必要だと主張する。",
+          "basis": "本文",
+          "sourceUrl": "https://anond.hatelabo.jp/20261221145753"
+        },
+        {
+          "id": "b85b046a811a357eeefa",
+          "summary": "AIエージェントが利用者と通販サイトの間に入り、商品の選択から決済までを仲介する「エージェンティック・コマース」を解説している。VisaやGoogleなどが進める仕組みを紹介し、金銭的なリスクや利用者による制御、店舗側の対応も課題に挙げた。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/21/news069.html"
+        },
+        {
+          "id": "809e9872c2c05337cd95",
+          "summary": "1000本以上の学習記録を振り返ったエンジニアが、AI時代の学び方を紹介した。学ぶ対象は仕事を深められることと興味のあることを軸に選び続ける一方、AIで自分に合った教材を作れるようになり、理解する方法が変わったと述べている。",
+          "basis": "本文",
+          "sourceUrl": "https://levtech.jp/media/detail_991/"
+        },
+        {
+          "id": "6b1a2e4bd46840e692e1",
+          "summary": "朝日新聞社の研究担当者が家計調査と物価指数を分析し、牛肉の購入量は2021年秋から豚肉や鶏肉と異なって減少し始めたと報告した。輸入牛肉の値上がり時期と重なる一方、他の要因を切り分けておらず因果関係は断定できないとしている。",
+          "basis": "本文",
+          "sourceUrl": "https://note.com/asahi_ictrad/n/nc3cf4834f143"
+        },
+        {
+          "id": "1b8d05a66d8e2d37acf5",
+          "summary": "制作者が、素材やメモを厳密に階層化せず自由に配置できるUIの考え方を紹介している。制作初期には整理を強いる操作が発想を妨げることがあるとし、タイムラインへの手書きや二次元での素材配置などを例に挙げた。",
+          "basis": "本文",
+          "sourceUrl": "https://baku89.com/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%81%97%E3%81%AA%E3%81%84UI"
+        },
+        {
+          "id": "a08a3999cb5742a77e23",
+          "summary": "石破茂前首相が文化放送の番組に出演し、陸上自衛隊の私的訓練を巡る問題について語った。事案が格闘技イベントとして大臣に伝えられた経緯に疑問を示し、自衛隊には高い規律と栄誉が必要だとの考えを述べた。",
+          "basis": "本文",
+          "sourceUrl": "https://www.joqr.co.jp/news/article/187808/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-21-18",
       "generatedAt": "2026-12-21T09:00:51.681Z",
       "scheduledFor": "2026-12-21T18:00:00+09:00",
@@ -433,39 +478,6 @@
           "summary": "Penguin Solutionsは、DDR4メモリをDDR5対応サーバーで活用できるCXL 2.0の拡張カードを発表した。最大8枚のDDR4メモリを搭載でき、合計容量は最大1TBで、AI推論などの用途を想定している。",
           "basis": "本文",
           "sourceUrl": "https://www.gdm.or.jp/pressrelease/2026/1208/663787"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-08-18",
-      "generatedAt": "2026-12-08T08:59:15.044Z",
-      "scheduledFor": "2026-12-08T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 16,
-      "items": [
-        {
-          "id": "55ed14c4b695246a3757",
-          "summary": "ITmediaは、台湾の元デジタル担当大臣オードリー・タン氏への2025年のインタビューを再掲載した。タン氏は組織の指標に睡眠時間を挙げ、意見の違いを生かす多元性や、技術との協働による可能性を語っている。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html"
-        },
-        {
-          "id": "8be8f9813157c54217bc",
-          "summary": "GoogleとMozillaは、楕円曲線暗号「P-256」で署名された認証局の証明書について、信頼を段階的に停止する方針を示した。GIGAZINEによると、Googleは2027年3月15日から対象のCA証明書を信頼しない予定だ。",
-          "basis": "本文",
-          "sourceUrl": "https://gigazine.net/news/20261207-google-mozilla-p-256/"
-        },
-        {
-          "id": "facda01884a27435aded",
-          "summary": "ロシアの神経技術企業が、脳に装置を埋め込んだハトを遠隔操作し、航空写真を撮影できると主張している。CNNによると、主張は独立機関による検証を受けておらず、専門家から科学的な信頼性や動物福祉への疑問が出ている。",
-          "basis": "本文",
-          "sourceUrl": "https://www.cnn.co.jp/world/35255940.html"
-        },
-        {
-          "id": "41f1c96b688231285ab4",
-          "summary": "矢野経済研究所は、15～69歳の1万人を対象にした調査から、国内の「オタク」人口を約1966万人と推計した。自認する人と他人からそう呼ばれたことのある人を含み、分野別ではアニメが約608万人で最多だった。",
-          "basis": "本文",
-          "sourceUrl": "https://www.yano.co.jp/press-release/show/press_id/4265"
         }
       ]
     }
