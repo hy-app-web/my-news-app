@@ -1,6 +1,163 @@
 {
-  "updatedAt": "2026-12-22T09:52:03+00:00",
+  "updatedAt": "2026-12-23T09:37:09+00:00",
   "articles": [
+    {
+      "id": "5ba65dab6d73d14450d5",
+      "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-23T07:22:47+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "81598d7c341c1b0cf587",
+      "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
+      "url": "https://note.com/ikora/n/n690011fc49a1",
+      "source": "note.com",
+      "publishedAt": "2026-12-23T03:43:39+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "018c6a443877cb1f5671",
+      "title": "国民民主・伊藤氏「命を失うような平和教育ならぜひ萎縮を」 共産・吉良氏「異議がある」",
+      "url": "https://www.sankei.com/article/20261223-NIATREL3GNFDXIQPN3NMSQ4JKM/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-23T02:34:50+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "b096959a1e262eb765ab",
+      "title": "うなぎの陰に隠れた浜名湖の裏名物『牡蠣かば丼』を初体験 カキフライよりも食べてみてほしい",
+      "url": "https://dailyportalz.jp/kiji/kaki-kaba-don",
+      "source": "dailyportalz.jp",
+      "publishedAt": "2026-12-23T02:16:25+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "8d791dfdac602343fc76",
+      "title": "Webメディア「りっすん」更新終了のお知らせ - りっすん by イーアイデム",
+      "url": "https://www.e-aidem.com/ch/listen/entry/2026/12/23/103000",
+      "source": "www.e-aidem.com",
+      "publishedAt": "2026-12-23T02:00:13+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "a3791564a6f12b882109",
+      "title": "テックカンファレンス協賛は、企業の事情だけでは設計できない",
+      "url": "https://zenn.dev/haru0510/articles/1854ebec82e7f3",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-23T01:43:14+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "c8c656fef753b8d89eba",
+      "title": "【速報】複数の日銀委員から早期利上げ求める声",
+      "url": "https://www.47news.jp/15419859.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-23T01:19:51+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "96ce79aa308f111f61a1",
+      "title": "ウクライナ債務「持続不可能」とＩＭＦ警告、16億ドルの融資承認 | ニューズウィーク日本版 オフィシャルサイト",
+      "url": "https://www.newsweekjapan.jp/articles/-/344210?display=b",
+      "source": "www.newsweekjapan.jp",
+      "publishedAt": "2026-12-22T23:47:23+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "a8330ec57892908a2f71",
+      "title": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/23/6109.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-12-22T22:52:19+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "3d4f973c4eed7ebf836c",
+      "title": "今日の料理 第203回 2026/12/4～12/9",
+      "url": "https://fairysbible.com/blog-entry-6740.html",
+      "source": "fairysbible.com",
+      "publishedAt": "2026-12-22T16:52:42+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "5bdc0da11ea4534ee741",
+      "title": "2026年12月22日(火) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98028232.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-22T16:48:38+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "a93913aa5e5986feb243",
+      "title": "「マイナポータル」に不正アクセス、転出届やパスポート申請などのサービス停止…復旧のめど立たず",
+      "url": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00391/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-22T12:57:42+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "313d6b3c730735c4f749",
+      "title": "卒論俺一人だけ一発OKだった。教授が「4年生の98％がAIを使ってる」という統計を出してきて、AI判定出た人は全部消してやり直しに→教授の判断もかなり危ういのでは？",
+      "url": "https://togetter.com/li/2787735",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-22T12:31:10+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "8ab8fb5ac6e4dec220e6",
+      "title": "あいの風とやま鉄道、運賃引き上げへ検討開始 28年度めど - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCC2229Y0S6A221C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-22T12:06:18+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "e391048d15af5c609700",
+      "title": "小泉防衛相「格闘技イベント」発言は「十分な知識なかった」 | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/010/240000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-22T09:14:33+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
     {
       "id": "bd4be7e0009aea8a3310",
       "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報） - はてなの告知",
@@ -12,6 +169,16 @@
       ]
     },
     {
+      "id": "0955ea4cddf97ff08de4",
+      "title": "外国人の生活保護「日本人より通りやすさを感じる」 参政党の沖縄市議、根拠示さず発言 市は「日本人への保護に準じて判断」 | 沖縄タイムス＋プラス",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1993874",
+      "source": "www.okinawatimes.co.jp",
+      "publishedAt": "2026-12-22T08:17:58+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
       "id": "584ecd63a41e62475b64",
       "title": "【速報】マイナポータルに不正アクセス、外部通信遮断も影響範囲は調査中",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html",
@@ -19,6 +186,16 @@
       "publishedAt": "2026-12-22T08:16:18+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "6228522a4a524efd1f8a",
+      "title": "関文科相「結論ありき不適切」 辺野古移設反対「同志社教育の体現」報告書の提出を要求",
+      "url": "https://www.sankei.com/article/20261222-QKMJX7QR5JCCZKPVNF3SX7WBNI/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-22T05:55:20+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -102,6 +279,27 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "d65570c374045e8868c1",
+      "title": "ユニクロの「自動化倉庫」がスゴイ 「人員9割減」「0歩でピッキング」──中では何が起きているのか？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/22/news015.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-21T23:45:53+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
+    {
+      "id": "bec63c40ab92bb78af83",
+      "title": "「何かをやりだしたら怖い」と思っていたが…陸自「私的訓練」死亡事件で露呈した、小泉進次郎防衛相「何もしないことの怖さ」 | 文春オンライン",
+      "url": "https://bunshun.jp/articles/-/94900",
+      "source": "bunshun.jp",
+      "publishedAt": "2026-12-21T21:37:18+00:00",
+      "topics": [
+        "ビジネス",
+        "イベント"
       ]
     },
     {
@@ -897,6 +1095,16 @@
       "publishedAt": "2026-12-18T06:47:54+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "09a867ed1dae836200cd",
+      "title": "日本初、Museのポップアップイベント「Meet your Muse」を12月23日から東京・六本木で開催 | Metaについて",
+      "url": "https://about.fb.com/ja/news/2026/12/meet-your-muse/",
+      "source": "about.fb.com",
+      "publishedAt": "2026-12-18T06:28:38+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -20109,6 +20317,7 @@
     "50501350350",
     "50605018401",
     "50776906502",
-    "51026940932"
+    "51026940932",
+    "51299645439"
   ]
 }
