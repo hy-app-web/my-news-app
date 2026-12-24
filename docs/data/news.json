@@ -1,6 +1,162 @@
 {
-  "updatedAt": "2026-12-23T09:37:09+00:00",
+  "updatedAt": "2026-12-24T09:53:08+00:00",
   "articles": [
+    {
+      "id": "a43d95ad9c8fc5cb575d",
+      "title": "(令和8年12月24日)株式会社ＣＲＯＳＳ ＦＭに対する勧告について | 公正取引委員会",
+      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html/",
+      "source": "www.jftc.go.jp",
+      "publishedAt": "2026-12-24T07:48:41+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "35aa2bc4bcccd4cde607",
+      "title": "コンサルはギュられるのかマッキンゼーとチュアの友人に聞いてみた結果｜納豆🔩@Z世代上京上昇エリサラの憂鬱",
+      "url": "https://note.com/natto1919/n/n9f153758a223",
+      "source": "note.com",
+      "publishedAt": "2026-12-24T07:13:48+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "c9d3d8d8db930003af14",
+      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
+      "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-24T05:06:03+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "420d5d72815353f8b023",
+      "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-24T04:56:04+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "33d45cd87d03bccb4158",
+      "title": "スポーツ配信ＤＡＺＮ、事業売却など模索＝関係筋｜ロイター",
+      "url": "https://www.reuters.com/jp/economy/industry/ASC7UJ3CCNLJFCX6QQEKP5RXJA-2026-12-24/",
+      "source": "www.reuters.com",
+      "publishedAt": "2026-12-24T03:43:00+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "3ff2213f55d0af20bbda",
+      "title": "A Sonnet for Another Machine | OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "openai.com",
+      "publishedAt": "2026-12-24T03:02:35+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "23f166a7e9b3d306a9d5",
+      "title": "会社の忘年会の幹事を担当して余った金額が4000円、幹事をやった自分へのご褒美として自己判断で4000円を頂いたら、横領したことにされてクビになりそう…会社がおかしい？",
+      "url": "https://togetter.com/li/2788540",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-23T22:56:26+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "0dc7fbc90958c2ccffae",
+      "title": "トヨタ・日産提携交渉 車産業の危機、70年来のライバル近づける - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC23AWD0T21C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-23T21:49:23+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "11ea47580565dc4a0fba",
+      "title": "救急車断った母親、盲腸で13時間放置の会計士 米国の救急医療に限界 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN0901D0Z01C26A0000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-23T19:24:16+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "6a86faeb5fe626fec74d",
+      "title": "2026年12月23日(水) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98029091.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-23T15:45:19+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "1ed048824c54b976827c",
+      "title": "【速報】同志社、教育の中立性検証案を遺族に提示",
+      "url": "https://www.47news.jp/15424195.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-23T13:57:41+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
+      "id": "fdc205117a8937956185",
+      "title": "「物価高はもちろんつらいけれど、物の質が落ちていることが何よりもこたえる」値段は上がっているのに、品質は下がっていることがここ最近は顕著に増えた",
+      "url": "https://togetter.com/li/2788339",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-23T13:26:30+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
+    {
+      "id": "33c04c29951dc9865214",
+      "title": "【速報】沖縄で180万人がPFAS汚染恐れと米紙",
+      "url": "https://www.47news.jp/15423686.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-23T12:27:37+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
+      "id": "5d34457b8e2195c9ec72",
+      "title": "北陸地方を中心に人気があるローカルチェーン「8番らーめん」だが、いつの間にかタイで180店舗を展開しており、もはや日本国内より多い模様",
+      "url": "https://togetter.com/li/2788382",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-23T12:19:57+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "f93b664f620c4d67958d",
+      "title": "「同志社の教育」とは｜辺野古ボート転覆事故遺族メモ",
+      "url": "https://note.com/beloved_tomoka/n/n1a89fc40be5c",
+      "source": "note.com",
+      "publishedAt": "2026-12-23T09:51:36+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
     {
       "id": "5ba65dab6d73d14450d5",
       "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
@@ -9,6 +165,16 @@
       "publishedAt": "2026-12-23T07:22:47+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "66dd6e24efd8493ea753",
+      "title": "スペースXが「スターシップ」第16回飛行試験でブースターに続き宇宙船のキャッチに成功 初の完全回収を達成",
+      "url": "https://sorae.info/space/20261223-starship-16.html",
+      "source": "sorae.info",
+      "publishedAt": "2026-12-23T04:48:25+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -21,6 +187,26 @@
         "AI",
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "4e83bfce309da3bfc0c1",
+      "title": "『ロウリーズ・ザ・プライムリブ』のランチ限定「サラダ＆デザートバー（税込3000円）」が豪華すぎて感動！ メイン料理が必要ないレベル",
+      "url": "https://rocketnews24.com/2026/12/23/2882955/",
+      "source": "rocketnews24.com",
+      "publishedAt": "2026-12-23T03:27:18+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "258db278e791f08428f7",
+      "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita",
+      "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
+      "source": "qiita.com",
+      "publishedAt": "2026-12-23T02:40:55+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -146,6 +332,16 @@
       "publishedAt": "2026-12-22T12:06:18+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "d8de767adb3d58943cba",
+      "title": "「マイナポータル」一部停止 不正アクセス、影響調査",
+      "url": "https://www.47news.jp/15415894.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-22T09:32:33+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -279,6 +475,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "ce45337355ec8ece9f3b",
+      "title": "走る下北沢から、座る阿佐ヶ谷へ。移り住んで魅了された、この街の人、景色、酒場。｜姫乃たま - SUUMOタウン",
+      "url": "https://suumo.jp/town/entry/asagaya-himeno/",
+      "source": "suumo.jp",
+      "publishedAt": "2026-12-22T02:00:11+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -20318,6 +20524,7 @@
     "50605018401",
     "50776906502",
     "51026940932",
-    "51299645439"
+    "51299645439",
+    "51559787166"
   ]
 }
