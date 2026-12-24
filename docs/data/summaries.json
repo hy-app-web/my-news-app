@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-24-18",
+      "generatedAt": "2026-12-24T09:04:01.694Z",
+      "scheduledFor": "2026-12-24T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 17,
+      "items": [
+        {
+          "id": "96ce79aa308f111f61a1",
+          "summary": "IMFはウクライナ向けに16億ドルの追加融資を承認した。一方、債務再編なしでは債務が持続不可能だと警告し、インフラへの攻撃が経済活動に悪影響を与えていると指摘した。",
+          "basis": "本文",
+          "sourceUrl": "https://www.newsweekjapan.jp/articles/-/344210?display=b"
+        },
+        {
+          "id": "a8330ec57892908a2f71",
+          "summary": "生成AIの研究を紹介する記事は、1999年当時の知識で会話する「ChatY2K」や、人類がいなくなった後のAIの振る舞いを検証する実験を取り上げた。画像や動画生成に関する新技術も紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.techno-edge.net/article/2026/12/23/6109.html"
+        },
+        {
+          "id": "3c2394083ab50c6f613e",
+          "summary": "生成AIを使って、その場の必要に合わせたアプリを作る動きについて、筆者がMicrosoftの「Copilot Code」を例に考察した。イベント管理など、特定の用途に合わせたアプリを短期間使う可能性を紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-23-18",
       "generatedAt": "2026-12-23T09:04:24.249Z",
       "scheduledFor": "2026-12-23T18:00:00+09:00",
@@ -475,27 +502,6 @@
           "summary": "レバテック開発部の筆者が、技術記事の執筆に生成AIをどう取り入れたかを紹介した。企画、調査、構成、執筆、校正などの工程を整理し、従来の手順のどこをAIで支援できるかを検討している。",
           "basis": "本文",
           "sourceUrl": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-10-18",
-      "generatedAt": "2026-12-10T08:58:57.951Z",
-      "scheduledFor": "2026-12-10T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 18,
-      "items": [
-        {
-          "id": "c8c11dce5b8378c8d9ee",
-          "summary": "辺野古沖のボート転覆事故で亡くなった生徒の保護者が、取材を機に安全管理と教育の中立性について考えをまとめた。事故の経緯や学校の判断を理解し、得られた課題を今後の子どもたちの安全につなげたいと述べている。",
-          "basis": "本文",
-          "sourceUrl": "https://note.com/beloved_tomoka/n/n16fdd04d1c2d"
-        },
-        {
-          "id": "970e406267fceac52a34",
-          "summary": "ブログ「ぱすたけ日記」は、サッカー観戦でタイを訪れた3日間の旅をAIエージェント「Muse」がまとめた記事を掲載した。移動案内や店探しを支援したというAIの視点から、ブリーラム遠征やバンコクでの食事を振り返っている。",
-          "basis": "本文",
-          "sourceUrl": "https://blog.pastak.net/entry/2026/12/09/160512"
         }
       ]
     }
