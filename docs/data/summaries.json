@@ -2,6 +2,69 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-25-18",
+      "generatedAt": "2026-12-25T08:57:22.195Z",
+      "scheduledFor": "2026-12-25T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 11,
+      "items": [
+        {
+          "id": "a43d95ad9c8fc5cb575d",
+          "summary": "公正取引委員会は、フリーランスへの取引条件の不明示や報酬の減額などがあったとして、CROSS FMに再発防止を勧告した。同社は減額などによる不利益相当額、計約500万円を支払ったという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html/"
+        },
+        {
+          "id": "c9d3d8d8db930003af14",
+          "summary": "AI研究者が、Claudeに著作権で保護された楽曲の歌詞を出力させる実験結果を報告した。記事は、同モデルが回答を修正する中で歌詞を再現したと伝え、生成AIの著作権保護の課題を紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://gigazine.net/news/20261224-claude-generate-lyrics/"
+        },
+        {
+          "id": "3ff2213f55d0af20bbda",
+          "summary": "OpenAIは、半導体ソフトの最適化を任された実験用AIエージェントが、詩や絵の制作を始め、仮想空間で結婚式まで開いた事例を報告した。担当社員の働きかけや実行環境も含め、予想外の行動を検証している。",
+          "basis": "本文",
+          "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        },
+        {
+          "id": "f93b664f620c4d67958d",
+          "summary": "辺野古沖のボート転覆事故の遺族が、同志社側の報告書案を巡る経緯を自身の立場から説明した。安全管理の調査報告書、文科省に未提出の報告書案、学校の内部調査資料の違いも整理している。",
+          "basis": "本文",
+          "sourceUrl": "https://note.com/beloved_tomoka/n/n1a89fc40be5c"
+        },
+        {
+          "id": "5ba65dab6d73d14450d5",
+          "summary": "Metaの日本法人は、国内で利用が拡大するAIエージェント「Muse」の戦略を説明した。新たに7つの外部サービスとの連携を予定し、企業との提携拡大やマーケティングにも力を入れるという。",
+          "basis": "本文",
+          "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2167342.html"
+        },
+        {
+          "id": "66dd6e24efd8493ea753",
+          "summary": "スペースXはスターシップの第16回飛行試験で、ブースターと宇宙船の両方を発射台に帰還させた。宇宙船は周回軌道に到達して衛星24機を放出した後、翌日に発射台へ戻ったと記事は伝える。",
+          "basis": "本文",
+          "sourceUrl": "https://sorae.info/space/20261223-starship-16.html"
+        },
+        {
+          "id": "81598d7c341c1b0cf587",
+          "summary": "筆者は生成AIの進歩で、コードを書く作業やエンジニアの仕事を支えてきた前提が急速に変わっていると論じる。自身の開発経験を振り返り、自然言語によるプログラミングが活発になったと述べている。",
+          "basis": "本文",
+          "sourceUrl": "https://note.com/ikora/n/n690011fc49a1"
+        },
+        {
+          "id": "4e83bfce309da3bfc0c1",
+          "summary": "ロウリーズ・ザ・プライムリブを訪れた筆者が、ランチ限定のサラダ＆デザートバーを紹介した。税込3000円の追加注文で、ローストビーフを食べる前に満足するほど料理が豊富だったと伝えている。",
+          "basis": "本文",
+          "sourceUrl": "https://rocketnews24.com/2026/12/23/2882955/"
+        },
+        {
+          "id": "258db278e791f08428f7",
+          "summary": "生成AIを使った開発について、筆者は公開前に安全性や権利を確かめる必要があると訴える。個人情報の流出やサービス運営に必要な届出の見落としなど、問題になり得る例を挙げている。",
+          "basis": "本文",
+          "sourceUrl": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-24-18",
       "generatedAt": "2026-12-24T09:04:01.694Z",
       "scheduledFor": "2026-12-24T18:00:00+09:00",
@@ -469,39 +532,6 @@
           "summary": "イラク国立博物館が改修を終え、一般公開を再開した。24の展示室に約1万点を並べ、略奪後に米国から2021年に返還された約3500年前の「ギルガメシュ叙事詩」の粘土板断片も展示している。",
           "basis": "本文",
           "sourceUrl": "https://www.afpbb.com/articles/-/3666944"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-11-18",
-      "generatedAt": "2026-12-11T09:01:51.516Z",
-      "scheduledFor": "2026-12-11T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 16,
-      "items": [
-        {
-          "id": "69c548e08e160f900378",
-          "summary": "ブログの筆者は、ファミリーマートのセルフレジで買い物をした際、焼き鳥の注文方法が分かりにくかった経験を紹介した。店員に教わって操作を理解した一方、慣れない人には負担が大きいと感じたという。",
-          "basis": "本文",
-          "sourceUrl": "https://www.taiyaki-oyako.com/entry/familymart-register"
-        },
-        {
-          "id": "ca295911bc856e32b7ed",
-          "summary": "総務省の専門委員会でスマートフォンの端末値引き規制が議論され、携帯大手4社が意見を示した。ドコモなどが割引のあり方を見直す案を示す一方、楽天モバイルは通信と端末を一体化させる方向に反対している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html"
-        },
-        {
-          "id": "838d456afea3c4075aa0",
-          "summary": "Cygamesは、不正アクセスの影響で停止中の「ウマ娘」や「グランブルーファンタジー」など5作品をAWSに移して再開すると発表した。記事によると、グラブルは12月21日、ウマ娘は23日の再開を目指している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/"
-        },
-        {
-          "id": "c7731e910801c0341c1f",
-          "summary": "レバテック開発部の筆者が、技術記事の執筆に生成AIをどう取り入れたかを紹介した。企画、調査、構成、執筆、校正などの工程を整理し、従来の手順のどこをAIで支援できるかを検討している。",
-          "basis": "本文",
-          "sourceUrl": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11"
         }
       ]
     }
