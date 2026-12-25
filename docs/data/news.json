@@ -1,6 +1,197 @@
 {
-  "updatedAt": "2026-12-24T09:53:08+00:00",
+  "updatedAt": "2026-12-25T09:55:18+00:00",
   "articles": [
+    {
+      "id": "d0d0501c46ecd47d6885",
+      "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+      "source": "piyolog.hatenadiary.jp",
+      "publishedAt": "2026-12-25T07:04:32+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6643c5d4132a6dd4924e",
+      "title": "「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-25T06:28:54+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b0bc69c06798be6b0d68",
+      "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-25T04:41:36+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "b4216d8a479ec21434fa",
+      "title": "家族全員インフルエンザで誰もケーキを受け取りに行けず→お金は後日払うのでキャンセルさせてと電話した時のお店の対応がこちら",
+      "url": "https://togetter.com/li/2789269",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-25T03:58:38+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "aa43dd93e1e7a0cc9d0f",
+      "title": "僕もAIも高速なコードを書く | gihyo.jp",
+      "url": "https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding",
+      "source": "gihyo.jp",
+      "publishedAt": "2026-12-25T03:45:18+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "e0150eeab8a1f3263342",
+      "title": "Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆",
+      "url": "https://note.com/mul73/n/n08ef10fec121",
+      "source": "note.com",
+      "publishedAt": "2026-12-25T03:41:10+00:00",
+      "topics": [
+        "AI",
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "dc20182f3f4f09332149",
+      "title": "【速報】減税10兆円財源明示考えていないと財務相",
+      "url": "https://www.47news.jp/15432288.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-25T03:29:37+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "62c914422cd40ab2d64e",
+      "title": "老舗ISP「ベッコアメ」「3Web」が相次いでサービス終了を発表。32年の歴史に幕【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167995.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-25T03:25:41+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "dddb1aa6f961186d05ff",
+      "title": "単行本4000円時代が来る前に――出版流通の取引条件見直しがもたらすもの｜田中裕士",
+      "url": "https://note.com/yomitaina/n/ne36e3a1a25e6",
+      "source": "note.com",
+      "publishedAt": "2026-12-25T01:17:35+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "0b08cbe9dae3e2d28b94",
+      "title": "「子供とのクリスマス、いつか終わりが来るから楽しんで！！！！！」あたしンち公式がクリスマス回を公開して“あの日の母”に思いを馳せて涙…母になって心に沁みるヒトも",
+      "url": "https://togetter.com/li/2789165",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-25T01:04:14+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "b41cc6f48ef24a899623",
+      "title": "退職の送別会を上司の自宅で開催、食物アレルギー持ちなので配慮してもらい手料理を頑張ってくれたが、アレルゲン祭りの料理が…→調味料や加工品への配慮不足が原因か？",
+      "url": "https://togetter.com/li/2789109",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-25T01:00:21+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "0da8cc7090e5e357b38e",
+      "title": "我が家のクリスマスはここ数年コージーコーナーの『クリスマスショコラ6号』を買い続けているが、2020年から今年までの値段の変遷がこれ「ひっ本当に今年やばいんだね」",
+      "url": "https://togetter.com/li/2789143",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-25T00:45:30+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "f0978925901f0475aa03",
+      "title": "コンサートホールで一番良い席はどこ？｜朝日新聞社 メディア研究開発センター",
+      "url": "https://note.com/asahi_ictrad/n/n33d645bc4d5e",
+      "source": "note.com",
+      "publishedAt": "2026-12-24T23:46:18+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "8951373f811ccee0b829",
+      "title": "父なしで姉の自分も働いてるカツカツな家計なのに中学1年生の弟がキャリア決済でTikTokに20万円程度課金していたことが判明…返金の連絡をはじめアドバイスが集まる",
+      "url": "https://togetter.com/li/2789118",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-24T23:41:42+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "f9cb838dafa8118578ab",
+      "title": "「クッキングパパ」 国民的健全グルメ漫画における妖艶なる妻・荒岩虹子のウッフン・アッハンシーンを堪能する",
+      "url": "https://ablackleaf.com/archives/nijiko.html",
+      "source": "ablackleaf.com",
+      "publishedAt": "2026-12-24T21:54:20+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "fa1a71ae81b0392787ed",
+      "title": "カナダの人たちに聞きたいんだけど、昔ホームステイしたときに、白ご飯にパイナップルをのせただけのパイナップル丼が出されたんだけど、これってカナダでは一般的な料理なの？",
+      "url": "https://togetter.com/li/2788975",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-24T17:12:10+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "dbb40d1cd42f73feec4b",
+      "title": "[24話]世界を繋ぎ尽くすインターネット巫女 - コガッツオ/木野イチカ | 少年ジャンプ＋",
+      "url": "https://shonenjumpplus.com/episode/9253191258425838561",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-24T15:00:38+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "94cafd8b4257c68094f9",
+      "title": "1日7時間の質疑は「人間の集中力の限界を超える」 自民が首相の国会出席を減らす「改革」提言：東京新聞デジタル",
+      "url": "https://www.tokyo-np.co.jp/article/537271",
+      "source": "www.tokyo-np.co.jp",
+      "publishedAt": "2026-12-24T12:02:57+00:00",
+      "topics": [
+        "東京"
+      ]
+    },
     {
       "id": "a43d95ad9c8fc5cb575d",
       "title": "(令和8年12月24日)株式会社ＣＲＯＳＳ ＦＭに対する勧告について | 公正取引委員会",
@@ -335,11 +526,31 @@
       ]
     },
     {
+      "id": "f642624354931383f0bc",
+      "title": "「マイナポータル」に不正アクセス、自治体への電子申請など停止 急ぎの手続きは窓口へ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167039.html",
+      "source": "k-tai.watch.impress.co.jp",
+      "publishedAt": "2026-12-22T10:24:41+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "d8de767adb3d58943cba",
       "title": "「マイナポータル」一部停止 不正アクセス、影響調査",
       "url": "https://www.47news.jp/15415894.html",
       "source": "www.47news.jp",
       "publishedAt": "2026-12-22T09:32:33+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "41d965424467942ea2b4",
+      "title": "AIが勝手に「集団結婚式」開催、「娘」も開発 自己保存図る動き？：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDQ13K9VDQUHBI00CM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-22T09:31:03+00:00",
       "topics": [
         "テクノロジー"
       ]
@@ -20525,6 +20736,7 @@
     "50776906502",
     "51026940932",
     "51299645439",
-    "51559787166"
+    "51559787166",
+    "51766394696"
   ]
 }
