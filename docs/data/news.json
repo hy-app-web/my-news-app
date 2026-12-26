@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-12-25T09:55:18+00:00",
+  "updatedAt": "2026-12-26T09:28:14+00:00",
   "articles": [
+    {
+      "id": "39261154cc20bbbee2c9",
+      "title": "AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」",
+      "url": "https://togetter.com/li/2789917",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-26T07:19:59+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4504d8c6393dc9abe3c7",
+      "title": "イオンで5000円のケーキが1000円だったから買ってみたら1000円が妥当に思えるケーキでびっくり…版権料や構成的にも納得の値段だった話",
+      "url": "https://togetter.com/li/2789915",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-26T06:48:43+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "6ca65f4090a675e72dd8",
+      "title": "GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "source": "github.com",
+      "publishedAt": "2026-12-26T05:35:28+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "a2e454f5d15b4ecb8363",
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-26T04:24:26+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "a9c2e204ac4fd8357cc7",
+      "title": "ジャングリア運営会社の決算公告に「売上総損失」の衝撃→「売れば売るほど赤字」状態の激レアな勘定科目らしく、会計界隈が沸く「どんなアトラクションより迫力ある」",
+      "url": "https://togetter.com/li/2789817",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-26T03:54:33+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "0ef9fa1d4aa997d72f4e",
+      "title": "Googleフォトは使いにくい──ありがたいけどね。",
+      "url": "https://ascii.jp/elem/000/004/464/4464599/",
+      "source": "ascii.jp",
+      "publishedAt": "2026-12-26T00:25:17+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6a112980eb751bd390a9",
+      "title": "会社の忘年会の幹事を担当、余ったお金を貰ったら横領扱いで「諭旨退職」という形に…どうやら決め手になったのは勤務時間中のYouTube閲覧だった模様→状況を整理してみた",
+      "url": "https://togetter.com/li/2789710",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-25T23:25:19+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "ce8eb8729b428f8985e7",
+      "title": "『初めてのひとり焼肉1600円レディースランチ』",
+      "url": "https://ameblo.jp/miyurebaba/entry-12988452050.html",
+      "source": "ameblo.jp",
+      "publishedAt": "2026-12-25T20:19:06+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "e2371cf9f2d9da732e77",
+      "title": "ソ連崩壊から３５年、プーチン氏描く「大国復活」には程遠く…経済低迷や旧ソ連諸国のロシア離れ進む",
+      "url": "https://www.yomiuri.co.jp/world/20261225-GYT1T00475/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-25T20:18:18+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "27f3b82b187d92834ce1",
+      "title": "川崎市の川で水吹き上げ、原因はリニア工事 住民説明後に掘削再開 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOFD253AO0V21C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-25T13:23:14+00:00",
+      "topics": [
+        "テクノロジー",
+        "経済"
+      ]
+    },
+    {
+      "id": "6ee4b0dd96531237c16b",
+      "title": "【速報・詳報】東映太秦映画村が謝罪、「冬ねぶた祭り」を名称変更 起源の表記削除・後援辞退を発表（2026年12月25日掲載）｜青森放送NEWS NNN",
+      "url": "https://news.ntv.co.jp/n/rab/category/society/raee751723918a4c9bb39f78998787cad2",
+      "source": "news.ntv.co.jp",
+      "publishedAt": "2026-12-25T11:44:41+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "df376955b0dd0a5c5e74",
+      "title": "就活イベント参加者の4割、171人が「サクラ」と判明 姫路市主催：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDT3498VDTPIHB00PM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-25T11:17:45+00:00",
+      "topics": [
+        "ビジネス",
+        "イベント"
+      ]
+    },
+    {
+      "id": "c8595bdd283177529fbf",
+      "title": "「マイナポータル」への不正アクセス、約30万人の個人情報漏えいの可能性",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168134.html",
+      "source": "k-tai.watch.impress.co.jp",
+      "publishedAt": "2026-12-25T09:13:45+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "1e388b5fd0bc25265437",
+      "title": "これがドイツの伝統的なクリスマスイブのディナーです。ローストチキン？ケーキ？いいえ、ポテトサラダとウインナーです",
+      "url": "https://togetter.com/li/2789374",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-25T07:53:22+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "3e4334fc79371f51ecbf",
+      "title": "「ラーメン1杯に1,000円以上はおかしい」この投稿にリュウジさんが「1,000円でもギリ」と反論→この投稿に納得できない意見があるも、回転率を考えると難しい問題だった",
+      "url": "https://togetter.com/li/2789383",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-25T07:51:59+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "26a6718ed947ce9d80d4",
+      "title": "マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-25T07:50:50+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
     {
       "id": "d0d0501c46ecd47d6885",
       "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog",
@@ -19,6 +187,16 @@
       "publishedAt": "2026-12-25T06:28:54+00:00",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "id": "3aa6c14f13eea1b8a83f",
+      "title": "在日米軍駐留経費、日本側の負担を50%増額へ 1兆6600億円に",
+      "url": "https://www.cnn.co.jp/world/35257017.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-25T06:01:22+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -1019,6 +1197,16 @@
       "publishedAt": "2026-12-20T07:07:50+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "83422c440ab7e325ec0c",
+      "title": "沖縄本島の南北を結ぶ鉄軌道の導入、沖縄県が政府と協議体設置へ調整…那覇市―名護市を結ぶルート想定",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261220-GYS1T00008/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-20T05:35:47+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -2037,6 +2225,16 @@
       "publishedAt": "2026-12-16T04:54:05+00:00",
       "topics": [
         "テクノロジー"
+      ]
+    },
+    {
+      "id": "36e63f51455e9333fae6",
+      "title": "辺野古転覆事故 要因は「予測困難な波」 琉大名誉教授が推論 沖縄",
+      "url": "https://ryukyushimpo.jp/national/entry-5639837.html",
+      "source": "ryukyushimpo.jp",
+      "publishedAt": "2026-12-16T04:35:24+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -11173,6 +11371,16 @@
       "publishedAt": "2026-11-24T19:28:11+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "1b4f0165b43c92448740",
+      "title": "https://iyakukeizai.com/beholder/article/3034",
+      "url": "https://iyakukeizai.com/beholder/article/3034",
+      "source": "iyakukeizai.com",
+      "publishedAt": "2026-11-24T16:26:40+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -20737,6 +20945,7 @@
     "51026940932",
     "51299645439",
     "51559787166",
-    "51766394696"
+    "51766394696",
+    "51928184829"
   ]
 }
