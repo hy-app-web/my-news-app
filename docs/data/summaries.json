@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-26-18",
+      "generatedAt": "2026-12-26T09:03:47.148Z",
+      "scheduledFor": "2026-12-26T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 15,
+      "items": [
+        {
+          "id": "d0d0501c46ecd47d6885",
+          "summary": "AIを使ったセキュリティ検査ツール「ARTEX」は、開発者が悪用を受けて非公開にした後も、GitHub上に複製や派生版が残っている。記事は複製の増加や、バックドアを含むイメージへの注意点をまとめた。",
+          "basis": "本文",
+          "sourceUrl": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345"
+        },
+        {
+          "id": "6643c5d4132a6dd4924e",
+          "summary": "OpenAIのパソコン操作機能「Skydive」を筆者が試し、音声による複雑な操作や動作速度を紹介した。WindowsとMacで利用でき、有料プランが基本だが、期間限定で一部利用者にも利用枠があるという。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html"
+        },
+        {
+          "id": "aa43dd93e1e7a0cc9d0f",
+          "summary": "ソフトウェア開発者の植山類氏が、生成AIの進歩と社会の受け止め方について考察した。AIによるC++からRustへの移行や、開発者がAIとどう付き合うべきかも論じている。",
+          "basis": "本文",
+          "sourceUrl": "https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding"
+        },
+        {
+          "id": "62c914422cd40ab2d64e",
+          "summary": "インターネット接続事業者の「ベッコアメ」と「3Web」が、2027年3月31日でサービスを終了する。設備の老朽化や安定提供の維持が困難なことを理由に、接続やメールなどの提供を終えるという。",
+          "basis": "本文",
+          "sourceUrl": "https://internet.watch.impress.co.jp/docs/yajiuma/2167995.html"
+        },
+        {
+          "id": "420d5d72815353f8b023",
+          "summary": "KDDIグループのKDDIアイレットが、新卒向けAI研修の資料を公開した。資料では、AIに答えを聞くだけでなく、背景や仕組みを尋ねながら取り組むことが成長につながると紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-25-18",
       "generatedAt": "2026-12-25T08:57:22.195Z",
       "scheduledFor": "2026-12-25T18:00:00+09:00",
@@ -499,39 +538,6 @@
           "summary": "取引ボットを作る第一歩として、著者がHyperliquidの取引口座を調べた方法を紹介している。ランキングに加え約定履歴や長期の損益を照合し、短期間だけ好成績だった口座を見誤らないよう継続的に評価する仕組みを作ったという。",
           "basis": "本文",
           "sourceUrl": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-12-18",
-      "generatedAt": "2026-12-12T08:59:41.614Z",
-      "scheduledFor": "2026-12-12T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 16,
-      "items": [
-        {
-          "id": "0baca7030a2c78b27c57",
-          "summary": "OpenWhisprは、Windows・macOS・Linuxに対応する無料のオープンソース音声入力アプリ。ローカルとクラウドのAIを選んで使え、会議の文字起こしや話者の識別、音声・動画ファイルの書き起こしにも対応する。",
-          "basis": "本文",
-          "sourceUrl": "https://gigazine.net/news/20261211-openwhispr/"
-        },
-        {
-          "id": "a912da0db171964bc15a",
-          "summary": "楽天証券は情報漏えいについて記者会見を開き、最大1639万件の情報が流出したと説明した。氏名と資産・収入情報が含まれる顧客271万人には2000円相当のお詫びを用意し、実害が確認された場合は別途個別に補償する。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/"
-        },
-        {
-          "id": "0259efd8199135d59842",
-          "summary": "生成AI技術の動向を紹介する記事では、MicrosoftのシンプルなAI向けハーネス「Freehand」や、画像を編集可能なSVGに変換するBaiduの技術を取り上げた。AI向けの軽量な3Dエンジン「Forma」なども紹介している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.techno-edge.net/article/2026/12/11/5978.html"
-        },
-        {
-          "id": "8f694c546d2c825797ab",
-          "summary": "イラク国立博物館が改修を終え、一般公開を再開した。24の展示室に約1万点を並べ、略奪後に米国から2021年に返還された約3500年前の「ギルガメシュ叙事詩」の粘土板断片も展示している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.afpbb.com/articles/-/3666944"
         }
       ]
     }
