@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-27-18",
+      "generatedAt": "2026-12-27T09:00:07.492Z",
+      "scheduledFor": "2026-12-27T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 15,
+      "items": [
+        {
+          "id": "6ca65f4090a675e72dd8",
+          "summary": "Knowledge Compilerは、資料や会話の内容を整理したMarkdownの知識ベースにまとめ、AI開発エージェントがセッションをまたいで参照できるようにするツールだ。関連情報を3Dグラフで表示する機能も備える。",
+          "basis": "本文",
+          "sourceUrl": "https://github.com/GoogleCloudPlatform/knowledge-compiler"
+        },
+        {
+          "id": "a2e454f5d15b4ecb8363",
+          "summary": "筆者は、AIを活用した業務の自動化を考える枠組みとして「ダークファクトリー」の実装例を紹介した。人によって仕事や権限が異なる点に着目し、役割やタスクの出どころ、任せる範囲などの整理を提案している。",
+          "basis": "本文",
+          "sourceUrl": "https://zenn.dev/ito/articles/a1631a5b666a67"
+        },
+        {
+          "id": "0ef9fa1d4aa997d72f4e",
+          "summary": "筆者はGoogleフォトの便利さを認めつつ、写真を仕事に使う際の操作に不便さを感じると述べる。一覧から画像を直接ドラッグして投稿や原稿に使いにくく、写真を一時的に置く場所も欲しいと論じている。",
+          "basis": "本文",
+          "sourceUrl": "https://ascii.jp/elem/000/004/464/4464599/"
+        },
+        {
+          "id": "c8595bdd283177529fbf",
+          "summary": "デジタル庁は、マイナポータルから利用できる電子申請などへの不正アクセスで、約30万人分の個人情報が漏えいした可能性があると発表した。対象者には順次通知を予定し、不審な連絡への注意を呼びかけている。",
+          "basis": "本文",
+          "sourceUrl": "https://k-tai.watch.impress.co.jp/docs/news/2168134.html"
+        },
+        {
+          "id": "3aa6c14f13eea1b8a83f",
+          "summary": "日本政府は在日米軍の駐留経費について、今後5年間の日本側負担を従来より50％以上増やし、約1兆6600億円とする方針を発表した。負担の多くは基地で働く日本人従業員の給与や施設の維持費などに充てられる。",
+          "basis": "本文",
+          "sourceUrl": "https://www.cnn.co.jp/world/35257017.html"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-26-18",
       "generatedAt": "2026-12-26T09:03:47.148Z",
       "scheduledFor": "2026-12-26T18:00:00+09:00",
@@ -487,57 +526,6 @@
           "summary": "筆者は、長期の景気後退が起きた場合、広告費の減少がクリエイターの収入を圧迫し、AIやITへの投資、便利なサービスへの消費も縮小しうると論じている。好況に支えられた働き方や暮らし方が変わるという仮説を示した。",
           "basis": "本文",
           "sourceUrl": "https://note.com/clever_toucan166/n/nabf0bf954881"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-13-18",
-      "generatedAt": "2026-12-13T09:05:31.068Z",
-      "scheduledFor": "2026-12-13T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 13,
-      "items": [
-        {
-          "id": "7c302175375b628125a4",
-          "summary": "Anthropicは、AIがAI研究を自動化することのリスク評価を「低」から「不確実」に引き上げた。高度な攻撃者によるモデル情報の盗難を現行の対策では防げない懸念を理由に挙げ、能力向上の加速を分析した研究も公表した。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
-        },
-        {
-          "id": "009b330ab75434399288",
-          "summary": "Microsoftは、危険なAI能力への法的制限や最先端モデルの安全規制など、AIの安全性に関する5項目の政策提言を公表した。記事では、Anthropicが暗号を破る新たな手法の研究にClaudeを使うことを禁止した規約更新も紹介している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html"
-        },
-        {
-          "id": "463dc3ef9eba60626c11",
-          "summary": "匿名の投稿者が、AIに仕事を奪われる不安からWebエンジニアを辞め、電気工事会社に転職した経験をつづった。長時間の拘束や収入減、熱中症や腰のけがを経験し、資格取得後の職場選びの重要性を語っている。",
-          "basis": "本文",
-          "sourceUrl": "https://anond.hatelabo.jp/20261212230235"
-        },
-        {
-          "id": "f04868ac586d171b8fda",
-          "summary": "セルビアの首都ベオグラード郊外にある爆薬メーカーの工場で大規模な爆発が起き、当局によると少なくとも600人が負傷し、消防士を含む死者も出た。町の広い範囲に被害が及び、爆発の直接の原因は分かっていない。",
-          "basis": "本文",
-          "sourceUrl": "https://www.cnn.co.jp/world/35256262.html"
-        },
-        {
-          "id": "d253ad10e3bd7893e298",
-          "summary": "Cloudflareは文章を生成せず、選択肢の確率などで判断を返すAIモデル「Clef 2」を公開した。AlibabaのQwen4を採用し、文章や画像を基にした分類などに対応するほか、モデルの重みを無償で公開している。",
-          "basis": "本文",
-          "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2164299.html"
-        },
-        {
-          "id": "912f2cf91e3efce41799",
-          "summary": "ACE Music V1 Flashは、手元のコンピューターで文章の指示から楽曲を生成するためのモデルとして公開された。繰り返し構造を用いた言語モデルなどを組み合わせ、曲の再生時間より速くストリーミング生成できると説明している。",
-          "basis": "本文",
-          "sourceUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
-        },
-        {
-          "id": "18fd95c8addcb84e3329",
-          "summary": "取引ボットを作る第一歩として、著者がHyperliquidの取引口座を調べた方法を紹介している。ランキングに加え約定履歴や長期の損益を照合し、短期間だけ好成績だった口座を見誤らないよう継続的に評価する仕組みを作ったという。",
-          "basis": "本文",
-          "sourceUrl": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62"
         }
       ]
     }
