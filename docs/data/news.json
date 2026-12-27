@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-12-26T09:28:14+00:00",
+  "updatedAt": "2026-12-27T09:51:37+00:00",
   "articles": [
+    {
+      "id": "cff813d9ca0747f6e9d0",
+      "title": "折りたたみ式バイクで駆け付ける「１人運転代行」登場…課題多く「法の見直し必要」指摘も",
+      "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00046/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-27T07:02:56+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "a5dba028dd238344779f",
+      "title": "維新、不同意性交罪の見直し着手 保護と公平性両立、嘉田由紀子氏「女尊男卑に走りがち」",
+      "url": "https://www.sankei.com/article/20261228-5JU5XTZKMRDEDF2FZ4ECNVTTP4/?outputType=asynd",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-27T05:10:34+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "7d9e2baee9b29caead4c",
+      "title": "真面目な凡人は寿司を握ろうとし、狡い強者は海鮮丼を売る｜nutridr",
+      "url": "https://note.com/nutridr/n/ncc2b48ba9a47",
+      "source": "note.com",
+      "publishedAt": "2026-12-27T04:57:48+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "4330ac7305bc717027ef",
+      "title": "東北では“なぜか合法なもの”が多すぎる「仙台の初売りのこと？」「景品表示法を勉強していると突然出てくる仙台初売り特例」",
+      "url": "https://togetter.com/li/2790370",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-27T04:06:22+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "cb97a7bd211dc4fdac1d",
+      "title": "【辺野古転覆事故】玉城デニー氏の悔恨「遺族と話すべきだった」 面談のタイミング逸した理由は｜京都新聞デジタル 京都・滋賀のニュースサイト",
+      "url": "https://www.kyoto-np.co.jp/articles/-/1851754",
+      "source": "www.kyoto-np.co.jp",
+      "publishedAt": "2026-12-27T03:09:39+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "083356ce51696fc71309",
+      "title": "辺野古工事の警備員死亡、遺族「優しい夫がどうして」…抗議活動の女を「厳重処分」意見付け重過失致死容疑で書類送検",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260606-GYS1T00018/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-27T02:13:24+00:00",
+      "topics": [
+        "バズ",
+        "沖縄"
+      ]
+    },
+    {
+      "id": "a24fea5706f7cd78fc77",
+      "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-26T23:37:14+00:00",
+      "topics": [
+        "AI",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "74a35b608a609d7513ae",
+      "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-26T21:13:39+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "36bb5f55189d6d0aad15",
+      "title": "「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許さず、しかもパイプ椅子」スクールデイズのクリスマスライブの運営がお粗末過ぎて返金レベル",
+      "url": "https://togetter.com/li/2790283",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-26T20:59:45+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "ef8bb14166c2f69bf236",
+      "title": "2026年12月26日(土) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98031345.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-26T16:06:44+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "d7f7bf35c9d9a466eb3e",
+      "title": "U-NEXTと円谷プロが包括的提携、ウルトラマン60周年に150タイトル以上を配信「特撮」ジャンル新設 | オタク総研",
+      "url": "https://0115765.com/archives/219492",
+      "source": "0115765.com",
+      "publishedAt": "2026-12-26T13:41:44+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "4cd53e3fa27645f9c86a",
+      "title": "年末の京都で食べた日記 - ネットに影響される人の日記",
+      "url": "https://htnmiki.hatenablog.com/entry/2026/12/26/211447",
+      "source": "htnmiki.hatenablog.com",
+      "publishedAt": "2026-12-26T12:15:34+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "20be609723ec1e1af72a",
+      "title": "女子高生死去の辺野古沖事故 発生1年を前に捜査進展か 遺族「自浄作用期待しない」 回顧2026",
+      "url": "https://www.sankei.com/article/20261226-SZO4CKAAKBLRLGGUT3GIRYCOX4/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-26T11:57:16+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
+      "id": "4be4aacc894c0040cfaa",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "source": "zenn.dev",
+      "publishedAt": "2026-12-26T10:29:39+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "e8caf5a1bbdcab15f322",
+      "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2026-12-26T10:11:30+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "917943dc2635898b6ee8",
+      "title": "新NISAは、国民を「不都合な真実」に目覚めさせてしまった｜台田レイジ",
+      "url": "https://note.com/taida_reizi/n/nc206f65e1f75",
+      "source": "note.com",
+      "publishedAt": "2026-12-26T07:21:42+00:00",
+      "topics": [
+        "経済",
+        "バズ"
+      ]
+    },
     {
       "id": "39261154cc20bbbee2c9",
       "title": "AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」",
@@ -22,6 +192,16 @@
       ]
     },
     {
+      "id": "0971304560a97db04bca",
+      "title": "南鳥島沖のレアアース商用化計画に政府が３７０２億円、海底からの泥採取・輸送・精製までの体制構築へ",
+      "url": "https://www.yomiuri.co.jp/politics/20261226-GYT1T00121/",
+      "source": "www.yomiuri.co.jp",
+      "publishedAt": "2026-12-26T05:42:34+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
       "id": "6ca65f4090a675e72dd8",
       "title": "GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
       "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
@@ -39,6 +219,27 @@
       "publishedAt": "2026-12-26T04:24:26+00:00",
       "topics": [
         "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "a8ae8fc48af31ff15a2f",
+      "title": "マイナンバー漏洩、揺らぐデジタル政策の土台 便乗詐欺に警戒を - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC255N70V21C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-26T04:15:59+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "bc674128b5c9d246bcdd",
+      "title": "マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明",
+      "url": "https://news.mynavi.jp/article/20261226-5605184/",
+      "source": "news.mynavi.jp",
+      "publishedAt": "2026-12-26T04:06:18+00:00",
+      "topics": [
+        "テクノロジー",
         "バズ"
       ]
     },
@@ -73,6 +274,16 @@
       "topics": [
         "バズ",
         "イベント"
+      ]
+    },
+    {
+      "id": "4006694ea10fa03f0a23",
+      "title": "2026年12月25日(金) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98030842.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-25T20:22:53+00:00",
+      "topics": [
+        "グルメ"
       ]
     },
     {
@@ -20946,6 +21157,7 @@
     "51299645439",
     "51559787166",
     "51766394696",
-    "51928184829"
+    "51928184829",
+    "52090731938"
   ]
 }

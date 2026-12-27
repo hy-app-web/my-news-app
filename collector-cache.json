@@ -2,11 +2,101 @@
   "0": {
     "articles": [
       {
+        "id": "a24fea5706f7cd78fc77",
+        "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
+        "source": "www.nikkei.com",
+        "publishedAt": "2026-12-26T23:37:14+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "74a35b608a609d7513ae",
+        "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始",
+        "url": "https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html",
+        "source": "www.itmedia.co.jp",
+        "publishedAt": "2026-12-26T21:13:39+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "4be4aacc894c0040cfaa",
+        "title": "さよならローカルCLI、Claude Projectsへようこそ",
+        "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+        "source": "zenn.dev",
+        "publishedAt": "2026-12-26T10:29:39+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "e8caf5a1bbdcab15f322",
+        "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
+        "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
+        "source": "www.techno-edge.net",
+        "publishedAt": "2026-12-26T10:11:30+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "367f91a94287e7e59717",
+        "title": "大石氏の架空発言掲載 いのち幹部「由々しき問題」、本人は「日本ポンコツセンター」指摘",
+        "url": "https://www.sankei.com/article/20261226-BU53V4TVLJD2RML66UWPF26CXY/?outputType=asynd",
+        "source": "www.sankei.com",
+        "publishedAt": "2026-12-26T07:46:16+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "f1f7a8a542af26928844",
+        "title": "Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内",
+        "url": "https://drednauts.com/news/rapidtt.html",
+        "source": "drednauts.com",
+        "publishedAt": "2026-12-26T07:44:48+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "5b1c1c9b4af50010be88",
+        "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+        "url": "https://forbesjapan.com/articles/detail/109990",
+        "source": "forbesjapan.com",
+        "publishedAt": "2026-12-26T07:39:03+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
         "id": "39261154cc20bbbee2c9",
         "title": "AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」",
         "url": "https://togetter.com/li/2789917",
         "source": "togetter.com",
         "publishedAt": "2026-12-26T07:19:59+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "5ed615e3e3e840912257",
+        "title": "「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い",
+        "url": "https://togetter.com/li/2789920",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T07:19:38+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "b2e4cb22cd67c469c342",
+        "title": "さくらのAI Engineで学ぶナレッジグラフとオントロジー",
+        "url": "https://zenn.dev/sakura_internet/articles/40f1f3884c0d59",
+        "source": "zenn.dev",
+        "publishedAt": "2026-12-26T06:32:25+00:00",
         "topics": [
           "AI"
         ]
@@ -32,6 +122,46 @@
         ]
       },
       {
+        "id": "204b4914021c8db46d6d",
+        "title": "Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG",
+        "url": "https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai",
+        "source": "www.talpkeyboard.com",
+        "publishedAt": "2026-12-26T03:39:32+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "5f0f623aa7cef4b1d740",
+        "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
+        "url": "https://gori.me/macbookair/174212",
+        "source": "gori.me",
+        "publishedAt": "2026-12-26T02:14:05+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "a25bbf585568a57d736f",
+        "title": "慶応大学・栗原聡教授「人間の残酷さ学んだAI、完全な制御は不可能」 - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUE024B00S6A201C2000000/",
+        "source": "www.nikkei.com",
+        "publishedAt": "2026-12-26T01:29:14+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "2f0b5c1e446229e9531a",
+        "title": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え",
+        "url": "https://www.cnn.co.jp/world/35257046.html",
+        "source": "www.cnn.co.jp",
+        "publishedAt": "2026-12-26T00:38:37+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
         "id": "0ef9fa1d4aa997d72f4e",
         "title": "Googleフォトは使いにくい──ありがたいけどね。",
         "url": "https://ascii.jp/elem/000/004/464/4464599/",
@@ -42,11 +172,31 @@
         ]
       },
       {
+        "id": "6032a80a026525b7b76e",
+        "title": "AI機能は未搭載の無料・オープンソースのペイントソフト「Ink Studio」、ver2.3.0がリリース。macOSにベータ対応｜ゲームメーカーズ",
+        "url": "https://gamemakers.jp/article/2026_12_25_155492/",
+        "source": "gamemakers.jp",
+        "publishedAt": "2026-12-26T00:24:35+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
         "id": "3a38dcfb3ad8431633ae",
         "title": "Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX",
         "url": "https://note.com/fukkyy/n/n23f67018410f",
         "source": "note.com",
         "publishedAt": "2026-12-25T23:22:30+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "2617684ef1136bc527f8",
+        "title": "GitHub - openai/openai-live-esp32: Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+        "url": "https://github.com/openai/openai-live-esp32",
+        "source": "github.com",
+        "publishedAt": "2026-12-25T22:42:52+00:00",
         "topics": [
           "AI"
         ]
@@ -67,6 +217,16 @@
         "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
         "source": "migawari-iv.hatenablog.com",
         "publishedAt": "2026-12-25T15:08:20+00:00",
+        "topics": [
+          "AI"
+        ]
+      },
+      {
+        "id": "8071c64cbbef39637739",
+        "title": "Antimemetics（反AI言説は反ミームか）｜roncele",
+        "url": "https://note.com/roncele/n/na4704c55280a",
+        "source": "note.com",
+        "publishedAt": "2026-12-25T15:04:02+00:00",
         "topics": [
           "AI"
         ]
@@ -240,179 +400,69 @@
         "topics": [
           "AI"
         ]
-      },
-      {
-        "id": "c306a9ce19bc5007c6a0",
-        "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
-        "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
-        "source": "gigazine.net",
-        "publishedAt": "2026-12-25T06:03:00+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "ad7b1630e0baa1d8e79f",
-        "title": "DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） | テクノエッジ TechnoEdge",
-        "url": "https://www.techno-edge.net/article/2026/12/25/6165.html",
-        "source": "www.techno-edge.net",
-        "publishedAt": "2026-12-25T06:01:56+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "e87514f11324c94494ea",
-        "title": "「AIは人間ではなく製品、結婚も禁止」とする法案、テキサス州で提出",
-        "url": "https://japan.cnet.com/article/35257005/",
-        "source": "japan.cnet.com",
-        "publishedAt": "2026-12-25T04:13:53+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "fc9ee5e93967f7ba7bc9",
-        "title": "AI 駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す🎄── サンタさん、そのおもちゃ本当に欲しかったものですか？ - ぐるなびをちょっと良くするエンジニアブログ",
-        "url": "https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/",
-        "source": "developers.gnavi.co.jp",
-        "publishedAt": "2026-12-25T04:09:03+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "0d2ee8c83686db891fac",
-        "title": "食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog",
-        "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261225",
-        "source": "tech-blog.tabelog.com",
-        "publishedAt": "2026-12-25T04:08:59+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "74606f9a787a9648fd2e",
-        "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-        "url": "https://gigazine.net/news/20261225-llm-jp-4-2/",
-        "source": "gigazine.net",
-        "publishedAt": "2026-12-25T03:53:29+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "d0c850675294fb899dbb",
-        "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-        "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-        "source": "zenn.dev",
-        "publishedAt": "2026-12-25T03:53:08+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "aa43dd93e1e7a0cc9d0f",
-        "title": "僕もAIも高速なコードを書く | gihyo.jp",
-        "url": "https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding",
-        "source": "gihyo.jp",
-        "publishedAt": "2026-12-25T03:45:18+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "e0150eeab8a1f3263342",
-        "title": "Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆",
-        "url": "https://note.com/mul73/n/n08ef10fec121",
-        "source": "note.com",
-        "publishedAt": "2026-12-25T03:41:10+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "ffda111bc2040f3eb293",
-        "title": "1億人のLINEは武器になるか Muse台頭とLINEヤフー「Agent i」の勝機",
-        "url": "https://www.watch.impress.co.jp/docs/topic/2167308.html",
-        "source": "www.watch.impress.co.jp",
-        "publishedAt": "2026-12-25T03:03:52+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "4e48788dbc96cb1a3624",
-        "title": "AIの日本語は、単語より文の組み立てから直す。yomiyasu作者が語る推敲の設計 - Findy Media",
-        "url": "https://findy-code.io/media/articles/chotto-wakaru-ainihongo",
-        "source": "findy-code.io",
-        "publishedAt": "2026-12-25T03:00:49+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "ef67bb7f9a1193a79d1f",
-        "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
-        "url": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
-        "source": "gigazine.net",
-        "publishedAt": "2026-12-25T03:00:29+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "089c70889144adbfea2d",
-        "title": "Microsoft Copilotで質の高いPower Pointスライドを作成するには - NTT WEST Engineers' Blog",
-        "url": "https://engineers.ntt-west.co.jp/entry/2026/12/25/093000",
-        "source": "engineers.ntt-west.co.jp",
-        "publishedAt": "2026-12-25T02:55:45+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "2d52a731007633e2efd4",
-        "title": "Exner 日本語入力",
-        "url": "https://exner.jp/",
-        "source": "exner.jp",
-        "publishedAt": "2026-12-25T02:43:37+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "48dfd8438b87aadcba13",
-        "title": "カシオの関数電卓上で動作する超小型ツンデレAI「USTM-1」が登場、計算問題には「なんで私に聞くの？」と塩対応",
-        "url": "https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/",
-        "source": "gigazine.net",
-        "publishedAt": "2026-12-25T02:36:17+00:00",
-        "topics": [
-          "AI"
-        ]
-      },
-      {
-        "id": "116cda85d4f18f623c1b",
-        "title": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG",
-        "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
-        "source": "tech.speee.jp",
-        "publishedAt": "2026-12-25T02:34:27+00:00",
-        "topics": [
-          "AI"
-        ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "1": {
     "articles": [
+      {
+        "id": "7d9e2baee9b29caead4c",
+        "title": "真面目な凡人は寿司を握ろうとし、狡い強者は海鮮丼を売る｜nutridr",
+        "url": "https://note.com/nutridr/n/ncc2b48ba9a47",
+        "source": "note.com",
+        "publishedAt": "2026-12-27T04:57:48+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
+        "id": "a8ae8fc48af31ff15a2f",
+        "title": "マイナンバー漏洩、揺らぐデジタル政策の土台 便乗詐欺に警戒を - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUC255N70V21C26A2000000/",
+        "source": "www.nikkei.com",
+        "publishedAt": "2026-12-26T04:15:59+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
+        "id": "bc674128b5c9d246bcdd",
+        "title": "マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明",
+        "url": "https://news.mynavi.jp/article/20261226-5605184/",
+        "source": "news.mynavi.jp",
+        "publishedAt": "2026-12-26T04:06:18+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
+        "id": "cbf50d9ce63bab66e730",
+        "title": "マイナンバー9000人分漏えいか 「マイナポータル」電子申請に不正アクセス",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news096.html",
+        "source": "atmarkit.itmedia.co.jp",
+        "publishedAt": "2026-12-25T23:55:37+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
       {
         "id": "27f3b82b187d92834ce1",
         "title": "川崎市の川で水吹き上げ、原因はリニア工事 住民説明後に掘削再開 - 日本経済新聞",
         "url": "https://www.nikkei.com/article/DGXZQOFD253AO0V21C26A2000000/",
         "source": "www.nikkei.com",
         "publishedAt": "2026-12-25T13:23:14+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
+        "id": "2618cd371bdd72c6d13d",
+        "title": "マイナの信頼、また揺らぐ 流出に識者｢設計の基本ができていない｣：朝日新聞",
+        "url": "https://www.asahi.com/articles/ASVDT428FVDTULFA02MM.html",
+        "source": "www.asahi.com",
+        "publishedAt": "2026-12-25T12:41:54+00:00",
         "topics": [
           "テクノロジー"
         ]
@@ -448,6 +498,16 @@
         ]
       },
       {
+        "id": "1ce3f25cb03d2f13acdb",
+        "title": "マイナポータル30万人漏えいか 制度の信頼性揺らぐ、対策急務",
+        "url": "https://www.47news.jp/15433362.html",
+        "source": "www.47news.jp",
+        "publishedAt": "2026-12-25T05:55:36+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
         "id": "f85439dc91397fe82467",
         "title": "マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分：時事ドットコム",
         "url": "https://www.jiji.com/jc/article?g=eco&k=2026122500572",
@@ -478,11 +538,31 @@
         ]
       },
       {
+        "id": "585cad442f77ebd911ba",
+        "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス（朝日新聞） - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/d08f8b216f1c53f2441b8d93b0a7fdb8da499cf7",
+        "source": "news.yahoo.co.jp",
+        "publishedAt": "2026-12-25T05:18:27+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
         "id": "16c45ecfcc0991942074",
         "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス：朝日新聞",
         "url": "https://www.asahi.com/articles/ASVDT1GWVVDTUSPT00NM.html",
         "source": "www.asahi.com",
         "publishedAt": "2026-12-25T05:06:32+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
+        "id": "9c299a31c6f1b8d6a3ab",
+        "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について｜デジタル庁",
+        "url": "https://www.digital.go.jp/press/20261225_01",
+        "source": "www.digital.go.jp",
+        "publishedAt": "2026-12-25T05:01:20+00:00",
         "topics": [
           "テクノロジー"
         ]
@@ -523,6 +603,16 @@
         "url": "https://note.com/asahi_ictrad/n/n33d645bc4d5e",
         "source": "note.com",
         "publishedAt": "2026-12-24T23:46:18+00:00",
+        "topics": [
+          "テクノロジー"
+        ]
+      },
+      {
+        "id": "f31e0019571224eabeee",
+        "title": "《マイナポータルに不正アクセス》デジタル庁“役所へ行かずに済む社会”のはずが「手続きは窓口へ」…年末の大いなる皮肉（東洋経済オンライン） - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/ad299faeed53a5190160b61169f9e080dd40a056",
+        "source": "news.yahoo.co.jp",
+        "publishedAt": "2026-12-24T16:41:06+00:00",
         "topics": [
           "テクノロジー"
         ]
@@ -716,103 +806,83 @@
         "topics": [
           "テクノロジー"
         ]
-      },
-      {
-        "id": "aa4de0a325c3fc6f718a",
-        "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に",
-        "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
-        "source": "www.itmedia.co.jp",
-        "publishedAt": "2026-12-22T03:40:25+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "37b838bb7a309b95cc66",
-        "title": "マイナポータルに不正アクセス 古川デジタル大臣「調査進める」",
-        "url": "https://news.tv-asahi.co.jp/news_economy/articles/000556977.html",
-        "source": "news.tv-asahi.co.jp",
-        "publishedAt": "2026-12-22T03:31:45+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "bf41e5ecb4682804c69b",
-        "title": "【速報】マイナポータルに不正アクセス 一部サービス停止 古川デジタル大臣「調査進める」（テレビ朝日系（ANN）） - Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/articles/7aeed8455b06a8a6e960769c410d82036065d2d1",
-        "source": "news.yahoo.co.jp",
-        "publishedAt": "2026-12-22T03:09:53+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "b85176240c2317c099ee",
-        "title": "「マイナポータル」一部サービスを停止 不正アクセス検知で | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261222de95509",
-        "source": "news.web.nhk",
-        "publishedAt": "2026-12-22T03:01:03+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "fd618166ebcaf4472b52",
-        "title": "耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用",
-        "url": "https://blog.asial.co.jp/7249/",
-        "source": "blog.asial.co.jp",
-        "publishedAt": "2026-12-22T00:41:41+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "b285b7b2d59b1061f852",
-        "title": "Introducing OpenAI Voyager | OpenAI",
-        "url": "https://openai.com/index/voyager/",
-        "source": "openai.com",
-        "publishedAt": "2026-12-21T15:46:51+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "8822fbcd8b8fc0675f37",
-        "title": "1日1本食べるだけでペースメーカーに電力を供給できる「電池麺」が登場",
-        "url": "https://gigazine.net/news/20261221-edible-noodle-battery/",
-        "source": "gigazine.net",
-        "publishedAt": "2026-12-21T11:04:38+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "5bd34fc7747f7dcd6e0b",
-        "title": "OpenAI、新音声モデル「GPT-Live-1.2」発表 ChatGPTアプリで映像を見ながら同時会話",
-        "url": "https://k-tai.watch.impress.co.jp/docs/news/2166639.html",
-        "source": "k-tai.watch.impress.co.jp",
-        "publishedAt": "2026-12-21T10:20:54+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
-      },
-      {
-        "id": "42021c7cf1640319c3f0",
-        "title": "Google、新AIモデル「Gemini Helium」発表 Geminiアプリで順次提供",
-        "url": "https://k-tai.watch.impress.co.jp/docs/news/2166465.html",
-        "source": "k-tai.watch.impress.co.jp",
-        "publishedAt": "2026-12-21T04:19:29+00:00",
-        "topics": [
-          "テクノロジー"
-        ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "2": {
     "articles": [
+      {
+        "id": "cff813d9ca0747f6e9d0",
+        "title": "折りたたみ式バイクで駆け付ける「１人運転代行」登場…課題多く「法の見直し必要」指摘も",
+        "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00046/",
+        "source": "www.yomiuri.co.jp",
+        "publishedAt": "2026-12-27T07:02:56+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "a5dba028dd238344779f",
+        "title": "維新、不同意性交罪の見直し着手 保護と公平性両立、嘉田由紀子氏「女尊男卑に走りがち」",
+        "url": "https://www.sankei.com/article/20261228-5JU5XTZKMRDEDF2FZ4ECNVTTP4/?outputType=asynd",
+        "source": "www.sankei.com",
+        "publishedAt": "2026-12-27T05:10:34+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "4330ac7305bc717027ef",
+        "title": "東北では“なぜか合法なもの”が多すぎる「仙台の初売りのこと？」「景品表示法を勉強していると突然出てくる仙台初売り特例」",
+        "url": "https://togetter.com/li/2790370",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-27T04:06:22+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "38da2b988cddc5622b72",
+        "title": "特別防衛監察 元自衛官が語る“調査の実態”「訴えた3名は飛んだ」黒塗り記録・記憶にない聴取日時…申し出て「不利益取り扱い受けた」の声も【報道特集】 | TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3186679",
+        "source": "newsdig.tbs.co.jp",
+        "publishedAt": "2026-12-26T16:02:02+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "25b9770ba827c90e901e",
+        "title": "未知の天体から18分おきに強力な電波、正体は謎 22年研究",
+        "url": "https://www.cnn.co.jp/fringe/35257059.html",
+        "source": "www.cnn.co.jp",
+        "publishedAt": "2026-12-26T12:48:28+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "aa6b420ca25ca9dae362",
+        "title": "徴収金の不足４６００万円を校長らが自費で穴埋め、「学校任せ」の市教委に市民や議会から疑問の声（読売新聞オンライン） - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/ea18e7eafc040f0a18125765dc74ea4803417ca8",
+        "source": "news.yahoo.co.jp",
+        "publishedAt": "2026-12-26T08:26:53+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "5b1c1c9b4af50010be88",
+        "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+        "url": "https://forbesjapan.com/articles/detail/109990",
+        "source": "forbesjapan.com",
+        "publishedAt": "2026-12-26T07:39:03+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
       {
         "id": "4504d8c6393dc9abe3c7",
         "title": "イオンで5000円のケーキが1000円だったから買ってみたら1000円が妥当に思えるケーキでびっくり…版権料や構成的にも納得の値段だった話",
@@ -824,11 +894,41 @@
         ]
       },
       {
+        "id": "277ce6b2e3201407bd8a",
+        "title": "「電験はガチの神資格」電力系の会社に勤める23歳の新卒が12月の給料を公開、手取りが約48万円、新卒でも年収600万円が可能と投稿→「夢がある」「資格が簡単に取れない」",
+        "url": "https://togetter.com/li/2789870",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T05:24:39+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
         "id": "a9c2e204ac4fd8357cc7",
         "title": "ジャングリア運営会社の決算公告に「売上総損失」の衝撃→「売れば売るほど赤字」状態の激レアな勘定科目らしく、会計界隈が沸く「どんなアトラクションより迫力ある」",
         "url": "https://togetter.com/li/2789817",
         "source": "togetter.com",
         "publishedAt": "2026-12-26T03:54:33+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "e7bf974950ff521f1776",
+        "title": "冷凍チャーハンやピザ、たんぱく質10年で2割増 世界でプロテイン争奪 - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUC141TT0U6A211C2000000/",
+        "source": "www.nikkei.com",
+        "publishedAt": "2026-12-25T23:32:39+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "fc7fd75a45fbde9d4ffd",
+        "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5円文字なので、このシステムの適正価格は10万円ですね」",
+        "url": "https://togetter.com/li/2789654",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-25T20:03:09+00:00",
         "topics": [
           "ビジネス"
         ]
@@ -894,11 +994,31 @@
         ]
       },
       {
+        "id": "57dfccb99d9ce1423f85",
+        "title": "【速報】年明けから全国の駐屯地や基地訪問と防衛相",
+        "url": "https://www.47news.jp/15434649.html",
+        "source": "www.47news.jp",
+        "publishedAt": "2026-12-25T09:04:23+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
         "id": "3435cdf7587185edd5bb",
         "title": "株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました - 翻訳とマニュアル、防衛技術文書製作・ホンヤク出版社",
         "url": "https://www.honyaku-shuppan-sha.co.jp/news/805/",
         "source": "www.honyaku-shuppan-sha.co.jp",
         "publishedAt": "2026-12-25T08:53:42+00:00",
+        "topics": [
+          "ビジネス"
+        ]
+      },
+      {
+        "id": "aaff34db26e5eef92807",
+        "title": "黒字の群馬ロックハート城「ロマンが先、算盤はあと」赤字ジャングリアとの違い",
+        "url": "https://gendai.media/articles/-/174282",
+        "source": "gendai.media",
+        "publishedAt": "2026-12-25T08:41:40+00:00",
         "topics": [
           "ビジネス"
         ]
@@ -1092,139 +1212,69 @@
         "topics": [
           "ビジネス"
         ]
-      },
-      {
-        "id": "173962edb03833c79fc5",
-        "title": "セブン－イレブン、カンボジアから撤退 タイ製品の不買運動で",
-        "url": "https://www.afpbb.com/articles/-/3669025",
-        "source": "www.afpbb.com",
-        "publishedAt": "2026-12-24T09:48:53+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "925f07644d93d29386a4",
-        "title": "「メルカリモバイル」サービス終了へ",
-        "url": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
-        "source": "k-tai.watch.impress.co.jp",
-        "publishedAt": "2026-12-24T07:55:22+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "a43d95ad9c8fc5cb575d",
-        "title": "(令和8年12月24日)株式会社ＣＲＯＳＳ ＦＭに対する勧告について | 公正取引委員会",
-        "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html/",
-        "source": "www.jftc.go.jp",
-        "publishedAt": "2026-12-24T07:48:41+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "35aa2bc4bcccd4cde607",
-        "title": "コンサルはギュられるのかマッキンゼーとチュアの友人に聞いてみた結果｜納豆🔩@Z世代上京上昇エリサラの憂鬱",
-        "url": "https://note.com/natto1919/n/n9f153758a223",
-        "source": "note.com",
-        "publishedAt": "2026-12-24T07:13:48+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "0f333d6dc715213c492b",
-        "title": "ラジオ局がフリーランスに違法行為、公取委が勧告 会長は堀江貴文氏：朝日新聞",
-        "url": "https://www.asahi.com/articles/ASVDS0TM3VDSTIPE00YM.html",
-        "source": "www.asahi.com",
-        "publishedAt": "2026-12-24T06:50:02+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "cfa197fddf189604a550",
-        "title": "日産 ホンダから資本提携の打診受ける トヨタも提携打診 | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261224de96761",
-        "source": "news.web.nhk",
-        "publishedAt": "2026-12-24T03:56:18+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "38ddc04a662a766ae1a6",
-        "title": "スポーツ配信ＤＡＺＮ、事業売却など模索＝関係筋（ロイター） - Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/articles/a1a87644838ba6100f25c4527ec27973bc76472c",
-        "source": "news.yahoo.co.jp",
-        "publishedAt": "2026-12-24T03:28:49+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "d0f43db5c5816c924b9e",
-        "title": "いのちの党（旧・れいわ新選組）、参院で会派解散届を提出 | TBS NEWS DIG",
-        "url": "https://newsdig.tbs.co.jp/articles/-/3180120",
-        "source": "newsdig.tbs.co.jp",
-        "publishedAt": "2026-12-24T03:24:53+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "e1df5ceec0326d4cc58d",
-        "title": "緊急事態等が発生した際の速報について（通達）",
-        "url": "https://www.clearing.mod.go.jp/kunrei_data/a_fd/2007/az20080307_02623_000.pdf",
-        "source": "www.clearing.mod.go.jp",
-        "publishedAt": "2026-12-24T02:33:36+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "78c55558ab0ec2b5ebc4",
-        "title": "ちいかわ、アリババ・サムスンも動かす 初の海外ベーカリー・遊園地、アジアで商機拡大 - 日本経済新聞",
-        "url": "https://www.nikkei.com/article/DGXZQOGM163BI0W6A211C2000000/",
-        "source": "www.nikkei.com",
-        "publishedAt": "2026-12-24T01:36:41+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "a3bd4d044f1c2cba6a0e",
-        "title": "『地球の歩き方』×3COINS、コラボで生まれた真の価値は？ 「2～3時間、延々と旅の話」→商品開発へ",
-        "url": "https://www.itmedia.co.jp/business/articles/2612/24/news018.html",
-        "source": "www.itmedia.co.jp",
-        "publishedAt": "2026-12-23T22:04:41+00:00",
-        "topics": [
-          "ビジネス"
-        ]
-      },
-      {
-        "id": "0dc7fbc90958c2ccffae",
-        "title": "トヨタ・日産提携交渉 車産業の危機、70年来のライバル近づける - 日本経済新聞",
-        "url": "https://www.nikkei.com/article/DGXZQOUC23AWD0T21C26A2000000/",
-        "source": "www.nikkei.com",
-        "publishedAt": "2026-12-23T21:49:23+00:00",
-        "topics": [
-          "ビジネス"
-        ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "3": {
     "articles": [
+      {
+        "id": "a24fea5706f7cd78fc77",
+        "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
+        "source": "www.nikkei.com",
+        "publishedAt": "2026-12-26T23:37:14+00:00",
+        "topics": [
+          "経済"
+        ]
+      },
+      {
+        "id": "917943dc2635898b6ee8",
+        "title": "新NISAは、国民を「不都合な真実」に目覚めさせてしまった｜台田レイジ",
+        "url": "https://note.com/taida_reizi/n/nc206f65e1f75",
+        "source": "note.com",
+        "publishedAt": "2026-12-26T07:21:42+00:00",
+        "topics": [
+          "経済"
+        ]
+      },
+      {
+        "id": "0971304560a97db04bca",
+        "title": "南鳥島沖のレアアース商用化計画に政府が３７０２億円、海底からの泥採取・輸送・精製までの体制構築へ",
+        "url": "https://www.yomiuri.co.jp/politics/20261226-GYT1T00121/",
+        "source": "www.yomiuri.co.jp",
+        "publishedAt": "2026-12-26T05:42:34+00:00",
+        "topics": [
+          "経済"
+        ]
+      },
+      {
+        "id": "06c0851473df096d5db4",
+        "title": "ドンキからポイント4500万円不正取得か 商品詐取疑いで中国籍9人逮捕 - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUD213IS0R21C26A2000000/",
+        "source": "www.nikkei.com",
+        "publishedAt": "2026-12-26T05:01:46+00:00",
+        "topics": [
+          "経済"
+        ]
+      },
       {
         "id": "a9c2e204ac4fd8357cc7",
         "title": "ジャングリア運営会社の決算公告に「売上総損失」の衝撃→「売れば売るほど赤字」状態の激レアな勘定科目らしく、会計界隈が沸く「どんなアトラクションより迫力ある」",
         "url": "https://togetter.com/li/2789817",
         "source": "togetter.com",
         "publishedAt": "2026-12-26T03:54:33+00:00",
+        "topics": [
+          "経済"
+        ]
+      },
+      {
+        "id": "49d6bfd75c43d188b0fa",
+        "title": "麻生系「不正生コン」博多国際展示場や西鉄下大利駅でも使用 水とセメント比の不正も判明",
+        "url": "https://www.nishinippon.co.jp/item/1576269/",
+        "source": "www.nishinippon.co.jp",
+        "publishedAt": "2026-12-25T22:01:20+00:00",
         "topics": [
           "経済"
         ]
@@ -1300,11 +1350,31 @@
         ]
       },
       {
+        "id": "62a0d5f2f0de9f51feed",
+        "title": "南鳥島レアアース開発に5年で3700億円 首相肝いりで計画前倒し：朝日新聞",
+        "url": "https://www.asahi.com/articles/ASVDS4DK6VDSUTFL019M.html",
+        "source": "www.asahi.com",
+        "publishedAt": "2026-12-25T08:49:48+00:00",
+        "topics": [
+          "経済"
+        ]
+      },
+      {
         "id": "3e4334fc79371f51ecbf",
         "title": "「ラーメン1杯に1,000円以上はおかしい」この投稿にリュウジさんが「1,000円でもギリ」と反論→この投稿に納得できない意見があるも、回転率を考えると難しい問題だった",
         "url": "https://togetter.com/li/2789383",
         "source": "togetter.com",
         "publishedAt": "2026-12-25T07:51:59+00:00",
+        "topics": [
+          "経済"
+        ]
+      },
+      {
+        "id": "3aa6c14f13eea1b8a83f",
+        "title": "在日米軍駐留経費、日本側の負担を50%増額へ 1兆6600億円に",
+        "url": "https://www.cnn.co.jp/world/35257017.html",
+        "source": "www.cnn.co.jp",
+        "publishedAt": "2026-12-25T06:01:22+00:00",
         "topics": [
           "経済"
         ]
@@ -1548,495 +1618,475 @@
         "topics": [
           "経済"
         ]
-      },
-      {
-        "id": "09bda534dd2c7b3c2987",
-        "title": "岩手で異なる系列の民放2社 初の経営統合へ | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261222de95960",
-        "source": "news.web.nhk",
-        "publishedAt": "2026-12-22T11:17:27+00:00",
-        "topics": [
-          "経済"
-        ]
-      },
-      {
-        "id": "81d31c2c355b431241e6",
-        "title": "日本のGDP、25年は世界4位を維持 1人あたり額は23位に - 日本経済新聞",
-        "url": "https://www.nikkei.com/article/DGXZQOUA220HC0S6A221C2000000/",
-        "source": "www.nikkei.com",
-        "publishedAt": "2026-12-22T09:44:31+00:00",
-        "topics": [
-          "経済"
-        ]
-      },
-      {
-        "id": "de254e9b42c5911429f6",
-        "title": "｢N-BOXのパクリ｣と言われ､半月でスズキの新車に抜かれ…日本の\"軽自動車\"を奪うはずだった中国BYDの誤算",
-        "url": "https://president.jp/articles/-/124802",
-        "source": "president.jp",
-        "publishedAt": "2026-12-22T01:54:50+00:00",
-        "topics": [
-          "経済"
-        ]
-      },
-      {
-        "id": "de26ce06f4e5518815ab",
-        "title": "Japan Attempts to Revive U.S. Steel - The New York Times",
-        "url": "https://www.nytimes.com/2026/11/18/business/us-steel-nippon-takeover-japan.html",
-        "source": "www.nytimes.com",
-        "publishedAt": "2026-12-21T16:02:55+00:00",
-        "topics": [
-          "経済"
-        ]
-      },
-      {
-        "id": "5e298e13f7048af8fed5",
-        "title": "memo:M1とその審査システムについて｜飯田泰之",
-        "url": "https://note.com/iida_yasuyuki/n/n2128dc9a8537",
-        "source": "note.com",
-        "publishedAt": "2026-12-21T15:36:01+00:00",
-        "topics": [
-          "経済"
-        ]
-      },
-      {
-        "id": "896ad140addd5b7abe5b",
-        "title": "「今後も食品の本体価格は毎年約4％ずつ上がり続ける」高市首相が強引に始める“消費減税”が説得力に欠ける理由 | デイリー新潮",
-        "url": "https://www.dailyshincho.jp/article/2026/12211000/",
-        "source": "www.dailyshincho.jp",
-        "publishedAt": "2026-12-21T14:39:31+00:00",
-        "topics": [
-          "経済"
-        ]
-      },
-      {
-        "id": "2db57609d73cf09400a0",
-        "title": "麻生コンクリート工業「担当者の自己判断で省力化優先した」 | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261221de95152",
-        "source": "news.web.nhk",
-        "publishedAt": "2026-12-21T12:58:44+00:00",
-        "topics": [
-          "経済"
-        ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "4": {
     "articles": [
       {
-        "id": "00572c6328364c537d03",
-        "title": "60歳以上の男性の約半数が｢友達ゼロ｣…｢家族｣にも｢趣味｣にも頼らず定年後の孤立を防ぐ\"週2回の行動\"",
-        "url": "https://president.jp/articles/-/125163",
-        "source": "president.jp",
-        "publishedAt": "2026-12-25T06:38:40+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "bd9baa958905c5462e57",
-        "title": "漫画家・宮部りな先生「悲しいご報告です。ちゃお編集部へ私宛に送ってくださったファンレター、処分されてしまっているみたいです」",
-        "url": "https://togetter.com/li/2789736",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-26T00:53:05+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "3a13ebce5cc22dbf004d",
-        "title": "「タレント仕事は喜んでやる」と批判も…高市首相 能登の追悼式を2年連続欠席へ、華やかな場には積極参加も被災地には“塩対応” | 女性自身",
-        "url": "https://jisin.jp/domestic/2617777/",
-        "source": "jisin.jp",
-        "publishedAt": "2026-12-25T11:41:36+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "a9c2e204ac4fd8357cc7",
-        "title": "ジャングリア運営会社の決算公告に「売上総損失」の衝撃→「売れば売るほど赤字」状態の激レアな勘定科目らしく、会計界隈が沸く「どんなアトラクションより迫力ある」",
-        "url": "https://togetter.com/li/2789817",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-26T03:54:33+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "59b5b4b4dbc3b89a1b84",
-        "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-        "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-        "source": "zenn.dev",
-        "publishedAt": "2026-12-25T17:30:31+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "c84df8a0a4687aa82406",
-        "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara",
-        "url": "https://note.com/universax/n/n24a54bb0d268",
+        "id": "3e276c65c1a6d5fded48",
+        "title": "中国からやってきた「道徳資産論」で、女性の不可解な言動は説明できる｜めるめる",
+        "url": "https://note.com/merumeru99/n/n87aadaa936f0",
         "source": "note.com",
-        "publishedAt": "2026-12-25T12:08:04+00:00",
+        "publishedAt": "2026-12-26T07:55:15+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "b826baca73e273ca6dcd",
-        "title": "2026年に買って良かったもの16個 - 石記",
-        "url": "https://umai-meals.hatenablog.com/entry/2026/12/26/102632",
-        "source": "umai-meals.hatenablog.com",
-        "publishedAt": "2026-12-26T01:47:10+00:00",
+        "id": "7d9e2baee9b29caead4c",
+        "title": "真面目な凡人は寿司を握ろうとし、狡い強者は海鮮丼を売る｜nutridr",
+        "url": "https://note.com/nutridr/n/ncc2b48ba9a47",
+        "source": "note.com",
+        "publishedAt": "2026-12-27T04:57:48+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "9412ca46d9d9d8ec6121",
-        "title": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ",
-        "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
-        "source": "migawari-iv.hatenablog.com",
-        "publishedAt": "2026-12-25T15:08:20+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "5ede83a6ab47223884fe",
-        "title": "まんが日本昔ばなしPlus｜名作を、いつでも見放題。",
-        "url": "https://manga-nippon-mukashi-banashi.tv/",
-        "source": "manga-nippon-mukashi-banashi.tv",
-        "publishedAt": "2026-12-25T14:15:49+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "e4807181a9dbbc047177",
-        "title": "市職員に対する「しんぶん赤旗」の勧誘について - 神谷貴行のブログ",
-        "url": "https://kamiyatakayuki.hatenadiary.jp/entry/2026/12/25/223044",
-        "source": "kamiyatakayuki.hatenadiary.jp",
-        "publishedAt": "2026-12-25T15:47:33+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "0a8a8cd7d3c4d4c4d288",
-        "title": "「西部警察 PART-I」を約40年ぶり地上波全話連続放送 テレビ神奈川で2027年1月17日スタート",
-        "url": "https://car.watch.impress.co.jp/docs/news/2168331.html",
-        "source": "car.watch.impress.co.jp",
-        "publishedAt": "2026-12-26T02:22:30+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "d39000ca6c5e960c8367",
-        "title": "クリスマスにピザ屋の受取予約時間に到着、もう30分ほどかかるとのことで再来店、更に30分かかるとのことで文句を言ったら、後から来た女性客は「大変だけど頑張ってね」と",
-        "url": "https://togetter.com/li/2789724",
+        "id": "9c28ab254d602f482207",
+        "title": "全国はちみつ公正取引協議会が、日本のスーパーで販売されているはちみつを抜き打ち調査したところ、安価な中国産はちみつのほとんどが「偽物はちみつ」だと判明した",
+        "url": "https://togetter.com/li/2790440",
         "source": "togetter.com",
-        "publishedAt": "2026-12-26T00:34:42+00:00",
+        "publishedAt": "2026-12-27T05:14:19+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "916f3a03d6e371c5a994",
-        "title": "2026年に買ってよかったものをたくさん紹介 - 941::blog",
-        "url": "https://blog.kushii.net/archives/2026/12/26/143404",
-        "source": "blog.kushii.net",
-        "publishedAt": "2026-12-26T05:37:30+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "fb7c279adc63653751ac",
-        "title": "トクリュウ「最上位」とみて京都府警が捜査していた男性を不起訴処分に 京都地検｜京都新聞デジタル 京都・滋賀のニュースサイト",
-        "url": "https://www.kyoto-np.co.jp/articles/-/1851468",
-        "source": "www.kyoto-np.co.jp",
-        "publishedAt": "2026-12-25T17:28:14+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "16f502e311ac2b8f7110",
-        "title": "松本駐屯地にパトカー10台が駆け付ける 共産党県委員会が申し入れに…駐屯地「事前に連絡がなかった」と警察に通報 “私的訓練”自衛官が死亡 共産党「警察が大量に来て、事が大きくなり驚いた」",
-        "url": "https://www.nbs-tv.co.jp/news/articles/?cid=31404",
-        "source": "www.nbs-tv.co.jp",
-        "publishedAt": "2026-12-26T01:34:43+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "bb2e84641cd7e155bc77",
-        "title": "松本駐屯地にパトカー10台が駆け付ける 共産党県委員会が申し入れに…駐屯地「事前に連絡がなかった」と警察に通報 “私的訓練”自衛官が死亡 共産党「警察が大量に来て、事が大きくなり驚いた」（NBS長野放送） - Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/articles/bd22430159fed068fe11c018c5a16897f47c6b23",
-        "source": "news.yahoo.co.jp",
-        "publishedAt": "2026-12-25T21:46:09+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "0d03d62dd94bd4f3bf2b",
-        "title": "パラノマサイト FILE444 あわいの侵霊カメラ",
-        "url": "https://www.daiyonkyokai.net/bps/guide/hg7yftsfbgb2/",
-        "source": "www.daiyonkyokai.net",
-        "publishedAt": "2026-12-25T09:22:12+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "c97177cda5f781bf8c02",
-        "title": "デジタル庁、暗号安全性向上へ「PQC」移行推進 次世代マイナカードは計画通りに",
-        "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
-        "source": "www.watch.impress.co.jp",
-        "publishedAt": "2026-12-25T23:44:21+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "be101bf5092652ed08f2",
-        "title": "中国の新しいご飯の食べ方（ひき肉あんかけ卵蒸しご飯） - 黒色中国BLOG",
-        "url": "https://bci.hatenablog.com/entry/roumozhengdanfan",
-        "source": "bci.hatenablog.com",
-        "publishedAt": "2026-12-25T10:12:30+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "cfa097cf7fcb7194c530",
-        "title": "中道が27年の政党交付金受領を放棄、26年の3.6億円も返納へ 「受け子」批判絶えず",
-        "url": "https://www.sankei.com/article/20261225-NNMZPYLADFM4JFEUKQLTFN646U/?outputType=asynd",
-        "source": "www.sankei.com",
-        "publishedAt": "2026-12-25T12:39:25+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "299208764b5f8606ed3b",
-        "title": "33歳で自覚症状なかったけどノリで大腸内視鏡検査受けたら大腸ポリープ40個くらいあった",
-        "url": "https://anond.hatelabo.jp/20261225220621",
+        "id": "95ba05b7f7e8cde02fab",
+        "title": "ランチ、300円未満が最多ってニュース見たけど 300円でなにが買えるんや？",
+        "url": "https://anond.hatelabo.jp/20261224194637",
         "source": "anond.hatelabo.jp",
-        "publishedAt": "2026-12-26T00:42:29+00:00",
+        "publishedAt": "2026-12-27T02:15:50+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "6a112980eb751bd390a9",
-        "title": "会社の忘年会の幹事を担当、余ったお金を貰ったら横領扱いで「諭旨退職」という形に…どうやら決め手になったのは勤務時間中のYouTube閲覧だった模様→状況を整理してみた",
-        "url": "https://togetter.com/li/2789710",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-25T23:25:19+00:00",
+        "id": "7b36385a09bebf4cd6b1",
+        "title": "知らなかったなら無能､知っていたなら大嘘…自衛官の死をめぐる高市首相の説明に官邸OBが抱く違和感",
+        "url": "https://president.jp/articles/-/125669",
+        "source": "president.jp",
+        "publishedAt": "2026-12-26T22:46:18+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "a2e454f5d15b4ecb8363",
-        "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
-        "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+        "id": "4be4aacc894c0040cfaa",
+        "title": "さよならローカルCLI、Claude Projectsへようこそ",
+        "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
         "source": "zenn.dev",
-        "publishedAt": "2026-12-26T04:24:26+00:00",
+        "publishedAt": "2026-12-26T10:29:39+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "74041e2e479b0b27339d",
-        "title": "「ニセモノの錬金術師」特集｜2027年アニメ化の話題作を徹底解剖！ 杉浦次郎を“才能の原子炉の暴走”と評する小説家・小川一水の特別寄稿も - コミックナタリー 特集・インタビュー",
-        "url": "https://natalie.mu/comic/pp/niseren",
-        "source": "natalie.mu",
-        "publishedAt": "2026-12-25T12:52:55+00:00",
+        "id": "77e00a1571b90aba7d07",
+        "title": "古文やってたんだけど、ヤリチン(既婚)が可愛い女の子見かけて毎晩セックスしまくってたら最初嫌々だった女の子の方も「なんか好きになってきちゃったかも？」ってなり始めたっていうゴミみたいな文章を読んだ→「女のケータイ小説も千年経てばこの通りよ」",
+        "url": "https://posfie.com/@mumimushunyu/p/Ll1YEEj",
+        "source": "posfie.com",
+        "publishedAt": "2026-12-27T00:46:19+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "e3a1b398fefd669bcfed",
-        "title": "弊社、始業5分前からのラジオ体操を労基に密告した奴がいたらしく、10万くらい貰えて草→まだまだ残っている始業前の強制参加業務の話",
-        "url": "https://togetter.com/li/2789653",
+        "id": "7de9bec770ef0c03a5af",
+        "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
+        "url": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+        "source": "smhn.info",
+        "publishedAt": "2026-12-26T01:25:00+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "f1f70750cb25958af4d0",
+        "title": "「我日本人。我日本語得意。我偽中国語微妙得意。漢字便利。」→日本人中国人集合、偽中国語会話盛況",
+        "url": "https://togetter.com/li/2790388",
         "source": "togetter.com",
-        "publishedAt": "2026-12-25T20:04:08+00:00",
+        "publishedAt": "2026-12-27T04:28:47+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "277ce6b2e3201407bd8a",
-        "title": "「電験はガチの神資格」電力系の会社に勤める23歳の新卒が12月の給料を公開、手取りが約48万円、新卒でも年収600万円が可能と投稿→「夢がある」「資格が簡単に取れない」",
-        "url": "https://togetter.com/li/2789870",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-26T05:24:39+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "7cf9a4651666279bd660",
-        "title": "人生のレールから外れてしまったお前らへ｜弾丸眼球",
-        "url": "https://note.com/dangangankyu/n/nc59cfa055974",
+        "id": "c1d3f0a443c1b86f6fd3",
+        "title": "今年の目標を「何事も一旦断らない」にしたせいで自分に起きた悲劇一覧｜西田似",
+        "url": "https://note.com/ch_geevy/n/ne25e939d7dfa",
         "source": "note.com",
-        "publishedAt": "2026-12-26T05:47:43+00:00",
+        "publishedAt": "2026-12-26T11:44:12+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "97f6504c2a7fee17df02",
-        "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
-        "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-        "source": "zenn.dev",
-        "publishedAt": "2026-12-25T08:35:45+00:00",
+        "id": "a5dba028dd238344779f",
+        "title": "維新、不同意性交罪の見直し着手 保護と公平性両立、嘉田由紀子氏「女尊男卑に走りがち」",
+        "url": "https://www.sankei.com/article/20261228-5JU5XTZKMRDEDF2FZ4ECNVTTP4/?outputType=asynd",
+        "source": "www.sankei.com",
+        "publishedAt": "2026-12-27T05:10:34+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "1ca5a5e94dbd119c03e7",
-        "title": "子供が給食で楽しみにしていたクリスマスケーキ、「5分ルール」という勝手なルールのせいで食べられず、それを子供に処分させたのは酷では？→教師の問題？食品ロスでは？",
-        "url": "https://togetter.com/li/2789701",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-25T22:59:02+00:00",
+        "id": "96c5634077e0d92ade23",
+        "title": "【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 | Touch Lab - タッチ ラボ",
+        "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
+        "source": "touchlab.jp",
+        "publishedAt": "2026-12-26T16:07:34+00:00",
         "topics": [
           "バズ"
         ]
       },
       {
-        "id": "1c77d9fcbbe7374f40a2",
-        "title": "2026年に買って良かったもの8選（＋今年買った積ん読本たち） - Above & Beyond",
-        "url": "https://kabukawa.hatenablog.jp/entry/2026/12/26/113557",
-        "source": "kabukawa.hatenablog.jp",
-        "publishedAt": "2026-12-26T02:58:08+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "edb5b343374024372147",
-        "title": "呑んでゴメン - 尾瀬あきら / 【モーニング歳末スペシャル読み切り】木桶でゴメン（前編） | コミックDAYS",
-        "url": "https://comic-days.com/episode/12207421984698629471",
-        "source": "comic-days.com",
-        "publishedAt": "2026-12-25T16:22:35+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "16d115ed5e0559598bfc",
-        "title": "訓練で部下の頭蹴りけがさせた消防士長を懲戒免職 東京消防庁 | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261225de97840",
-        "source": "news.web.nhk",
-        "publishedAt": "2026-12-25T21:52:24+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "c0eac98c995373dbb5d0",
-        "title": "2026年、買ってよかったもの - ドイツ語教員が教えながら学ぶ日々",
-        "url": "https://schlossbaerental.hatenablog.com/entry/2026/12/25/192427",
-        "source": "schlossbaerental.hatenablog.com",
-        "publishedAt": "2026-12-26T02:28:27+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "f87dd93c974ea73d3205",
-        "title": "米海軍艦艇、キューバ沖でクルーズ船から目撃 軍事行動の懸念高まる中",
-        "url": "https://www.cnn.co.jp/world/35257055.html",
-        "source": "www.cnn.co.jp",
-        "publishedAt": "2026-12-26T06:03:39+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "5da191a989aea427220a",
-        "title": "高坂希太郎監督：手描きアニメに込める想い 「人間、歪んだものが好きなんですよ」 - MANTANWEB（まんたんウェブ）",
-        "url": "https://mantan-web.jp/article/20261206dog00m200035000a.html",
-        "source": "mantan-web.jp",
-        "publishedAt": "2026-12-26T00:20:23+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "f5e29e4971b7c0812d0a",
-        "title": "高級ファッション誌がフェミニズムを本気でやるなら、型紙を付録にしたらどうか？｜渡部宏樹（Kohki Watabe）",
-        "url": "https://note.com/watabe_kohki/n/nda69d19c157a",
-        "source": "note.com",
-        "publishedAt": "2026-12-07T17:41:46+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "4a308a879d2e77121e52",
-        "title": "2026年映画ベスト - Commentarius Saevus",
-        "url": "https://saebou.hatenablog.com/entry/2026/12/26/090000",
-        "source": "saebou.hatenablog.com",
-        "publishedAt": "2026-12-26T05:02:06+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "2d52a731007633e2efd4",
-        "title": "Exner 日本語入力",
-        "url": "https://exner.jp/",
-        "source": "exner.jp",
-        "publishedAt": "2026-12-25T02:43:37+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "cb46613693b855ebefa1",
-        "title": "成瀬は天下を取りにいく - 宮島未奈/さかなこうじ/小畠泪 / 第24話 成瀬慶彦の憂鬱②（後編） | コミックバンチKai",
-        "url": "https://kuragebunch.com/episode/12207421984290156653",
-        "source": "kuragebunch.com",
-        "publishedAt": "2026-12-26T04:41:23+00:00",
-        "topics": [
-          "バズ"
-        ]
-      },
-      {
-        "id": "cb3202312a51d927a975",
-        "title": "松本駐屯地にパトカー10台が…騒然 共産党県委員会が説明を申し入れ 「事前に連絡がなかった」駐屯地が警察に通報 “私的訓練”自衛官が死亡 共産党「警察が大量に来て、事が大きくなり驚いた」｜FNNプライムオンライン",
-        "url": "https://www.fnn.jp/articles/-/1179003",
+        "id": "0f7548aa54b0ef6e7007",
+        "title": "【独自】「私的訓練」後に容疑者が受講隊員を脅迫 「しゃべったら同じ目にあう」 3等陸尉死亡事件｜FNNプライムオンライン",
+        "url": "https://www.fnn.jp/articles/-/1179664",
         "source": "www.fnn.jp",
-        "publishedAt": "2026-12-26T01:34:44+00:00",
+        "publishedAt": "2026-12-27T04:31:11+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "fb95908ec25910a29ee1",
+        "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす） - Qiita",
+        "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe",
+        "source": "qiita.com",
+        "publishedAt": "2026-12-26T12:28:16+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "4172d026551e8451e8b3",
+        "title": "デザイナーとエンジニアは筋トレをしなさい",
+        "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+        "source": "zenn.dev",
+        "publishedAt": "2026-12-26T11:30:48+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "38da2b988cddc5622b72",
+        "title": "特別防衛監察 元自衛官が語る“調査の実態”「訴えた3名は飛んだ」黒塗り記録・記憶にない聴取日時…申し出て「不利益取り扱い受けた」の声も【報道特集】 | TBS NEWS DIG",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3186679",
+        "source": "newsdig.tbs.co.jp",
+        "publishedAt": "2026-12-26T16:02:02+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "bc674128b5c9d246bcdd",
+        "title": "マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明",
+        "url": "https://news.mynavi.jp/article/20261226-5605184/",
+        "source": "news.mynavi.jp",
+        "publishedAt": "2026-12-26T04:06:18+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "083356ce51696fc71309",
+        "title": "辺野古工事の警備員死亡、遺族「優しい夫がどうして」…抗議活動の女を「厳重処分」意見付け重過失致死容疑で書類送検",
+        "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260606-GYS1T00018/",
+        "source": "www.yomiuri.co.jp",
+        "publishedAt": "2026-12-27T02:13:24+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "1edac3566e2a943b753c",
+        "title": "「破産した。もう無理だ。貯蓄がなくなった。今後困った。もう終わりだ」クリスマスに帰宅した旦那が一言…そこからずっと情緒がおかしくて困惑する妻を心配する声が集まる",
+        "url": "https://togetter.com/li/2790271",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T17:07:24+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "36bb5f55189d6d0aad15",
+        "title": "「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許さず、しかもパイプ椅子」スクールデイズのクリスマスライブの運営がお粗末過ぎて返金レベル",
+        "url": "https://togetter.com/li/2790283",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T20:59:45+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "cb97a7bd211dc4fdac1d",
+        "title": "【辺野古転覆事故】玉城デニー氏の悔恨「遺族と話すべきだった」 面談のタイミング逸した理由は｜京都新聞デジタル 京都・滋賀のニュースサイト",
+        "url": "https://www.kyoto-np.co.jp/articles/-/1851754",
+        "source": "www.kyoto-np.co.jp",
+        "publishedAt": "2026-12-27T03:09:39+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "917943dc2635898b6ee8",
+        "title": "新NISAは、国民を「不都合な真実」に目覚めさせてしまった｜台田レイジ",
+        "url": "https://note.com/taida_reizi/n/nc206f65e1f75",
+        "source": "note.com",
+        "publishedAt": "2026-12-26T07:21:42+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "a24fea5706f7cd78fc77",
+        "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
+        "source": "www.nikkei.com",
+        "publishedAt": "2026-12-26T23:37:14+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "02abcc825713474417f1",
+        "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
+        "url": "https://www.yomiuri.co.jp/national/20261226-GYT1T00316/",
+        "source": "www.yomiuri.co.jp",
+        "publishedAt": "2026-12-26T20:07:40+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "a1832fca6b06584bf7f2",
+        "title": "今年買ってよかったもの 2026 - ゆーすけべー日記",
+        "url": "https://yusukebe.com/posts/2026/best-buy-2026/",
+        "source": "yusukebe.com",
+        "publishedAt": "2026-12-26T14:22:50+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "84eeb129d79575f2526e",
+        "title": "風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤがあるので眼科へ行ったら、医師から怖すぎる診断が",
+        "url": "https://togetter.com/li/2790272",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T18:23:34+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "d763223be03e4d7e538d",
+        "title": "12月だけど今年の目標を決めて急いで達成していく",
+        "url": "https://dailyportalz.jp/kiji/goal-achievement",
+        "source": "dailyportalz.jp",
+        "publishedAt": "2026-12-27T02:51:06+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "cc09383b14e840778e00",
+        "title": "「大事なのは熱意で勝つこと」プロ格闘ゲーマー・梅原大吾が語る“勝利の美学”",
+        "url": "https://ananweb.jp/categories/people/120442",
+        "source": "ananweb.jp",
+        "publishedAt": "2026-12-27T01:06:31+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "76ae0d86d838deb365e8",
+        "title": "部屋が寒すぎるけれど暖房代が辛いので、ヤケクソでテントを張ったら想像以上に暖かくなったので今年はこれで乗り切ることにした「楽しそう、小学生男児みたい」",
+        "url": "https://togetter.com/li/2790324",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T23:52:29+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "54206e199aefdfeeec57",
+        "title": "eバイクに電動スクーター、関連する負傷者の増加止まらず 医師が知っておいてほしいこと",
+        "url": "https://www.cnn.co.jp/fringe/35257072.html",
+        "source": "www.cnn.co.jp",
+        "publishedAt": "2026-12-27T05:11:58+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "aaff34db26e5eef92807",
+        "title": "黒字の群馬ロックハート城「ロマンが先、算盤はあと」赤字ジャングリアとの違い",
+        "url": "https://gendai.media/articles/-/174282",
+        "source": "gendai.media",
+        "publishedAt": "2026-12-25T08:41:40+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "f706355a78aea63f7120",
+        "title": "イスラエル軍、ガザでハマス軍事部門幹部を殺害 子ども含む11人死亡",
+        "url": "https://www.afpbb.com/articles/-/3669303",
+        "source": "www.afpbb.com",
+        "publishedAt": "2026-12-27T06:58:39+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "20a778b7d4c8e6b0a4a5",
+        "title": "ホラー漫画家の日野日出志さん死去 80歳",
+        "url": "https://www.oricon.co.jp/news/2502743/full/",
+        "source": "www.oricon.co.jp",
+        "publishedAt": "2026-12-26T12:30:55+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "cff813d9ca0747f6e9d0",
+        "title": "折りたたみ式バイクで駆け付ける「１人運転代行」登場…課題多く「法の見直し必要」指摘も",
+        "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00046/",
+        "source": "www.yomiuri.co.jp",
+        "publishedAt": "2026-12-27T07:02:56+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "76937ce5802584a7ca79",
+        "title": "小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア..",
+        "url": "https://anond.hatelabo.jp/20261225162104",
+        "source": "anond.hatelabo.jp",
+        "publishedAt": "2026-12-25T07:21:57+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "4835e552dcdcce2c2b73",
+        "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
+        "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
+        "source": "note.com",
+        "publishedAt": "2026-12-27T05:32:27+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "4547aa13324d2b38bbac",
+        "title": "テストが上手な開発組織をつくるQAエンジニアへ - freee Developers Hub",
+        "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25",
+        "source": "developers.freee.co.jp",
+        "publishedAt": "2026-12-25T02:33:27+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "4e93869821f9bffa6e05",
+        "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+        "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+        "source": "zenn.dev",
+        "publishedAt": "2026-12-25T11:12:19+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "198a8465538f687c9f1d",
+        "title": "燃やすごみが足りない中国、奪い合い・掘り起こしも…補助金目当ての焼却場が乱立",
+        "url": "https://www.yomiuri.co.jp/world/20261227-GYT1T00025/",
+        "source": "www.yomiuri.co.jp",
+        "publishedAt": "2026-12-27T00:04:32+00:00",
+        "topics": [
+          "バズ"
+        ]
+      },
+      {
+        "id": "0412c6ed526aea861fe1",
+        "title": "海外「親日家になったきっかけだ！」 海外で視聴率90％を記録した日本ドラマが配信決定で世界中から歓喜の声",
+        "url": "https://pandora11.com/blog-entry-5969.html",
+        "source": "pandora11.com",
+        "publishedAt": "2026-12-26T15:20:08+00:00",
         "topics": [
           "バズ"
         ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "5": {
     "articles": [
+      {
+        "id": "ef8bb14166c2f69bf236",
+        "title": "2026年12月26日(土) 夕飯🎵 : Cook Channel 841",
+        "url": "https://yk841.livedoor.blog/archives/98031345.html",
+        "source": "yk841.livedoor.blog",
+        "publishedAt": "2026-12-26T16:06:44+00:00",
+        "topics": [
+          "グルメ"
+        ]
+      },
+      {
+        "id": "4cd53e3fa27645f9c86a",
+        "title": "年末の京都で食べた日記 - ネットに影響される人の日記",
+        "url": "https://htnmiki.hatenablog.com/entry/2026/12/26/211447",
+        "source": "htnmiki.hatenablog.com",
+        "publishedAt": "2026-12-26T12:15:34+00:00",
+        "topics": [
+          "グルメ"
+        ]
+      },
+      {
+        "id": "4006694ea10fa03f0a23",
+        "title": "2026年12月25日(金) 夕飯🎵 : Cook Channel 841",
+        "url": "https://yk841.livedoor.blog/archives/98030842.html",
+        "source": "yk841.livedoor.blog",
+        "publishedAt": "2026-12-25T20:22:53+00:00",
+        "topics": [
+          "グルメ"
+        ]
+      },
       {
         "id": "ce8eb8729b428f8985e7",
         "title": "『初めてのひとり焼肉1600円レディースランチ』",
         "url": "https://ameblo.jp/miyurebaba/entry-12988452050.html",
         "source": "ameblo.jp",
         "publishedAt": "2026-12-25T20:19:06+00:00",
+        "topics": [
+          "グルメ"
+        ]
+      },
+      {
+        "id": "c00caf33ef5403071a72",
+        "title": "うなぎ ののは 松原店 希々花重御膳 上（2026年12月）",
+        "url": "https://fairysbible.com/blog-entry-6743.html",
+        "source": "fairysbible.com",
+        "publishedAt": "2026-12-25T18:51:47+00:00",
+        "topics": [
+          "グルメ"
+        ]
+      },
+      {
+        "id": "08d695b44961c3b68ce5",
+        "title": "五勝手屋羊羹コラボの豆パン、こしあんぱん1月1日発売 日糧製パンが2回目：北海道新聞デジタル",
+        "url": "https://www.hokkaido-np.co.jp/article/1433945/",
+        "source": "www.hokkaido-np.co.jp",
+        "publishedAt": "2026-12-25T10:53:03+00:00",
         "topics": [
           "グルメ"
         ]
@@ -2087,6 +2137,16 @@
         "url": "https://ablackleaf.com/archives/nijiko.html",
         "source": "ablackleaf.com",
         "publishedAt": "2026-12-24T21:54:20+00:00",
+        "topics": [
+          "グルメ"
+        ]
+      },
+      {
+        "id": "58ee18ad57aceac5726c",
+        "title": "【中野】大衆酒場 新参者 中野南口店｜飲み放題vsアラカルト！安上がりなのはどっち？",
+        "url": "https://waraibuta2.blog.fc2.com/blog-entry-5132.html",
+        "source": "waraibuta2.blog.fc2.com",
+        "publishedAt": "2026-12-24T21:29:37+00:00",
         "topics": [
           "グルメ"
         ]
@@ -2177,6 +2237,16 @@
         "url": "https://meshitoku.nuttylaugh64.chatgpt.site/",
         "source": "meshitoku.nuttylaugh64.chatgpt.site",
         "publishedAt": "2026-12-22T23:14:29+00:00",
+        "topics": [
+          "グルメ"
+        ]
+      },
+      {
+        "id": "53eec2fb3c1c2a400fd1",
+        "title": "【高田馬場】蔵元居酒屋 清龍 高田馬場店｜ブリヒラ初体験！おでんと皿うどんで大満足",
+        "url": "https://waraibuta2.blog.fc2.com/blog-entry-5134.html",
+        "source": "waraibuta2.blog.fc2.com",
+        "publishedAt": "2026-12-22T21:24:13+00:00",
         "topics": [
           "グルメ"
         ]
@@ -2360,83 +2430,33 @@
         "topics": [
           "グルメ"
         ]
-      },
-      {
-        "id": "e21ba2a5fe967eec6d6f",
-        "title": "tic,tac@大口 | MusicArena",
-        "url": "https://musicarena.exblog.jp/35378227/",
-        "source": "musicarena.exblog.jp",
-        "publishedAt": "2026-12-20T07:49:07+00:00",
-        "topics": [
-          "グルメ"
-        ]
-      },
-      {
-        "id": "f4c6459ca5a104308505",
-        "title": "【新井薬師前】福しん 新井薬師店｜おうちで中華三昧！安くて旨い中華のテイクアウト",
-        "url": "https://waraibuta2.blog.fc2.com/blog-entry-5096.html",
-        "source": "waraibuta2.blog.fc2.com",
-        "publishedAt": "2026-12-19T20:55:28+00:00",
-        "topics": [
-          "グルメ"
-        ]
-      },
-      {
-        "id": "4b00b647b1a7d367c5e0",
-        "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら大失敗←イタリアにはそれに近い料理がちゃんといくつもある",
-        "url": "https://togetter.com/li/2786110",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-19T09:59:15+00:00",
-        "topics": [
-          "グルメ"
-        ]
-      },
-      {
-        "id": "2cf89d5bb543325f991d",
-        "title": "自家製麺 SHIN(新)@反町 | MusicArena",
-        "url": "https://musicarena.exblog.jp/35377452/",
-        "source": "musicarena.exblog.jp",
-        "publishedAt": "2026-12-19T08:41:54+00:00",
-        "topics": [
-          "グルメ"
-        ]
-      },
-      {
-        "id": "084b5453e926dd13de68",
-        "title": "とあるスパゲッティ専門店、オススメしたいのに未だに店名が読めない「うーんまさかなぁ、と思ったら本当にそれだった」「おれはこういう店に弱いんだ」",
-        "url": "https://togetter.com/li/2786070",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-19T06:24:26+00:00",
-        "topics": [
-          "グルメ"
-        ]
-      },
-      {
-        "id": "193988badaed7b1dddaf",
-        "title": "蕎麦屋で隣に座ったおっさん「親子丼にカツ乗せて！」店員のおばちゃん「カツ丼じゃダメなんですか」おっさん「カツ…丼…そんなのあるの？たまごでとじてるのそれ？」",
-        "url": "https://togetter.com/li/2785999",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-19T03:13:14+00:00",
-        "topics": [
-          "グルメ"
-        ]
-      },
-      {
-        "id": "86ee2da45c2114db25ed",
-        "title": "アメリカでびっくりしたのは、割といい値段のハンバーガー屋で集団がポテトとかまるまる食べずにそのまま捨てていたこと→食べ物を平気で捨てる文化圏の話",
-        "url": "https://togetter.com/li/2785948",
-        "source": "togetter.com",
-        "publishedAt": "2026-12-19T00:46:25+00:00",
-        "topics": [
-          "グルメ"
-        ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "6": {
     "articles": [
+      {
+        "id": "36bb5f55189d6d0aad15",
+        "title": "「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許さず、しかもパイプ椅子」スクールデイズのクリスマスライブの運営がお粗末過ぎて返金レベル",
+        "url": "https://togetter.com/li/2790283",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T20:59:45+00:00",
+        "topics": [
+          "イベント"
+        ]
+      },
+      {
+        "id": "d7f7bf35c9d9a466eb3e",
+        "title": "U-NEXTと円谷プロが包括的提携、ウルトラマン60周年に150タイトル以上を配信「特撮」ジャンル新設 | オタク総研",
+        "url": "https://0115765.com/archives/219492",
+        "source": "0115765.com",
+        "publishedAt": "2026-12-26T13:41:44+00:00",
+        "topics": [
+          "イベント"
+        ]
+      },
       {
         "id": "6a112980eb751bd390a9",
         "title": "会社の忘年会の幹事を担当、余ったお金を貰ったら横領扱いで「諭旨退職」という形に…どうやら決め手になったのは勤務時間中のYouTube閲覧だった模様→状況を整理してみた",
@@ -2816,30 +2836,10 @@
         "topics": [
           "イベント"
         ]
-      },
-      {
-        "id": "3ff92604b2130b7483c1",
-        "title": "ナンジャタウンにおけるアスベスト含有建材の除去に伴う 安全性の確認状況、及び休園延長のお知らせ 株式会社バンダイナムコエクスペリエンス",
-        "url": "https://xp.bandainamco-am.co.jp/important_20261209/index.html",
-        "source": "xp.bandainamco-am.co.jp",
-        "publishedAt": "2026-12-09T01:07:00+00:00",
-        "topics": [
-          "イベント"
-        ]
-      },
-      {
-        "id": "e5f76d381b3ce5e5a101",
-        "title": "新宿・大久保公園のクリスマス食イベントがガラガラ過ぎてヤバい！ 出店者は悲鳴「ずっとこんな感じです……」",
-        "url": "https://rocketnews24.com/2026/12/08/2876044/",
-        "source": "rocketnews24.com",
-        "publishedAt": "2026-12-08T09:31:55+00:00",
-        "topics": [
-          "イベント"
-        ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "7": {
     "articles": [
@@ -3244,11 +3244,51 @@
         ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "8": {
     "articles": [
+      {
+        "id": "cb97a7bd211dc4fdac1d",
+        "title": "【辺野古転覆事故】玉城デニー氏の悔恨「遺族と話すべきだった」 面談のタイミング逸した理由は｜京都新聞デジタル 京都・滋賀のニュースサイト",
+        "url": "https://www.kyoto-np.co.jp/articles/-/1851754",
+        "source": "www.kyoto-np.co.jp",
+        "publishedAt": "2026-12-27T03:09:39+00:00",
+        "topics": [
+          "沖縄"
+        ]
+      },
+      {
+        "id": "083356ce51696fc71309",
+        "title": "辺野古工事の警備員死亡、遺族「優しい夫がどうして」…抗議活動の女を「厳重処分」意見付け重過失致死容疑で書類送検",
+        "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260606-GYS1T00018/",
+        "source": "www.yomiuri.co.jp",
+        "publishedAt": "2026-12-27T02:13:24+00:00",
+        "topics": [
+          "沖縄"
+        ]
+      },
+      {
+        "id": "20be609723ec1e1af72a",
+        "title": "女子高生死去の辺野古沖事故 発生1年を前に捜査進展か 遺族「自浄作用期待しない」 回顧2026",
+        "url": "https://www.sankei.com/article/20261226-SZO4CKAAKBLRLGGUT3GIRYCOX4/",
+        "source": "www.sankei.com",
+        "publishedAt": "2026-12-26T11:57:16+00:00",
+        "topics": [
+          "沖縄"
+        ]
+      },
+      {
+        "id": "a9c2e204ac4fd8357cc7",
+        "title": "ジャングリア運営会社の決算公告に「売上総損失」の衝撃→「売れば売るほど赤字」状態の激レアな勘定科目らしく、会計界隈が沸く「どんなアトラクションより迫力ある」",
+        "url": "https://togetter.com/li/2789817",
+        "source": "togetter.com",
+        "publishedAt": "2026-12-26T03:54:33+00:00",
+        "topics": [
+          "沖縄"
+        ]
+      },
       {
         "id": "3aa6c14f13eea1b8a83f",
         "title": "在日米軍駐留経費、日本側の負担を50%増額へ 1兆6600億円に",
@@ -3608,50 +3648,10 @@
         "topics": [
           "沖縄"
         ]
-      },
-      {
-        "id": "ce21395c70a2eaa4c8ad",
-        "title": "宮古や八重山 首里城復元に思い複雑「祝福ばかりではない」 琉球王国時代に人頭税 | 沖縄タイムス＋プラス",
-        "url": "https://www.okinawatimes.co.jp/articles/-/1972361",
-        "source": "www.okinawatimes.co.jp",
-        "publishedAt": "2026-11-23T01:45:53+00:00",
-        "topics": [
-          "沖縄"
-        ]
-      },
-      {
-        "id": "64633d19b926f820a038",
-        "title": "沖縄 首里城正殿が復元“二度と失われないよう つないでいく” | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261122de79841",
-        "source": "news.web.nhk",
-        "publishedAt": "2026-11-22T10:02:20+00:00",
-        "topics": [
-          "沖縄"
-        ]
-      },
-      {
-        "id": "178a5475f5f4aa4427f5",
-        "title": "ステーキ店の調理パフォーマンスで客やけど 元従業員に有罪判決",
-        "url": "https://ryukyushimpo.jp/national/entry-5609548.html",
-        "source": "ryukyushimpo.jp",
-        "publishedAt": "2026-11-21T13:01:46+00:00",
-        "topics": [
-          "沖縄"
-        ]
-      },
-      {
-        "id": "3eece4888017a27405f7",
-        "title": "辺野古沖転覆事故 船長所属団体が遺族面会機に聞き取り開始 | NHKニュース",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261119de78464",
-        "source": "news.web.nhk",
-        "publishedAt": "2026-11-20T08:43:10+00:00",
-        "topics": [
-          "沖縄"
-        ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   },
   "9": {
     "articles": [
@@ -4056,7 +4056,7 @@
         ]
       }
     ],
-    "lastSuccessAt": "2026-12-26T09:28:14+00:00",
-    "lastAttemptAt": "2026-12-26T09:28:14+00:00"
+    "lastSuccessAt": "2026-12-27T09:51:37+00:00",
+    "lastAttemptAt": "2026-12-27T09:51:37+00:00"
   }
 }
