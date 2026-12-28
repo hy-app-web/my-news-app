@@ -1,6 +1,187 @@
 {
-  "updatedAt": "2026-12-27T09:51:37+00:00",
+  "updatedAt": "2026-12-28T10:53:40+00:00",
   "articles": [
+    {
+      "id": "c3a4597797e98597a403",
+      "title": "中道、クラファン１億円国庫納付：時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?g=pol&k=2026122800746",
+      "source": "www.jiji.com",
+      "publishedAt": "2026-12-28T09:54:35+00:00",
+      "topics": [
+        "バズ"
+      ]
+    },
+    {
+      "id": "d547df596db9c2125601",
+      "title": "一人旅、じわり人気 SNS、AI普及が追い風 業界もサービス拡大（時事通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/2950fd1733e7f7a7eb987b9e43f6ed30994f1888",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-28T08:15:45+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e7e5d829f634b104b9d7",
+      "title": "RubyKaigi 2026 の参加日記 - Re: 醤油の一升瓶じゃあ戦えない",
+      "url": "https://uvb-76.hatenablog.com/entry/2026/12/28/125853",
+      "source": "uvb-76.hatenablog.com",
+      "publishedAt": "2026-12-28T06:05:29+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "8a1f86b539f131026bad",
+      "title": "南鳥島レアアース、31年に商用化 中古の石油掘削船を改造へ | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/040/286000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-28T04:02:08+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "a57909510c873c8e0f80",
+      "title": "2027年に起こる「AIに関する4つのトレンド」を専門家が予想",
+      "url": "https://gigazine.net/news/20261228-ai-2027-trends/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-28T03:35:44+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "1c1c3756a526d2ab4299",
+      "title": "AI・半導体相場はいつまで 2027年の株式市場は？ | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96760",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-28T03:18:16+00:00",
+      "topics": [
+        "AI",
+        "経済"
+      ]
+    },
+    {
+      "id": "171e7bd6a7fe0ebdcc68",
+      "title": "偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_1005/",
+      "source": "levtech.jp",
+      "publishedAt": "2026-12-28T01:22:42+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "4a431493cc3d7d4a971b",
+      "title": "スペイン人、生ハムに命かけてるってくらい置いてある…スーパーに生ハムの原木が何種類も置いてある国、初めて見た「これが私たちの“ラーメン”だよ」",
+      "url": "https://togetter.com/li/2790851",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-28T01:18:54+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "8ae1bb8d1decf9e6cd62",
+      "title": "2026年12月27日(日) 夕飯🎵 : Cook Channel 841",
+      "url": "https://yk841.livedoor.blog/archives/98032588.html",
+      "source": "yk841.livedoor.blog",
+      "publishedAt": "2026-12-27T22:46:04+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "6c242e341ba0ee99c985",
+      "title": "【特集】 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html",
+      "source": "pc.watch.impress.co.jp",
+      "publishedAt": "2026-12-27T22:26:50+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "7d8d9bffa12f9ddd157a",
+      "title": "「3通のメールで想像つきますか？」小泉防衛相の逆質問に、自衛官の息子を持つ父親が尋ねたい…「残酷な暴行で“何よりも大切な隊員の命”が奪われたことをどう受け止めているのか」 | デイリー新潮",
+      "url": "https://www.dailyshincho.jp/article/2026/12280506/",
+      "source": "www.dailyshincho.jp",
+      "publishedAt": "2026-12-27T21:24:11+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "f4cd9d0eb03f3f0718ed",
+      "title": "「自衛隊は世界で最も隊員の命を大切にする組織」と言ったではないか…小泉防衛相を高く評価した“自衛官の親”が心の底から失望した理由 | デイリー新潮",
+      "url": "https://www.dailyshincho.jp/article/2026/12280505/",
+      "source": "www.dailyshincho.jp",
+      "publishedAt": "2026-12-27T21:23:23+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "fe631e3254a2af961f7e",
+      "title": "道後温泉で、着席してもおしぼりも貰えず「すみません」と声かけたら「今忙しいから無理」とキレられ、その後もひどい対応だった居酒屋にあたってから、個人経営の店がトラウマ",
+      "url": "https://togetter.com/li/2790766",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-27T17:23:50+00:00",
+      "topics": [
+        "ビジネス",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "6144d6eb026dee796c9c",
+      "title": "GDPが5分の1の日本を中国はどう見ているのか 日中は「アルゼンチンと日本の関係」に【日中関係の現在地】｜FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1178655",
+      "source": "www.fnn.jp",
+      "publishedAt": "2026-12-27T13:50:59+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "32b18f7f1e892337db9d",
+      "title": "LUUPがひき逃げ・当て逃げ事案に「アカウント無期限停止」と声明を出すも批判が殺到→「対応が甘い」「窓口に繋がらない」「外国人観光客は逃げ得では」といった声も",
+      "url": "https://togetter.com/li/2790670",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-27T13:28:56+00:00",
+      "topics": [
+        "AI",
+        "経済"
+      ]
+    },
+    {
+      "id": "0fbcfc7c3d2ea859cb93",
+      "title": "nix in desertis:美術館に行くときに寄るレストラン（東京都心部）",
+      "url": "https://nix-in-desertis.blog.jp/archives/52530388.html",
+      "source": "nix-in-desertis.blog.jp",
+      "publishedAt": "2026-12-27T13:27:30+00:00",
+      "topics": [
+        "グルメ",
+        "東京"
+      ]
+    },
+    {
+      "id": "5060d3d48eef11e1d761",
+      "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
+      "url": "https://togetter.com/li/2790548",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-27T08:02:05+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "ビジネス"
+      ]
+    },
     {
       "id": "cff813d9ca0747f6e9d0",
       "title": "折りたたみ式バイクで駆け付ける「１人運転代行」登場…課題多く「法の見直し必要」指摘も",
@@ -10,6 +191,16 @@
       "topics": [
         "ビジネス",
         "バズ"
+      ]
+    },
+    {
+      "id": "fb89d3247d0ab4edca0e",
+      "title": "辺野古沖事故を今年の十大ニュースから外すメディア 「正体の見えない何か」という空気感 メディアウオッチ 皆川豪志",
+      "url": "https://www.sankei.com/article/20261227-4PL4K7FWVVAZTKGNUHYL7GGUAU/",
+      "source": "www.sankei.com",
+      "publishedAt": "2026-12-27T05:59:45+00:00",
+      "topics": [
+        "沖縄"
       ]
     },
     {
@@ -266,6 +457,16 @@
       ]
     },
     {
+      "id": "cbf50d9ce63bab66e730",
+      "title": "マイナンバー9000人分漏えいか 「マイナポータル」電子申請に不正アクセス",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news096.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "publishedAt": "2026-12-25T23:55:37+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
       "id": "6a112980eb751bd390a9",
       "title": "会社の忘年会の幹事を担当、余ったお金を貰ったら横領扱いで「諭旨退職」という形に…どうやら決め手になったのは勤務時間中のYouTube閲覧だった模様→状況を整理してみた",
       "url": "https://togetter.com/li/2789710",
@@ -315,6 +516,16 @@
       "topics": [
         "テクノロジー",
         "経済"
+      ]
+    },
+    {
+      "id": "2618cd371bdd72c6d13d",
+      "title": "マイナの信頼、また揺らぐ 流出に識者｢設計の基本ができていない｣：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDT428FVDTULFA02MM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-25T12:41:54+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -21158,6 +21369,7 @@
     "51559787166",
     "51766394696",
     "51928184829",
-    "52090731938"
+    "52090731938",
+    "52279834439"
   ]
 }
