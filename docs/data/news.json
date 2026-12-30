@@ -1,6 +1,219 @@
 {
-  "updatedAt": "2026-12-29T10:28:32+00:00",
+  "updatedAt": "2026-12-30T10:21:17+00:00",
   "articles": [
+    {
+      "id": "ef6f05227cb20434d4d6",
+      "title": "AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-30T08:22:47+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "18c86365f9ff4d64090e",
+      "title": "アンソロピック、Claudeの「隠しユーザー追跡機能」を停止 サブスク解約が相次ぐ事態 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "url": "https://forbesjapan.com/articles/detail/110249",
+      "source": "forbesjapan.com",
+      "publishedAt": "2026-12-30T07:54:16+00:00",
+      "topics": [
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "813970ee2314502c9642",
+      "title": "AI生成された103分の『鬼滅の刃』非公式アニメ、ソニーの著作権申し立てで削除",
+      "url": "https://kai-you.net/article/97592",
+      "source": "kai-you.net",
+      "publishedAt": "2026-12-30T06:25:42+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4207ad33b7803ea6e9d9",
+      "title": "秋葉原・牛乳の聖地「酪」が無期限休業へ 廃業の可能性も | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261230/k00/00m/040/126000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-30T05:46:46+00:00",
+      "topics": [
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "89a2e8f2aa90c12ccab9",
+      "title": "人参の千切りにカラムーチョ混ぜたやつを食卓に出すと、子どもたちがすごい勢いでベジファーストする「野菜にカリカリの炭水化物足すとメチャ美味しくなるのなんだろ」",
+      "url": "https://togetter.com/li/2792033",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T05:16:57+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "542763c5c401eb03e626",
+      "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-30T04:01:48+00:00",
+      "topics": [
+        "AI",
+        "テクノロジー",
+        "バズ"
+      ]
+    },
+    {
+      "id": "edc472b2bf1414ab1929",
+      "title": "アイドルが流行っているのに、ライブアイドルが衰退していく理由｜鈴木Mob.(もぶぴ)",
+      "url": "https://note.com/wachacha_mob/n/n70bfaf5d0e3b",
+      "source": "note.com",
+      "publishedAt": "2026-12-30T02:42:42+00:00",
+      "topics": [
+        "ビジネス",
+        "経済",
+        "バズ"
+      ]
+    },
+    {
+      "id": "09c9321a6e217d1c1b28",
+      "title": "日本人私『ここは店員さんの態度が悪かったのでもう行きたくない😞』台湾人彼氏『ここは店員さんの態度が悪いから絶対おいしい。行く😋』",
+      "url": "https://togetter.com/li/2791936",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T02:22:58+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "031d8497d563c2c124b8",
+      "title": "春菊のポテンシャルに気付いて色々試してきた結果、一番メジャーな「鍋の具材にする」は最も美味しくない食べ方なのでは…「春菊には油」「火を通し過ぎると良さが死ぬ」",
+      "url": "https://togetter.com/li/2790874",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T02:20:43+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "a95010e14c9c604f33c8",
+      "title": "日本車26年世界販売、インド市場が中国逆転 強まるエンジン車頼み - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC2164D0R21C26A2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2026-12-30T00:19:31+00:00",
+      "topics": [
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "3120e634a409dd1b0911",
+      "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正",
+      "url": "https://japan.cnet.com/article/35257133/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2026-12-29T23:48:13+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "bbb5a3f64082dbf712db",
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "source": "www.itmedia.co.jp",
+      "publishedAt": "2026-12-29T22:57:22+00:00",
+      "topics": [
+        "AI",
+        "ビジネス"
+      ]
+    },
+    {
+      "id": "af5650295f4a8fd7dbc1",
+      "title": "エッチコスプレイヤーとオフ会した話｜ヒト畜生",
+      "url": "https://note.com/glossy_clover499/n/necf9b14febe0",
+      "source": "note.com",
+      "publishedAt": "2026-12-29T22:23:39+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "b7b5c81cc9dc2d1d498d",
+      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-12-29T21:51:33+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "f2df242f5e03a93fd5db",
+      "title": "過疎地から消えるガソリンスタンド EVの導入促進で解決を | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/107000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-29T21:47:09+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "f0e1831a24bb0c27c792",
+      "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」 | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-29T20:58:49+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "c31a97aeb48f4202c67a",
+      "title": "@yota1967 のポスト on X（2026-12-29 01:00） / X",
+      "url": "https://x.com/yota1967/status/2137579364506296699",
+      "source": "x.com",
+      "publishedAt": "2026-12-29T18:16:18+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "c52e52efe217716a4f43",
+      "title": "住宅侵入に酒気帯びで米兵による事件相次ぐ | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98977",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-29T14:41:48+00:00",
+      "topics": [
+        "沖縄"
+      ]
+    },
+    {
+      "id": "9b2699a7c5ca64b23c07",
+      "title": "コミックマーケット109のコスプレは当然のように「毒ウサギ」ことB案が大量発生…ガチからネタまで入り乱れ、スンスンやラブライブの併せも",
+      "url": "https://togetter.com/li/2791579",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-29T11:11:14+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "26cc633c794d28363d04",
+      "title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+      "source": "news.web.nhk",
+      "publishedAt": "2026-12-29T09:22:14+00:00",
+      "topics": [
+        "イベント",
+        "東京"
+      ]
+    },
     {
       "id": "3c6e48f6e67386d65e0a",
       "title": "『マリア様がみてる』はオタクがこぞって読んでたラノベの偉大な作品のひとつだと思うのだが、なぜかラノベ史みたいなやつから抜け落ちている？→当時のコバルト文庫に関して貴重な証言が",
@@ -21585,6 +21798,7 @@
     "51928184829",
     "52090731938",
     "52279834439",
-    "52501098532"
+    "52501098532",
+    "52729788141"
   ]
 }
