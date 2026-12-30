@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-30-18",
+      "generatedAt": "2026-12-30T09:02:15.445Z",
+      "scheduledFor": "2026-12-30T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 15,
+      "items": [
+        {
+          "id": "a7da654382b1c93f832b",
+          "summary": "マイナポータルへの不正アクセスで最大約30万人の個人情報が漏えいした可能性を受け、筆者が問題の背景を考察した。一般利用者向けのアクセス窓口への攻撃と、マイナンバー制度やカードの仕組み自体は区別して考える必要があるとしている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/"
+        },
+        {
+          "id": "238b98993a7da4f01444",
+          "summary": "筆者はローカルで大規模言語モデルを動かすためMac Studioを2台購入し、8カ月後に1台を売却した。2台を接続して大きなモデルを分散処理した経験と、残した1台を常時稼働させている使い方を紹介している。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html"
+        },
+        {
+          "id": "a3c20c41484a19170439",
+          "summary": "AnthropicはClaudeのデスクトップアプリで、端末情報を収集できる機能のテストを終了し、関連コードを削除した。事前説明がなかったことを外部開発者が指摘して批判が広がり、同社は収集データの削除を進めていると説明した。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+        },
+        {
+          "id": "96e9c07b61ffcae4dc7c",
+          "summary": "東京弁護士会は、植松聖死刑囚ら2人への死刑執行を受け、抗議する会長声明を発表した。声明は遺族の思いに触れつつ、誤判の危険を挙げて死刑制度を批判し、情報開示と国民的議論を求めている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.bengo4.com/c_1009/c_19/c_1092/n_21755/"
+        },
+        {
+          "id": "9393fd1eda0cd5e75b6c",
+          "summary": "AIを使って個人がアプリを短期間で作れるようになった一方、公開後に利用者を集める難しさがあると筆者は論じる。海外の開発者コミュニティーでの議論も紹介し、作り手と使い手の間にある課題を考察している。",
+          "basis": "本文",
+          "sourceUrl": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-29-18",
       "generatedAt": "2026-12-29T08:57:31.180Z",
       "scheduledFor": "2026-12-29T18:00:00+09:00",
@@ -493,45 +532,6 @@
           "summary": "生成AIの技術動向を紹介する記事が、家庭用PCで動く音楽生成AI「ACE Music v1 Flash」や、学びたい知識をブラウザゲームに変換する「Game-Anything」を取り上げた。AI開発の実行環境によるコスト差の研究も紹介している。",
           "basis": "本文",
           "sourceUrl": "https://www.techno-edge.net/article/2026/12/16/6029.html"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-16-18",
-      "generatedAt": "2026-12-16T09:04:14.618Z",
-      "scheduledFor": "2026-12-16T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 15,
-      "items": [
-        {
-          "id": "46771564a94182c30b94",
-          "summary": "筆者は、日本の労働生産性について考えた上で、AIを開発時間の短縮や費用削減だけに使うのではなく、新しい付加価値を生むためにも活用すべきだと主張する。提案時には顧客にどんな価値を提供できるかを語るよう呼びかけている。",
-          "basis": "本文",
-          "sourceUrl": "https://qiita.com/stella44/items/e477bcd2042477273b66"
-        },
-        {
-          "id": "6d0c6c975c7fb0eead0b",
-          "summary": "陸上自衛隊の3等陸尉が私的訓練後に死亡した事件で、陸自は訓練に関する報道後も、格闘を伴う民間イベントで死亡したと説明する内部文書を共有していた。文書には隊員から問い合わせがあった場合の回答方針が記されていた。",
-          "basis": "本文",
-          "sourceUrl": "https://kumanichi.com/articles/2068844"
-        },
-        {
-          "id": "db13022458f34b9423d8",
-          "summary": "3COINSを運営するパルは、12月19日に発売予定だった新作ボードゲーム全16種の販売中止を発表した。既存作品との類似性を指摘され、考案者やクリエイターへの配慮が不十分だったと判断し、企画開発の管理体制を強化するとしている。",
-          "basis": "本文",
-          "sourceUrl": "https://www.palcloset.jp/display/article/detail/?acd=2612153co_001"
-        },
-        {
-          "id": "88cb1c767f188cfc8930",
-          "summary": "トレンドマイクロは、サーバーの脆弱性を悪用した攻撃で、パートナーポータルの氏名やメールアドレス、ログイン用パスワードなどが漏えいしたと発表した。対象のパスワードはリセットし、影響を受けた顧客へ個別に連絡している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
-        },
-        {
-          "id": "0860d37a507d3d450ca8",
-          "summary": "雑貨店「ブルーブルーエ」などを運営するブルーブルーエジャパンが、東京地裁に会社更生法の適用を申請した。東京商工リサーチによると負債は約40億円で、アパレル大手ワールドがスポンサー支援の意向を示している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.tsr-net.co.jp/news/tsr/detail/1203615_1521.html"
         }
       ]
     }
