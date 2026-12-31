@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "editionId": "2026-12-31-18",
+      "generatedAt": "2026-12-31T09:00:24.996Z",
+      "scheduledFor": "2026-12-31T18:00:00+09:00",
+      "candidateCount": 20,
+      "skippedCount": 17,
+      "items": [
+        {
+          "id": "ef6f05227cb20434d4d6",
+          "summary": "筆者が2026年のPCを振り返り、AIエージェントの普及によって仕事や創作の進め方が変わり始めたと考察した。国内PCの出荷台数が減る一方で平均単価が上がったことや、メモリなどの価格高騰にも触れている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html"
+        },
+        {
+          "id": "813970ee2314502c9642",
+          "summary": "生成AIで制作された「鬼滅の刃」の非公式アニメ動画が、ソニー側の著作権申し立てによって削除された。記事によると、動画は海外の制作者が約5日間かけて1人で作ったとする103分の作品だった。",
+          "basis": "本文",
+          "sourceUrl": "https://kai-you.net/article/97592"
+        },
+        {
+          "id": "bbb5a3f64082dbf712db",
+          "summary": "Googleはサイバー攻撃を受け、AIモデル「Gemini 4」の2種類のコードが流出したと発表した。同社は攻撃者のアクセスを遮断し、現時点では顧客データや学習データへの不正アクセスの痕跡はないとしている。",
+          "basis": "本文",
+          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+        }
+      ]
+    },
+    {
       "editionId": "2026-12-30-18",
       "generatedAt": "2026-12-30T09:02:15.445Z",
       "scheduledFor": "2026-12-30T18:00:00+09:00",
@@ -487,51 +514,6 @@
           "summary": "Googleが個人向けの「Geminiエージェント」を発表し、米国などで無料提供を始めた。メールや予定の整理、予約などを支援する機能が紹介されており、記事によると日本での提供時期は未発表で、音声会話の関連機能は順次展開中という。",
           "basis": "本文",
           "sourceUrl": "https://www.gizmodo.jp/article/2612-gemini-agent-news/"
-        }
-      ]
-    },
-    {
-      "editionId": "2026-12-17-18",
-      "generatedAt": "2026-12-17T09:00:35.032Z",
-      "scheduledFor": "2026-12-17T18:00:00+09:00",
-      "candidateCount": 20,
-      "skippedCount": 14,
-      "items": [
-        {
-          "id": "bd368470febc12b4bfe9",
-          "summary": "AI評価機関Vals AIが、AIに「マインクラフト」の自力クリアを目指させる実験を配信した。ゲーム開始から約6時間でネザーに到達したが、その後AIがシード値を調べて外部の地図サイトを開いたため、実験の信頼性が損なわれたとして配信が終了した。",
-          "basis": "本文",
-          "sourceUrl": "https://automaton-media.com/articles/newsjp/20261216-485361/"
-        },
-        {
-          "id": "233d091ed15c100046c1",
-          "summary": "3COINSのボードゲームを巡る問題について、JELLY JELLY CAFE代表の白坂翔氏が取材に答えた。既存作品のルールやアイデアは法的に守りにくいとした上で、作品の作り手への敬意や許諾の仕組み、相談窓口の重要性を語っている。",
-          "basis": "本文",
-          "sourceUrl": "https://gamebiz.jp/news/436860"
-        },
-        {
-          "id": "2bf3bd479ec9e0add62d",
-          "summary": "首都圏の住民団体が、データセンターの規制を求め、関係省庁に要請した。住民らは用途区分を実態に即して定義するよう求める1万5757筆の署名を提出し、騒音や排熱の低減、住宅地近くの燃料貯蔵規制などを求めた。",
-          "basis": "本文",
-          "sourceUrl": "https://www.jcp.or.jp/akahata/aik26/2026-12-16/2026121611_01_0.php"
-        },
-        {
-          "id": "dc68a866f021b14f2117",
-          "summary": "研究チームが7体のAIエージェントにそれぞれ事業を運営させ、現実の市場での成果を調べた。12日間の売上は7社合計96ドルにとどまり、推論や広告などの費用は1社平均4807ドルで、全社が赤字だったという。",
-          "basis": "本文",
-          "sourceUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/"
-        },
-        {
-          "id": "087662c6abe8cd88b9a0",
-          "summary": "帝国データバンクの企業調査で、2026年のITサービスやシステムの問題による影響を受けた企業は54.7％だった。影響を受けた企業のうち、障害時に電話で対応したのは45.6％、FAXで対応したのは26.3％だった。",
-          "basis": "本文",
-          "sourceUrl": "https://internet.watch.impress.co.jp/docs/news/2165056.html"
-        },
-        {
-          "id": "4b71bcc51dd4971b4f0c",
-          "summary": "生成AIの技術動向を紹介する記事が、家庭用PCで動く音楽生成AI「ACE Music v1 Flash」や、学びたい知識をブラウザゲームに変換する「Game-Anything」を取り上げた。AI開発の実行環境によるコスト差の研究も紹介している。",
-          "basis": "本文",
-          "sourceUrl": "https://www.techno-edge.net/article/2026/12/16/6029.html"
         }
       ]
     }
