@@ -1,6 +1,156 @@
 {
-  "updatedAt": "2026-12-30T10:21:17+00:00",
+  "updatedAt": "2026-12-31T10:14:50+00:00",
   "articles": [
+    {
+      "id": "c810e6763c799e1032c9",
+      "title": "富裕客は「正気と思えない」 グッチ親会社トップの侮辱発言が波紋：時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?g=int&k=2026123100116",
+      "source": "www.jiji.com",
+      "publishedAt": "2026-12-31T06:33:35+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "51a597fc8630ff86070b",
+      "title": "【速報】トップ選手の生体情報管理構想浮上",
+      "url": "https://www.47news.jp/15456259.html",
+      "source": "www.47news.jp",
+      "publishedAt": "2026-12-31T06:07:01+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "f4c0a85435490df18239",
+      "title": "「宮崎のチキン南蛮はサクサクじゃないからマズい」というポストに怒りを通り越して笑い…貴様が認識しているものは唐揚げにタルタルをかけただけのもんやぞ",
+      "url": "https://togetter.com/li/2792816",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-31T05:36:23+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "8ecc49ddb869e3007bba",
+      "title": "6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ",
+      "url": "https://okayasu.hatenablog.jp/entry/2026/12/31/130900",
+      "source": "okayasu.hatenablog.jp",
+      "publishedAt": "2026-12-31T04:59:59+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "106d61f1bbb69459f78f",
+      "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
+      "url": "https://note.com/suthio/n/n19184f0b19e5",
+      "source": "note.com",
+      "publishedAt": "2026-12-31T03:32:35+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "531bc279562a61a78e7a",
+      "title": "イラン攻撃再開を検討するトランプ氏、主要閣僚を招集 キューバ攻撃から間を置かず",
+      "url": "https://www.cnn.co.jp/usa/35257170.html",
+      "source": "www.cnn.co.jp",
+      "publishedAt": "2026-12-31T03:02:11+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "795edbcbb07c262cab3d",
+      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+      "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-31T02:01:56+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7924b53176ab24a9a05b",
+      "title": "伊藤商店・古川店の朝ラーメン600円に感激！ - なんくるないさ part2",
+      "url": "https://nankurunaisa123.hatenablog.com/entry/2026/12/31/092936",
+      "source": "nankurunaisa123.hatenablog.com",
+      "publishedAt": "2026-12-31T00:45:53+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "f12e9bf5a36a6b8607d0",
+      "title": "「また息子にやられました」ポストの中に見覚えがある封筒、確認するとクレカの請求額173,636円で支払期限切れ「もう20歳なんで家を追い出して良いかな」と母が嘆く",
+      "url": "https://togetter.com/li/2792554",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T23:56:56+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "12662838d3b8c4130f85",
+      "title": "「定価1万円の最前列を35万円で転売」 STARTO社関連チケットで約760万円を売り上げた女性が明かす高額転売の実態（1/3） | エンタメ ねとらぼ",
+      "url": "https://nlab.itmedia.co.jp/cont/articles/4169111/",
+      "source": "nlab.itmedia.co.jp",
+      "publishedAt": "2026-12-30T21:15:21+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "0a2c63a583f59de2f8db",
+      "title": "コミケで東横INNのコスプレをしていた人、東横INNの関係者から金券を貰う「おれも何をされたのかわからなかった」",
+      "url": "https://togetter.com/li/2792417",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T20:00:35+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "af7f79bdedac0a9b0f47",
+      "title": "「これでよくチェック通ったな・・・・」コミケ、えっちな姿で蕎麦打ちをするお姉さんがブースに現る",
+      "url": "https://togetter.com/li/2792257",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T13:13:48+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
+      "id": "882857fcd5dd69af3246",
+      "title": "【注意喚起】Xにて「あけおめことよろ」という言葉がセンシティブ判定される可能性…過去にはアカ凍結されたケースも「Xくん思春期すぎだろ」",
+      "url": "https://togetter.com/li/2792133",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T08:49:00+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "42841afc8d281f8a52e3",
+      "title": "過疎地から消えるガソリンスタンド 存続に立ち上がった住民は | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/133000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2026-12-30T08:26:55+00:00",
+      "topics": [
+        "ビジネス",
+        "経済"
+      ]
+    },
     {
       "id": "ef6f05227cb20434d4d6",
       "title": "AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る",
@@ -12,6 +162,16 @@
       ]
     },
     {
+      "id": "057af7dcc120a8fad1b3",
+      "title": "イスラム教は日本への売り込み方を間違えたのではという分析…キリスト教はクリスマスなど、信者じゃなくても盛り上がるイベントがあり、お祭り好きの日本人にハマった",
+      "url": "https://togetter.com/li/2792070",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-30T08:00:33+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
+    {
       "id": "18c86365f9ff4d64090e",
       "title": "アンソロピック、Claudeの「隠しユーザー追跡機能」を停止 サブスク解約が相次ぐ事態 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
       "url": "https://forbesjapan.com/articles/detail/110249",
@@ -20,6 +180,16 @@
       "topics": [
         "テクノロジー",
         "バズ"
+      ]
+    },
+    {
+      "id": "2e94f28fa5cd9af0e690",
+      "title": "秋葉原駅の名物ミルクスタンド営業終了 社長が事前告知しなかった訳：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html",
+      "source": "www.asahi.com",
+      "publishedAt": "2026-12-30T07:42:54+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -132,6 +302,16 @@
       ]
     },
     {
+      "id": "1d6c7040ae1cd5ba7d8a",
+      "title": "美味しかったものまとめ 2026｜カノコ",
+      "url": "https://note.com/kanokosuki/n/n70d979e43e3a",
+      "source": "note.com",
+      "publishedAt": "2026-12-29T22:54:57+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
       "id": "af5650295f4a8fd7dbc1",
       "title": "エッチコスプレイヤーとオフ会した話｜ヒト畜生",
       "url": "https://note.com/glossy_clover499/n/necf9b14febe0",
@@ -160,6 +340,16 @@
       "publishedAt": "2026-12-29T21:47:09+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "26eaf56f94f141a3750b",
+      "title": "インターネット激動の30年・300の出来事【全リスト】 創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2165645.html",
+      "source": "internet.watch.impress.co.jp",
+      "publishedAt": "2026-12-29T21:20:30+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -201,6 +391,26 @@
       "publishedAt": "2026-12-29T11:11:14+00:00",
       "topics": [
         "イベント"
+      ]
+    },
+    {
+      "id": "30ce158b03c83d3762b4",
+      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+      "source": "www.watch.impress.co.jp",
+      "publishedAt": "2026-12-29T09:50:43+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "7d0e526ed0d57b3c8399",
+      "title": "【レビュー】ついにARグラスが独立デバイスに? Android XR搭載「XREAL AURA」を使ってみた",
+      "url": "https://www.watch.impress.co.jp/docs/review/review/2167782.html",
+      "source": "www.watch.impress.co.jp",
+      "publishedAt": "2026-12-29T09:38:57+00:00",
+      "topics": [
+        "テクノロジー"
       ]
     },
     {
@@ -21799,6 +22009,7 @@
     "52090731938",
     "52279834439",
     "52501098532",
-    "52729788141"
+    "52729788141",
+    "52946198800"
   ]
 }
