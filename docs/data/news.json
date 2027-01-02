@@ -1,6 +1,188 @@
 {
-  "updatedAt": "2027-01-01T10:43:43+00:00",
+  "updatedAt": "2027-01-02T09:55:51+00:00",
   "articles": [
+    {
+      "id": "9b72a23410b9c853f050",
+      "title": "JR東、主要の「駅そば」統合へ 鉄道利用減、イメージ刷新（共同通信） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/147543f4ed672d96dc01568f8910f95434d01e20",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2027-01-02T07:20:07+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "39c3905cfea711fcfe0d",
+      "title": "高くて不味い日本ワインはわかったので、安くて美味しい日本ワインはないの？→1000円〜2000円台で手軽に飲めるおすすめワインが集まる",
+      "url": "https://togetter.com/li/2790936",
+      "source": "togetter.com",
+      "publishedAt": "2027-01-02T03:25:48+00:00",
+      "topics": [
+        "バズ",
+        "グルメ"
+      ]
+    },
+    {
+      "id": "60f22db674661534ec06",
+      "title": "『紅白』のピンク・レディーを見た息子が「このアイドルおばさんすぎだろ」と言ったので「おばさんに見えたならそれは凄いことなんだよ」と年齢を教えたら衝撃を受けていた",
+      "url": "https://togetter.com/li/2793893",
+      "source": "togetter.com",
+      "publishedAt": "2027-01-02T02:34:37+00:00",
+      "topics": [
+        "バズ",
+        "イベント"
+      ]
+    },
+    {
+      "id": "8f7525bd0a4a57bcd54a",
+      "title": "200体のAIが学習なしで手作りした言語モデル「Loch Ericht」、5～8秒の録音で自分の声を再現できるスマホ単体動作の日本語対応音声AI「NeuTTS Mini 1」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2027/01/02/6206.html",
+      "source": "www.techno-edge.net",
+      "publishedAt": "2027-01-02T02:17:42+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "45d750297978a762405f",
+      "title": "昔、烏龍茶は渋くて不味いと思われていたのでメーカーが営業をかけても門前払いされていたが、ピンクレディーが「私たちが細い秘訣は烏龍茶です」と発言し一晩で営業マンの人生が変わった",
+      "url": "https://togetter.com/li/2793836",
+      "source": "togetter.com",
+      "publishedAt": "2027-01-02T01:34:33+00:00",
+      "topics": [
+        "ビジネス",
+        "バズ"
+      ]
+    },
+    {
+      "id": "48c651256a39aa02332e",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "simonwillison.net",
+      "publishedAt": "2027-01-02T01:19:46+00:00",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "id": "3a7747a0830afe31d308",
+      "title": "知性がオワコン化した2026年",
+      "url": "https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b",
+      "source": "tamuramble.theletter.jp",
+      "publishedAt": "2027-01-02T01:10:45+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "34064ec1868cc438ada2",
+      "title": "妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」",
+      "url": "https://zenn.dev/naokimat/articles/a8226c5a1ddc9f",
+      "source": "zenn.dev",
+      "publishedAt": "2027-01-02T01:07:40+00:00",
+      "topics": [
+        "AI",
+        "バズ"
+      ]
+    },
+    {
+      "id": "583a4371f5b11874bb49",
+      "title": "下の妹が自己破産、原因は妹の父親が妹のクレカを不正利用、買い物や支払いで債務額が数百万円を超え、首が回らなくなったから→訴えれば勝てるのでは？警察案件では？",
+      "url": "https://togetter.com/li/2793818",
+      "source": "togetter.com",
+      "publishedAt": "2027-01-02T00:30:43+00:00",
+      "topics": [
+        "経済"
+      ]
+    },
+    {
+      "id": "ac7b7593a06f9a42f6c9",
+      "title": "ジョイフルに男6人の客が酒を飲みながら新年会、デリヘルの話で大声で盛り上がっていた「ファミリーいるんだわ」→ファミレスで話すことではない？仕方がない面もある？",
+      "url": "https://togetter.com/li/2793807",
+      "source": "togetter.com",
+      "publishedAt": "2027-01-01T23:29:36+00:00",
+      "topics": [
+        "グルメ"
+      ]
+    },
+    {
+      "id": "7cf3c7bb69d5112939dd",
+      "title": "ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信 研究者が報告",
+      "url": "https://japan.cnet.com/article/35257206/",
+      "source": "japan.cnet.com",
+      "publishedAt": "2027-01-01T23:02:58+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "51f5a39ebedf0520d0ce",
+      "title": "東武鉄道、70歳まで運転士勤務可能に 50代大量退職に備え - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC100VQ0Q6A810C2000000/",
+      "source": "www.nikkei.com",
+      "publishedAt": "2027-01-01T21:40:30+00:00",
+      "topics": [
+        "経済",
+        "バズ",
+        "東京"
+      ]
+    },
+    {
+      "id": "67f845cc07a77df2be11",
+      "title": "アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "url": "https://forbesjapan.com/articles/detail/110281",
+      "source": "forbesjapan.com",
+      "publishedAt": "2027-01-01T13:58:57+00:00",
+      "topics": [
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "213671ba5d7686da430f",
+      "title": "ヒルトンは本当にサービス落ちたよね…特に東京にあるところ全部… だって8,400円のホテルアフターヌーンティーのフリーフローがドリンクバイキングだなんで想像してなかったもん… 思わず、「ガストやんけ？！」って言ったよね…→「ドリンクバイキングw」",
+      "url": "https://posfie.com/@petaritape/p/RaQdvQh",
+      "source": "posfie.com",
+      "publishedAt": "2027-01-01T11:44:38+00:00",
+      "topics": [
+        "ビジネス",
+        "東京"
+      ]
+    },
+    {
+      "id": "40d26e597a04a1ff123b",
+      "title": "韓国26年輸出額で日本超え 1兆1931億ドルで世界4位へ | 毎日新聞",
+      "url": "https://mainichi.jp/articles/20270101/k00/00m/030/123000c",
+      "source": "mainichi.jp",
+      "publishedAt": "2027-01-01T10:46:48+00:00",
+      "topics": [
+        "AI",
+        "経済"
+      ]
+    },
+    {
+      "id": "8401badb9c51605a94af",
+      "title": "【2027年・未年】東京で食べる羊肉料理おすすめ15選！味坊系から羊の丸焼き、ウイグル料理、羊スープまで - 東京で中華を食らう",
+      "url": "https://chuka.tokyo/yangrou_haochi",
+      "source": "chuka.tokyo",
+      "publishedAt": "2027-01-01T09:42:04+00:00",
+      "topics": [
+        "バズ",
+        "グルメ",
+        "東京"
+      ]
+    },
+    {
+      "id": "50092c63ae10f4357f17",
+      "title": "「今年は鏡餅を買わなかったので…」と切り餅にみかんを乗せてみた→さらなる簡略化が進み、徐々に概念化してきた「もはやマイクラ」「民俗学の最前線では？」",
+      "url": "https://togetter.com/li/2793425",
+      "source": "togetter.com",
+      "publishedAt": "2027-01-01T08:55:59+00:00",
+      "topics": [
+        "イベント"
+      ]
+    },
     {
       "id": "3a4494289b96c11beb87",
       "title": "無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！ (1/3)",
@@ -76,6 +258,16 @@
       "topics": [
         "AI",
         "バズ"
+      ]
+    },
+    {
+      "id": "cacdff39888634281378",
+      "title": "堺雅人と芦田愛菜はドラマの台詞を完全に覚えるタイプだけに、司会業にも全くミスがない感じで去年とはレベルがかなり違うと思った",
+      "url": "https://togetter.com/li/2793265",
+      "source": "togetter.com",
+      "publishedAt": "2027-01-01T01:09:35+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -237,6 +429,16 @@
       "publishedAt": "2026-12-31T03:02:11+00:00",
       "topics": [
         "経済"
+      ]
+    },
+    {
+      "id": "8fd24042bb7a31d2b1bc",
+      "title": "三島由紀夫が歩いた東京。神保町・御茶ノ水の喫茶店、新宿の酒場、新橋の最後の晩餐……【文学散歩地図】｜さんたつ by 散歩の達人",
+      "url": "https://san-tatsu.jp/articles/591081/",
+      "source": "san-tatsu.jp",
+      "publishedAt": "2026-12-31T02:30:45+00:00",
+      "topics": [
+        "東京"
       ]
     },
     {
@@ -2615,6 +2817,16 @@
       "publishedAt": "2026-12-19T13:40:31+00:00",
       "topics": [
         "バズ"
+      ]
+    },
+    {
+      "id": "8b08b7c5422605d89c39",
+      "title": "MyGO!!!!! 4th LIVE「前へ進む音の中で」（10th LIVE開催記念 MyGO!!!!!ライブ映像一挙無料公開「いまをたたえて」 ）【期間限定】",
+      "url": "https://www.youtube.com/watch?v=IywX6dPUd-g",
+      "source": "www.youtube.com",
+      "publishedAt": "2026-12-19T11:58:34+00:00",
+      "topics": [
+        "イベント"
       ]
     },
     {
@@ -22225,6 +22437,7 @@
     "52501098532",
     "52729788141",
     "52946198800",
-    "53127276390"
+    "53127276390",
+    "53281267879"
   ]
 }
